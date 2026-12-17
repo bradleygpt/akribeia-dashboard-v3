@@ -45,7 +45,7 @@ const routes = [
   [
     "Prolepsis",
     "/prolepsis",
-    "Explore all 1,178 classifier rows. Target-basket membership and return-forecast availability are separate fields.",
+    "Explore all 1,178 classifier rows. P(beat) and return-forecast availability are separate fields.",
   ],
   [
     "Macro",

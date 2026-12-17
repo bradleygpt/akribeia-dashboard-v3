@@ -8,7 +8,9 @@
  */
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 import test from "node:test";
+import ts from "typescript";
 
 const BUNDLE = new URL("../dist/server/index.js", import.meta.url);
 
@@ -32,7 +34,7 @@ test("the cloudflare: worker namespace import is present but unused", async () =
   }
 
   const alias = namespaceImport[1];
-  const dereferences = source.match(new RegExp(`\\b${alias}\\s*\\.`, "g")) ?? [];
+  const dereferences = namespaceDereferences(BUNDLE, alias);
   assert.equal(
     dereferences.length,
     0,
@@ -42,3 +44,53 @@ test("the cloudflare: worker namespace import is present but unused", async () =
       `real binding for each member instead of widening the stub.`,
   );
 });
+
+/**
+ * Member reads (`ns.x`, `ns["x"]`) of the module-level `cloudflare:workers` namespace binding,
+ * resolved by binding rather than by name (2026-12-17). A regex on `alias.` was only sound
+ * while the minifier gave the import a name nothing else used. From vite 8.4 it is named `n`,
+ * and `n` is also a local in hundreds of nested scopes (`let n = new Headers(...); n.set(...)`),
+ * so the regex counted 372 "reads" that are not the namespace at all. TypeScript's checker
+ * resolves each identifier to its declaration, so only true reads of the import count; a
+ * shadowing local can no longer hide one or fake one.
+ */
+function namespaceDereferences(bundleUrl, alias) {
+  const file = fileURLToPath(bundleUrl);
+  const program = ts.createProgram([file], {
+    allowJs: true,
+    noEmit: true,
+    noResolve: true,
+    noLib: true,
+    types: [],
+    target: ts.ScriptTarget.ESNext,
+    module: ts.ModuleKind.ESNext,
+  });
+  const sourceFile = program.getSourceFile(file);
+  const checker = program.getTypeChecker();
+  let binding;
+  sourceFile.forEachChild((node) => {
+    const bindings = ts.isImportDeclaration(node) ? node.importClause?.namedBindings : undefined;
+    if (
+      bindings &&
+      ts.isNamespaceImport(bindings) &&
+      node.moduleSpecifier.text === "cloudflare:workers" &&
+      bindings.name.text === alias
+    ) {
+      binding = checker.getSymbolAtLocation(bindings.name);
+    }
+  });
+  assert.ok(binding, `could not resolve the ${alias} namespace binding in the bundle`);
+  const reads = [];
+  const visit = (node) => {
+    if (
+      (ts.isPropertyAccessExpression(node) || ts.isElementAccessExpression(node)) &&
+      ts.isIdentifier(node.expression) &&
+      checker.getSymbolAtLocation(node.expression) === binding
+    ) {
+      reads.push(node.getText(sourceFile).slice(0, 80));
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(sourceFile);
+  return reads;
+}

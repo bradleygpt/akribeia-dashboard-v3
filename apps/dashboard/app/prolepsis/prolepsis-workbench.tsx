@@ -387,10 +387,6 @@ export function ProlepsisWorkbench() {
             <dt>Coverage gaps</dt>
             <dd>{coverage.return_engine_unavailable_rows.toLocaleString("en-US")}</dd>
           </div>
-          <div>
-            <dt>Target basket</dt>
-            <dd>{coverage.target_basket_rows}</dd>
-          </div>
         </dl>
       </section>
 
@@ -399,8 +395,6 @@ export function ProlepsisWorkbench() {
         <span>{coverage.contract.p_beat_definition}</span>
         <strong>12-month ranking</strong>
         <span>{RANKING_EXPLAINER}</span>
-        <strong>Target basket</strong>
-        <span>{coverage.contract.target_basket_role}</span>
       </section>
 
       <nav className={styles.subTabs} aria-label="Prolepsis views">
@@ -468,7 +462,6 @@ function OverviewBlock({
   const [sector, setSector] = useState("all");
   const [minimumPosterior, setMinimumPosterior] = useState(0);
   const [returnFilter, setReturnFilter] = useState<ReturnFilter>("all");
-  const [top8Only, setTop8Only] = useState(false);
   const [sort, setSort] = useState<SortState>({ key: "rank", direction: "asc" });
   const [visible, setVisible] = useState(PAGE_SIZE);
 
@@ -486,11 +479,10 @@ function OverviewBlock({
       if (row.c78q_post < minimumPosterior) return false;
       if (returnFilter === "available" && !row.return_engine_available) return false;
       if (returnFilter === "unavailable" && row.return_engine_available) return false;
-      if (top8Only && row.c78q_top8 !== 1) return false;
       return true;
     });
     return sortRows(matches, sort, livePrices);
-  }, [livePrices, minimumPosterior, query, returnFilter, rows, sector, sort, top8Only]);
+  }, [livePrices, minimumPosterior, query, returnFilter, rows, sector, sort]);
 
   function updateSort(key: SortKey) {
     setSort((current) =>
@@ -509,7 +501,6 @@ function OverviewBlock({
     setSector("all");
     setMinimumPosterior(0);
     setReturnFilter("all");
-    setTop8Only(false);
     setSort({ key: "rank", direction: "asc" });
     setVisible(PAGE_SIZE);
   }
@@ -585,17 +576,6 @@ function OverviewBlock({
               <option value="available">Return engine covered</option>
               <option value="unavailable">Return engine uncovered</option>
             </select>
-          </label>
-          <label className={styles.check}>
-            <input
-              type="checkbox"
-              checked={top8Only}
-              onChange={(event) => {
-                setTop8Only(event.target.checked);
-                setVisible(PAGE_SIZE);
-              }}
-            />
-            <span>Target basket only</span>
           </label>
         </form>
       </section>
@@ -677,7 +657,6 @@ function OverviewBlock({
                     onChange={updateSort}
                   />
                 </th>
-                <th scope="col">Basket</th>
               </tr>
             </thead>
             <tbody>
@@ -727,7 +706,6 @@ function OverviewBlock({
                         </span>
                       )}
                     </td>
-                    <td>{row.c78q_top8 === 1 ? <strong>Top 8</strong> : "—"}</td>
                   </tr>
                 );
               })}
