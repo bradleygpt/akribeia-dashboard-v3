@@ -5,6 +5,11 @@ const RAW_BASE = `https://raw.githubusercontent.com/bradleygpt/quant-dashboard-p
 const USER_AGENT = "Mozilla/5.0 (compatible; Akribeia/3.0; +https://akribeia.com)";
 const TICKER_PATTERN = /^[A-Z][A-Z0-9.-]{0,9}$/;
 
+// Strategy-sleeve datasets REMOVED 2026-12-17 (Bradley's ruling: every Akribeia strategy
+// sleeve is retired). Gone from the contract: strategies-holdings-performance,
+// strategy-rationale, basket-summary, strategies-correlation, rebalance-schedule, c78q, and
+// the auxo/statera/pronoia/kairos strategy files, plus system-status, whose only V3 reader
+// was the strategies page's sleeve book-type map. pro-v2 no longer ships any of them.
 const DATASETS = {
   "risk-radar": "risk_radar.json",
   etf: "etf.json",
@@ -16,22 +21,11 @@ const DATASETS = {
   "index-add-candidates": "index_add_candidates.json",
   "macro-forecasts": "macro_forecasts.json",
   "macro-rotation": "macro_rotation.json",
-  "strategies-holdings-performance": "strategies_holdings_perf.json",
-  "strategy-rationale": "strategy_rationale.json",
-  "system-status": "system_status.json",
-  "basket-summary": "basket_summary.json",
-  "strategies-correlation": "strategies_correlation.json",
-  "rebalance-schedule": "rebalance_schedule.json",
   "regime-timeseries": "regime_timeseries.json",
   "universe-summary": "universe_summary.json",
   anomalies: "anomalies.json",
   "ai-theme": "ai_theme.json",
   pundits: "pundits.json",
-  c78q: "c78q.json",
-  "auxo-strategy": "auxo_strategy.json",
-  "statera-strategy": "statera_strategy.json",
-  "pronoia-strategy": "pronoia_strategy.json",
-  "kairos-strategy": "kairos_strategy.json",
   "earnings-reviews": "earnings_reviews.json",
   "earnings-quality": "earnings_quality.json",
   "ticker-anchor-map": "ticker_anchor_map.json",

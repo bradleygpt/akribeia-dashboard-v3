@@ -147,15 +147,13 @@ test("server-renders the source-disciplined Macro route", async () => {
   assert.match(html, /aria-current="page"[^>]*>Macro|href="\/macro" aria-current="page"/);
 });
 
-test("server-renders the truth-labeled Strategies route", async () => {
+test("the retired Strategies route is gone and no page links to it", async () => {
+  // Every strategy sleeve was retired 2026-12-17 (Bradley's ruling).
   const response = await render("/strategies");
-  assert.equal(response.status, 200);
-  const html = await response.text();
-  assert.match(html, /Strategies — Akribeia/);
-  assert.match(html, /Distinct research sleeves/);
-  assert.match(html, /No implied recommendation/);
-  assert.match(html, /Loading pinned strategy records/);
-  assert.match(html, /aria-current="page"[^>]*>Strategies|href="\/strategies" aria-current="page"/);
+  assert.notEqual(response.status, 200);
+  const help = await (await render("/help")).text();
+  assert.doesNotMatch(help, /href="\/strategies"/);
+  assert.doesNotMatch(help, /Strategy paper books/);
 });
 
 test("server-renders the implemented-product Help route", async () => {

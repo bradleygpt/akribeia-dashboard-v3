@@ -51,7 +51,6 @@ const SURFACE_LINKS: { href: string; label: string }[] = [
   { href: "/etfs", label: "ETF Center" },
   { href: "/risk", label: "Risk Radar" },
   { href: "/macro", label: "Macro" },
-  { href: "/strategies", label: "Strategies" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/prolepsis", label: "Prolepsis" },
   { href: "/institutional", label: "Institutional 13F" },

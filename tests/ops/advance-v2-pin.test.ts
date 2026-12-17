@@ -104,7 +104,7 @@ describe("V2 reference pin advance", () => {
     expect(result.status, result.stderr).toBe(0);
     // the newer CI data refresh is not a nightly bake, so the bake below it is chosen
     expect(summary).toMatchObject({ disposition: "advanced", from: OLD, to: NEW, failures: [] });
-    expect(summary.files_checked).toBe(29);
+    expect(summary.files_checked).toBe(18);
     for (const file of FILES) {
       expect(read(file)).toContain(NEW);
       expect(read(file)).not.toContain(OLD);

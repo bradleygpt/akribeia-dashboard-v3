@@ -221,26 +221,14 @@ export interface PlanetDef {
   speed: number;
   /** render as a thin ring instead of a sphere. */
   ring?: boolean;
-  /** brightest inner planet — a self-lit accent body (Strategies). */
+  /** brightest inner planet — a self-lit accent body (none since 2026-12-17). */
   flagship?: boolean;
 }
 
 export function buildPlanets(): PlanetDef[] {
   return [
-    // inner band — research programs. Strategies is the flagship.
-    {
-      tabId: "/strategies",
-      name: "Strategies · Governed Roster",
-      accent: "#00C805",
-      status: "truth-labeled sleeves · live/paper separate",
-      band: 0,
-      phase: 0.2,
-      size: 0.5,
-      ecc: 0.1,
-      incl: 0.05,
-      speed: 1.0,
-      flagship: true,
-    },
+    // inner band — research programs. The Strategies flagship planet was removed
+    // 2026-12-17: every strategy sleeve is retired.
     {
       tabId: "/prolepsis",
       name: "Prolepsis (ML Predictions)",

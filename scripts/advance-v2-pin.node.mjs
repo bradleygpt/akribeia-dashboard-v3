@@ -1,7 +1,7 @@
 // Advance the V2 reference pin (owner decision 2026-10-21).
 //
 // Market Health (market_static.json, pgi_money_market.json) and the research-reference routes
-// (27 datasets) read quant-dashboard-pro-v2 public/data at V2_APP_COMMIT, compiled into the
+// (16 datasets) read quant-dashboard-pro-v2 public/data at V2_APP_COMMIT, compiled into the
 // Worker. Nothing advanced it, so the watchdog's lapsed_pin (3 market sessions, aged by the
 // pinned commit's own date) fired every few sessions. The point-in-time refresh now runs this:
 //

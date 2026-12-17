@@ -589,8 +589,6 @@ describe("Wave 2 bounded API adapters", () => {
     for (const [dataset, filename] of [
       ["macro-forecasts", "macro_forecasts.json"],
       ["macro-rotation", "macro_rotation.json"],
-      ["strategies-holdings-performance", "strategies_holdings_perf.json"],
-      ["strategy-rationale", "strategy_rationale.json"],
       ["universe-summary", "universe_summary.json"],
       ["anomalies", "anomalies.json"],
       ["ai-theme", "ai_theme.json"],
