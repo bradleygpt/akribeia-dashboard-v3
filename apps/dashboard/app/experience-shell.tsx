@@ -17,7 +17,6 @@ function describeDestination(pathname: string): string {
   if (pathname === "/risk") return "Loading the Risk Radar";
   if (pathname === "/dashboard") return "Loading Market Health";
   if (pathname === "/macro") return "Loading macro research";
-  if (pathname === "/strategies") return "Loading strategy research";
   if (pathname === "/portfolio") return "Opening device-local portfolio analytics";
   if (pathname === "/help") return "Opening product help";
   if (pathname === "/") return "Returning to Market Health";

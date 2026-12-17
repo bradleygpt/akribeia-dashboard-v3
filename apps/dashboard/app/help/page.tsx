@@ -48,11 +48,6 @@ const routes = [
     "Explore all 1,178 classifier rows. Target-basket membership and return-forecast availability are separate fields.",
   ],
   [
-    "Strategies",
-    "/strategies",
-    "Review dated strategy definitions and holding records with live-versus-paper book labeling.",
-  ],
-  [
     "Macro",
     "/macro",
     "Review approved forecast consensus and the explicit unavailable states for macro event schedules and market-implied probabilities while their source contract remains pending.",
@@ -255,10 +250,6 @@ export default function HelpPage() {
             <li>
               Macro recurring schedules do not contain exact event dates or times; policy
               probabilities are dated heuristics, not live event probabilities.
-            </li>
-            <li>
-              Strategy paper books are research records, not live positions. Historical performance
-              does not predict future results.
             </li>
             <li>
               Portfolio inputs are stored only in this browser. Monte Carlo is a scenario simulation

@@ -18,7 +18,6 @@ export function ResearchHeader({
     | "sectors"
     | "etfs"
     | "macro"
-    | "strategies"
     | "portfolio"
     | "institutional"
     | "alpha-decay"
@@ -65,9 +64,6 @@ export function ResearchHeader({
           </a>
           <a href="/etfs" aria-current={active === "etfs" ? "page" : undefined}>
             ETF Center
-          </a>
-          <a href="/strategies" aria-current={active === "strategies" ? "page" : undefined}>
-            Strategies
           </a>
           <a href="/portfolio" aria-current={active === "portfolio" ? "page" : undefined}>
             Portfolio
