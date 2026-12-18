@@ -1,23 +1,23 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261103-pipeline-v6-eaf809959854",
+  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
   "modelVersion": "3.1.0",
-  "recordedAt": "2026-11-03T06:51:44Z",
+  "recordedAt": "2026-12-18T14:15:54Z",
   "quality": {
     "status": "pass",
-    "rowCount": 637,
-    "uniqueTickerCount": 637,
+    "rowCount": 629,
+    "uniqueTickerCount": 629,
     "duplicateTickers": [],
     "invalidPriceCount": 0,
     "invalidMarketCapCount": 0,
-    "eligibleSecurities": 582,
+    "eligibleSecurities": 574,
     "excludedSecurities": 55,
     "factorCoverage": [
       {
         "pillar": "valuation",
         "sourceField": "pillars.Valuation",
         "weight": 0.2,
-        "availableSecurities": 582,
+        "availableSecurities": 574,
         "missingSecurities": 0,
         "coverage": 1
       },
@@ -25,41 +25,41 @@
         "pillar": "growth",
         "sourceField": "pillars.Growth",
         "weight": 0.2,
-        "availableSecurities": 580,
+        "availableSecurities": 572,
         "missingSecurities": 2,
-        "coverage": 0.9965635738831615
+        "coverage": 0.9965156794425087
       },
       {
         "pillar": "profitability",
         "sourceField": "pillars.Profitability",
         "weight": 0.2,
-        "availableSecurities": 581,
+        "availableSecurities": 573,
         "missingSecurities": 1,
-        "coverage": 0.9982817869415808
+        "coverage": 0.9982578397212544
       },
       {
         "pillar": "momentum",
         "sourceField": "pillars.Momentum",
         "weight": 0.2,
-        "availableSecurities": 574,
-        "missingSecurities": 8,
-        "coverage": 0.9862542955326461
+        "availableSecurities": 562,
+        "missingSecurities": 12,
+        "coverage": 0.9790940766550522
       },
       {
         "pillar": "revisions",
         "sourceField": "pillars.EPS Revisions",
         "weight": 0.2,
-        "availableSecurities": 582,
+        "availableSecurities": 574,
         "missingSecurities": 0,
         "coverage": 1
       }
     ],
     "scoreDistribution": {
-      "count": 582,
-      "minimum": 3.8696428571428574,
-      "maximum": 9.63904761904762,
-      "mean": 6.93998534064256,
-      "median": 6.967857142857143
+      "count": 574,
+      "minimum": 4.139285714285714,
+      "maximum": 9.698571428571428,
+      "mean": 6.928065095957081,
+      "median": 6.9347619047619045
     },
     "portfolio": {
       "positionCount": 9,
