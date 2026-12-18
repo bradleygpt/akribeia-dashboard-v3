@@ -3,6 +3,7 @@ import test from "node:test";
 import {
   governedTotalFormatted as GOVERNED_TOTAL,
   governedStocksFormatted as GOVERNED_STOCKS,
+  topScoredResearchTicker as TOP_TICKER,
 } from "./governed-universe.node.mjs";
 
 async function render(pathname) {
@@ -35,7 +36,12 @@ test("server-renders the Wave 2 research workbench", async () => {
   assert.match(html, /Quality compounders/);
   assert.match(html, /Search ticker, company or industry/);
   assert.match(html, new RegExp(GOVERNED_TOTAL));
-  assert.match(html, /Compare NVDA/);
+  // The first row is the observation's top-scored security, derived from the same
+  // data the page renders, so the check follows each observation instead of a ticker.
+  const compareLabels = [...html.matchAll(/aria-label="Compare ([^"]+)"/g)].map(
+    ([, ticker]) => ticker,
+  );
+  assert.equal(compareLabels[0], TOP_TICKER);
   assert.match(html, /aria-sort="descending"/);
   assert.match(html, /research-sort-header is-active/);
 });

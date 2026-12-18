@@ -92,7 +92,11 @@ describe("Wave 2 research universe", () => {
     expect(spy?.raw.grossMargins).toBeNull();
     expect(typeof spy?.raw.momentum_1m).toBe("number");
     expect(spy?.raw.analyst_mean_target_upside).toBeNull();
-    expect(spy?.grades.Valuation).toBe("B-");
+    // SPY keeps the Valuation grade V2 publishes for it in the current observation (it
+    // read "B-" on 2026-11-03 and 2026-12-18; its Momentum grade moved B to B- between them).
+    const spySource = floor0Row("SPY") as { grades?: Record<string, string> } | undefined;
+    expect(spy?.grades.Valuation).toMatch(/^[A-F][+-]?$/);
+    expect(spy?.grades.Valuation).toBe(spySource?.grades?.Valuation);
     expect(hasCompleteStockModelEvidence(spy!)).toBe(false);
     expect(scoreForModel(spy!, "equal")).toEqual({
       composite: null,
