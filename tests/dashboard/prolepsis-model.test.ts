@@ -49,15 +49,18 @@ describe("Prolepsis payload", () => {
     expect(payload.rows).toHaveLength(raw.rows.length);
     expect(coverage).toEqual({
       total: raw.rows.length,
-      withPbeat: raw.rows.filter((r: { c78q_post: unknown }) => typeof r.c78q_post === "number")
-        .length,
+      // undated P(beat) (no c78q_as_of) is withheld, so it counts as no value
+      withPbeat:
+        typeof raw.c78q_as_of === "string"
+          ? raw.rows.filter((r: { c78q_post: unknown }) => typeof r.c78q_post === "number").length
+          : 0,
       withRanking: raw.rows.filter(
         (r: { pred_12m_rank: unknown }) => typeof r.pred_12m_rank === "number",
       ).length,
     });
   });
 
-  it("shows a missing P(beat) as-of date as a dash and says the values are undated", () => {
+  it("withholds undated P(beat) values: dashes on every row, a dash for the as-of, and a note", () => {
     // the 2026-12-18 publish: 906 rows, 7 leftover P(beat) values, no c78q_as_of
     const payload = parseProlepsisPayload(
       file([
@@ -70,9 +73,15 @@ describe("Prolepsis payload", () => {
     expect(payload.c78q_as_of).toBeNull();
     expect(pbeatAsOf(payload)).toEqual({
       label: "—",
-      note: "This file does not state when P(beat) was computed, so its 2 P(beat) values are undated.",
+      note: "This file does not state when P(beat) was computed, so its 2 P(beat) values are not shown.",
     });
-    expect(prolepsisCoverage(payload.rows)).toEqual({ total: 3, withPbeat: 2, withRanking: 3 });
+    expect(payload.c78q_withheld).toBe(2);
+    expect(payload.rows.map((r) => [r.c78q_post, r.c78q_rank])).toEqual([
+      [null, null],
+      [null, null],
+      [null, null],
+    ]);
+    expect(prolepsisCoverage(payload.rows)).toEqual({ total: 3, withPbeat: 0, withRanking: 3 });
   });
 
   it("prints the as-of date and says so plainly when it differs from the effective date", () => {
@@ -100,7 +109,7 @@ describe("Prolepsis payload", () => {
           row("BBB", { c78q_post: Number.NaN, c78q_rank: 2.5, n_active: null }),
           row("CCC", { c78q_post: 0.4, c78q_rank: 9 }),
         ],
-        { c78q_as_of: "Nov 30", c78q_ranked: 0 },
+        { c78q_as_of: "2026-11-30", c78q_ranked: 0 },
       ),
     );
 
@@ -109,8 +118,15 @@ describe("Prolepsis payload", () => {
       [null, null, 0.5, 10],
       [0.4, 9, 0.5, 10],
     ]);
-    expect(payload.c78q_as_of).toBeNull();
+    expect(payload.c78q_as_of).toBe("2026-11-30");
     expect(payload.c78q_ranked).toBeNull();
+    // an impossible as-of date counts as none: the values are withheld, not shown undated
+    const bad = parseProlepsisPayload(
+      file([row("CCC", { c78q_post: 0.4, c78q_rank: 9 })], { c78q_as_of: "Nov 30" }),
+    );
+    expect(bad.c78q_as_of).toBeNull();
+    expect(bad.rows[0]!.c78q_post).toBeNull();
+    expect(bad.c78q_withheld).toBe(1);
     // the retired basket flag is not carried into the page's rows
     expect(Object.keys(payload.rows[0]!)).not.toContain("c78q_top8");
   });

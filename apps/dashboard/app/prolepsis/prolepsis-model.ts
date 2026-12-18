@@ -82,6 +82,8 @@ export interface ProlepsisPayload {
   c78q_as_of: string | null;
   /** how many tickers the P(beat) model ranked that day; null when not stated */
   c78q_ranked: number | null;
+  /** P(beat) values the file carried but the page withholds because they are undated */
+  c78q_withheld: number;
   rows: ProlepsisRow[];
 }
 
@@ -161,7 +163,19 @@ export function parseProlepsisPayload(raw: unknown): ProlepsisPayload {
       streams,
     };
   });
-  const asOf = raw.c78q_as_of;
+  const asOf =
+    typeof raw.c78q_as_of === "string" && DATE_RE.test(raw.c78q_as_of) ? raw.c78q_as_of : null;
+  // Undated P(beat) is not shown (same rule as V2's bake, 2026-12-18): a value with no date
+  // could be months old - the 2026-12-18 file carried seven 2026-08-28 values beside
+  // 2026-11-30 predictions. Those rows show "—" like every row without a value.
+  let withheld = 0;
+  if (asOf === null) {
+    for (const row of rows) {
+      if (row.c78q_post !== null) withheld += 1;
+      row.c78q_post = null;
+      row.c78q_rank = null;
+    }
+  }
   return {
     generated_at: typeof raw.generated_at === "string" ? raw.generated_at : null,
     effective_date: raw.effective_date,
@@ -169,8 +183,9 @@ export function parseProlepsisPayload(raw: unknown): ProlepsisPayload {
     streams_present: Array.isArray(raw.streams_present)
       ? raw.streams_present.filter((id): id is string => typeof id === "string")
       : [],
-    c78q_as_of: typeof asOf === "string" && DATE_RE.test(asOf) ? asOf : null,
+    c78q_as_of: asOf,
     c78q_ranked: positiveIntOrNull(raw.c78q_ranked),
+    c78q_withheld: withheld,
     rows,
   };
 }
@@ -200,7 +215,7 @@ export interface PbeatAsOf {
 export function pbeatAsOf(payload: ProlepsisPayload): PbeatAsOf {
   const asOf = payload.c78q_as_of;
   if (asOf === null) {
-    const count = prolepsisCoverage(payload.rows).withPbeat;
+    const count = payload.c78q_withheld;
     return {
       label: "—",
       note:
@@ -208,7 +223,7 @@ export function pbeatAsOf(payload: ProlepsisPayload): PbeatAsOf {
           ? "This file states no P(beat) as-of date and carries no P(beat) values."
           : `This file does not state when P(beat) was computed, so its ${count.toLocaleString(
               "en-US",
-            )} P(beat) ${count === 1 ? "value is" : "values are"} undated.`,
+            )} P(beat) ${count === 1 ? "value is" : "values are"} not shown.`,
     };
   }
   if (asOf !== payload.effective_date) {
