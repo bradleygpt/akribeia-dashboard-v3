@@ -6,5 +6,6 @@ data/reference/v2-baseline/fixtures/** -text
 data/reference/v2-baseline/june-oracle-fixtures/** -text
 data/reference/v2-baseline/validation-results/*.txt -text
 
-# Preserve the validated Prolepsis handoff artifact byte-for-byte.
+# V2's published mlpred.json, written byte-for-byte by the point-in-time refresh from the
+# akribeia-data commit V2 pins and verified against the manifest's SHA-256; keep it byte-for-byte.
 apps/dashboard/public/data/mlpred.json binary

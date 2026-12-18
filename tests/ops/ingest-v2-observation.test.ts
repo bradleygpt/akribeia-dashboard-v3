@@ -1,3 +1,4 @@
+import { Buffer } from "node:buffer";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -34,10 +35,26 @@ function universe(floor: number): string {
   });
 }
 
+// V2's mlpred.json as published: deliberately not in JSON.stringify's canonical form (spacing,
+// key order, a non-ASCII sector, a trailing newline), so any re-serialization would show.
+function mlpredBody(effectiveDate = "2026-09-30", post = 0.61): string {
+  return (
+    `{"generated_at": null, "effective_date": "${effectiveDate}", "n": 2,\n` +
+    ` "c78q_as_of": "${effectiveDate}", "rows": [\n` +
+    `  {"ticker": "AAA", "sector": "Société", "c78q_post": ${post}, "c78q_rank": 1, "pred_12m_rank": 1.0},\n` +
+    `  {"ticker": "BBB", "sector": null, "c78q_post": null, "c78q_rank": null, "pred_12m_rank": 0.5}\n` +
+    `]}\n`
+  );
+}
+
+const MLPRED_PATH = "apps/dashboard/public/data/mlpred.json";
+
 interface Fixture {
   root: string;
   run: (...extraArgs: string[]) => ReturnType<typeof spawnSync>;
   recipeBefore: string;
+  /** Publishes a new mlpred.json at the same data commit (universe files unchanged). */
+  setMlpred: (body: string) => void;
 }
 
 function fixture(
@@ -47,6 +64,7 @@ function fixture(
     // floor -> how many requests for its CDN file answer 403 before it is served
     cdn403?: Record<number, number>;
     generatedAt?: string;
+    mlpred?: "corrupt-digest" | "unpinned";
   } = {},
 ): Fixture {
   const root = mkdtempSync(join(tmpdir(), "akribeia-ingest-"));
@@ -69,12 +87,22 @@ function fixture(
     generated_at: generatedAt,
     source_commit: "abc1234",
   });
-  files[`${RAW}/freshness_manifest.json`] = JSON.stringify({
-    blob: { commit_sha: DATA, version: "20261020T000000Z", files: pinned },
-  });
-
   const fixturesPath = join(root, "fixtures.json");
-  writeFileSync(fixturesPath, JSON.stringify(files));
+  const setMlpred = (body: string) => {
+    files[`${CDN}/mlpred.json`] = body;
+    if (options.mlpred === "unpinned") delete pinned["mlpred.json"];
+    else {
+      pinned["mlpred.json"] = {
+        sha256: options.mlpred === "corrupt-digest" ? "0".repeat(64) : sha256(body),
+        as_of: "2026-10-20",
+      };
+    }
+    files[`${RAW}/freshness_manifest.json`] = JSON.stringify({
+      blob: { commit_sha: DATA, version: "20261020T000000Z", files: pinned },
+    });
+    writeFileSync(fixturesPath, JSON.stringify(files));
+  };
+  setMlpred(mlpredBody());
   const flakyPath = join(root, "flaky.json");
   writeFileSync(
     flakyPath,
@@ -123,6 +151,7 @@ globalThis.fetch = async (url) => {
   return {
     root,
     recipeBefore,
+    setMlpred,
     run: (...extraArgs) =>
       spawnSync(
         process.execPath,
@@ -319,6 +348,101 @@ describe("V2 observation ingest", () => {
     expect(result.status, String(result.stderr)).toBe(0);
     expect(String(result.stderr)).toMatch(/universe_floor1\.json -> HTTP 403; retrying/);
     expect(existsSync(join(root, "data/observations/current/provenance.json"))).toBe(true);
+  });
+
+  it("writes V2's mlpred.json byte-for-byte and records its digest", () => {
+    const { root, run } = fixture();
+    const result = run();
+
+    expect(result.status, String(result.stderr)).toBe(0);
+    const body = mlpredBody();
+    expect(readFileSync(join(root, MLPRED_PATH), "utf8")).toBe(body);
+    const provenance = JSON.parse(
+      readFileSync(join(root, "data/observations/current/provenance.json"), "utf8"),
+    );
+    expect(provenance.mlpred).toEqual({
+      path: MLPRED_PATH,
+      sha256: sha256(body),
+      bytes: Buffer.byteLength(body),
+      rows: 2,
+      effective_date: "2026-09-30",
+      c78q_as_of: "2026-09-30",
+      c78q_rows: 1,
+      url: `${CDN}/mlpred.json`,
+      as_of: "2026-10-20",
+    });
+    // mlpred.json stays out of the universe receipts every consumer iterates
+    expect(Object.keys(provenance.files).sort()).toEqual(
+      FLOORS.map((floor) => `universe_floor${floor}.json`).sort(),
+    );
+    expect(existsSync(join(root, "data/observations/current/mlpred.json"))).toBe(false);
+    expect(JSON.parse(String(result.stdout)).mlpred).toEqual({
+      effectiveDate: "2026-09-30",
+      pbeatAsOf: "2026-09-30",
+      rows: 2,
+      pbeatRows: 1,
+    });
+  });
+
+  it("refuses an mlpred.json whose bytes differ from the pinned digest and writes nothing", () => {
+    const { root, run, recipeBefore } = fixture({ mlpred: "corrupt-digest" });
+    const result = run();
+
+    expect(result.status).not.toBe(0);
+    expect(String(result.stderr)).toContain("mlpred.json does not match the SHA-256");
+    expect(existsSync(join(root, MLPRED_PATH))).toBe(false);
+    expect(existsSync(join(root, "data/observations/current"))).toBe(false);
+    expect(readFileSync(join(root, "data/preview/vertical-slice-build.json"), "utf8")).toBe(
+      recipeBefore,
+    );
+  });
+
+  it("refuses a pin that names no mlpred.json digest", () => {
+    const { root, run } = fixture({ mlpred: "unpinned" });
+    const result = run();
+
+    expect(result.status).not.toBe(0);
+    expect(String(result.stderr)).toContain("pins no SHA-256 for mlpred.json");
+    expect(existsSync(join(root, MLPRED_PATH))).toBe(false);
+  });
+
+  it("ingests a new mlpred.json over unchanged universe files: not a no-new-upstream-data day", () => {
+    const { root, run, setMlpred } = fixture();
+    expect(run().status).toBe(0);
+    const provenancePath = join(root, "data/observations/current/provenance.json");
+    const provenance = JSON.parse(readFileSync(provenancePath, "utf8"));
+    const earlier = new Date(Date.parse(provenance.observed_at) - 3 * 86_400_000).toISOString();
+    writeFileSync(provenancePath, JSON.stringify({ ...provenance, observed_at: earlier }));
+
+    const next = mlpredBody("2026-10-30", 0.72);
+    setMlpred(next);
+    const result = run();
+
+    expect(result.status, String(result.stderr)).toBe(0);
+    expect(JSON.parse(String(result.stdout))).toMatchObject({
+      ingested: true,
+      disposition: "ingested",
+    });
+    expect(readFileSync(join(root, MLPRED_PATH), "utf8")).toBe(next);
+    expect(JSON.parse(readFileSync(provenancePath, "utf8")).mlpred.sha256).toBe(sha256(next));
+    expect(existsSync(join(root, "data/evidence/upstream-stalls"))).toBe(false);
+  });
+
+  it("ingests once when the active observation predates mlpred ingestion", () => {
+    const { root, run } = fixture();
+    expect(run().status).toBe(0);
+    const provenancePath = join(root, "data/observations/current/provenance.json");
+    const { mlpred: _recorded, ...legacy } = JSON.parse(readFileSync(provenancePath, "utf8"));
+    void _recorded;
+    const earlier = new Date(Date.parse(legacy.observed_at) - 3 * 86_400_000).toISOString();
+    writeFileSync(provenancePath, JSON.stringify({ ...legacy, observed_at: earlier }));
+
+    const result = run();
+    expect(result.status, String(result.stderr)).toBe(0);
+    expect(JSON.parse(String(result.stdout)).disposition).toBe("ingested");
+    expect(JSON.parse(readFileSync(provenancePath, "utf8")).mlpred.sha256).toBe(
+      sha256(mlpredBody()),
+    );
   });
 
   it("gives up after the last attempt and leaves the active build alone", () => {
