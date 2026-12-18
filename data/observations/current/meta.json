@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-03T06:13:24Z",
-  "source_commit": "e71a12e",
+  "generated_at": "2026-12-18T10:46:21Z",
+  "source_commit": "4be6d34",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -18,13 +18,13 @@
         "Momentum": 0.2,
         "EPS Revisions": 0.2
       },
-      "backtest_cagr": 16.44,
+      "backtest_cagr": 16.45,
       "backtest_sharpe": 0.85,
       "backtest_max_dd": -36.37,
       "backtest_universe": "Full universe (no MC floor), 1996-2026",
       "validated_at_floor": true,
       "backtest_provenance": "recomputed",
-      "backtest_recomputed_at": "2026-11-01T18:11:52.015353+00:00",
+      "backtest_recomputed_at": "2026-12-14T03:14:48.759557+00:00",
       "backtest_window": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)"
     },
     "m_heavy": {
@@ -36,13 +36,13 @@
         "Momentum": 0.8,
         "EPS Revisions": 0.0
       },
-      "backtest_cagr": 27.6,
+      "backtest_cagr": 27.73,
       "backtest_sharpe": 1.04,
       "backtest_max_dd": -28.98,
       "backtest_universe": "Full universe (no MC floor), 1996-2026",
       "validated_at_floor": true,
       "backtest_provenance": "recomputed",
-      "backtest_recomputed_at": "2026-11-01T18:11:52.015353+00:00",
+      "backtest_recomputed_at": "2026-12-14T03:14:48.759557+00:00",
       "backtest_window": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)"
     },
     "v_heavy": {
@@ -54,17 +54,17 @@
         "Momentum": 0.2,
         "EPS Revisions": 0.0
       },
-      "backtest_cagr": 16.7,
+      "backtest_cagr": 16.64,
       "backtest_sharpe": 0.91,
       "backtest_max_dd": -37.32,
       "backtest_universe": "Full universe (no MC floor), 1996-2026",
       "validated_at_floor": true,
       "backtest_provenance": "recomputed",
-      "backtest_recomputed_at": "2026-11-01T18:11:52.015353+00:00",
+      "backtest_recomputed_at": "2026-12-14T03:14:48.759557+00:00",
       "backtest_window": "TOP-25 equal-weight \u00b7 quarterly rebalance \u00b7 2011+ (EDGAR point-in-time era)"
     },
     "research_vq": {
-      "label": "\u2697 Project Axia \u00b7 Research Prior \u00b7 Value+Quality (2011-26 OOS)",
+      "label": "\u2697 Research VQ \u00b7 Value+Quality (2011-26 OOS)",
       "weights": {
         "Valuation": 0.5,
         "Growth": 0.2,
@@ -450,9 +450,9 @@
     },
     "1": {
       "floor": 1,
-      "n_total": 1291,
-      "n_stocks": 1225,
-      "n_etf": 66,
+      "n_total": 1262,
+      "n_stocks": 1197,
+      "n_etf": 65,
       "sectors": [
         "",
         "Basic Materials",
@@ -471,8 +471,8 @@
     },
     "10": {
       "floor": 10,
-      "n_total": 637,
-      "n_stocks": 582,
+      "n_total": 628,
+      "n_stocks": 573,
       "n_etf": 55,
       "sectors": [
         "Basic Materials",

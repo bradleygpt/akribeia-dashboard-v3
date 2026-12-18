@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261103-pipeline-v6-eaf809959854",
+  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
   "modelVersion": "3.1.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -12,17 +12,17 @@
     "retrievedAt": "2026-07-30T06:49:38.889Z"
   },
   "coverage": {
-    "activeSecurityCount": 637,
-    "matchedSecurityCount": 626,
+    "activeSecurityCount": 629,
+    "matchedSecurityCount": 618,
     "unmatchedSecurityCount": 11,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 582,
-    "companyCikMatchCount": 579,
+    "operatingCompanyCount": 574,
+    "companyCikMatchCount": 571,
     "registeredFundCount": 55,
     "fundClassMatchCount": 47,
-    "uniqueCikCount": 589,
-    "registrantCoverage": 0.9827315541601256,
-    "companyCikCoverage": 0.9948453608247423,
+    "uniqueCikCount": 581,
+    "registrantCoverage": 0.9825119236883942,
+    "companyCikCoverage": 0.9947735191637631,
     "fundClassCoverage": 0.8545454545454545,
     "operatingCompanyListingIdentityCoverage": 0
   },
@@ -78,6 +78,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000947484",
       "secTitle": "ARCH CAPITAL GROUP LTD.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "ACM",
+      "provisionalSecurityId": "AKR-TICKER:ACM",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000868857",
+      "secTitle": "AECOM",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -281,23 +292,23 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "ALB",
-      "provisionalSecurityId": "AKR-TICKER:ALB",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000915913",
-      "secTitle": "ALBEMARLE CORP",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "ALGN",
       "provisionalSecurityId": "AKR-TICKER:ALGN",
       "sourceType": "company-ticker",
       "matchMethod": "exact-current-ticker",
       "cik": "0001097149",
       "secTitle": "ALIGN TECHNOLOGY INC",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "ALKS",
+      "provisionalSecurityId": "AKR-TICKER:ALKS",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001520262",
+      "secTitle": "Alkermes plc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -545,17 +556,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "ARW",
-      "provisionalSecurityId": "AKR-TICKER:ARW",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000007536",
-      "secTitle": "ARROW ELECTRONICS, INC.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "ASML",
       "provisionalSecurityId": "AKR-TICKER:ASML",
       "sourceType": "company-ticker",
@@ -606,17 +606,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001730168",
       "secTitle": "Broadcom Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "AVTR",
-      "provisionalSecurityId": "AKR-TICKER:AVTR",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001722482",
-      "secTitle": "Avantor, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -875,17 +864,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "BMNR",
-      "provisionalSecurityId": "AKR-TICKER:BMNR",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001829311",
-      "secTitle": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "BMRN",
       "provisionalSecurityId": "AKR-TICKER:BMRN",
       "sourceType": "company-ticker",
@@ -991,17 +969,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001579298",
       "secTitle": "Burlington Stores, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "BWA",
-      "provisionalSecurityId": "AKR-TICKER:BWA",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000908255",
-      "secTitle": "BORGWARNER INC",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -1271,6 +1238,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "CHWY",
+      "provisionalSecurityId": "AKR-TICKER:CHWY",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001766502",
+      "secTitle": "Chewy, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "CI",
       "provisionalSecurityId": "AKR-TICKER:CI",
       "sourceType": "company-ticker",
@@ -1513,17 +1491,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "CPT",
-      "provisionalSecurityId": "AKR-TICKER:CPT",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000906345",
-      "secTitle": "CAMDEN PROPERTY TRUST",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "CRDO",
       "provisionalSecurityId": "AKR-TICKER:CRDO",
       "sourceType": "company-ticker",
@@ -1739,17 +1706,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000315189",
       "secTitle": "DEERE & CO",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "DECK",
-      "provisionalSecurityId": "AKR-TICKER:DECK",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000910521",
-      "secTitle": "DECKERS OUTDOOR CORP",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -2844,17 +2800,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "HLI",
-      "provisionalSecurityId": "AKR-TICKER:HLI",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001302215",
-      "secTitle": "HOULIHAN LOKEY, INC.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "HON",
       "provisionalSecurityId": "AKR-TICKER:HON",
       "sourceType": "company-ticker",
@@ -3295,17 +3240,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "JEF",
-      "provisionalSecurityId": "AKR-TICKER:JEF",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000096223",
-      "secTitle": "Jefferies Financial Group Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "JKHY",
       "provisionalSecurityId": "AKR-TICKER:JKHY",
       "sourceType": "company-ticker",
@@ -3449,17 +3383,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "KNX",
-      "provisionalSecurityId": "AKR-TICKER:KNX",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001492691",
-      "secTitle": "Knight-Swift Transportation Holdings Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "KO",
       "provisionalSecurityId": "AKR-TICKER:KO",
       "sourceType": "company-ticker",
@@ -3477,6 +3400,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000056873",
       "secTitle": "KROGER CO",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "KRYS",
+      "provisionalSecurityId": "AKR-TICKER:KRYS",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001711279",
+      "secTitle": "Krystal Biotech, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3532,17 +3466,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000920760",
       "secTitle": "LENNAR CORP /NEW/",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "LFUS",
-      "provisionalSecurityId": "AKR-TICKER:LFUS",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000889331",
-      "secTitle": "LITTELFUSE INC /DE",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3669,12 +3592,12 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "LULU",
-      "provisionalSecurityId": "AKR-TICKER:LULU",
+      "ticker": "LTH",
+      "provisionalSecurityId": "AKR-TICKER:LTH",
       "sourceType": "company-ticker",
       "matchMethod": "exact-current-ticker",
-      "cik": "0001397187",
-      "secTitle": "lululemon athletica inc.",
+      "cik": "0001869198",
+      "secTitle": "Life Time Group Holdings, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -4582,6 +4505,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "PCOR",
+      "provisionalSecurityId": "AKR-TICKER:PCOR",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001611052",
+      "secTitle": "PROCORE TECHNOLOGIES, INC.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "PDD",
       "provisionalSecurityId": "AKR-TICKER:PDD",
       "sourceType": "company-ticker",
@@ -5306,17 +5240,6 @@
       "seriesId": "S000026632",
       "classId": "C000079979",
       "identityScope": "registered-fund-class"
-    },
-    {
-      "ticker": "SCI",
-      "provisionalSecurityId": "AKR-TICKER:SCI",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000089089",
-      "secTitle": "SERVICE CORP INTERNATIONAL",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
     },
     {
       "ticker": "SE",
@@ -6254,6 +6177,17 @@
       "identityScope": "registered-fund-class"
     },
     {
+      "ticker": "VIRT",
+      "provisionalSecurityId": "AKR-TICKER:VIRT",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001592386",
+      "secTitle": "Virtu Financial, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "VLO",
       "provisionalSecurityId": "AKR-TICKER:VLO",
       "sourceType": "company-ticker",
@@ -6370,17 +6304,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000875320",
       "secTitle": "VERTEX PHARMACEUTICALS INC / MA",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "VSAT",
-      "provisionalSecurityId": "AKR-TICKER:VSAT",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000797721",
-      "secTitle": "VIASAT INC",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -6634,17 +6557,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000107263",
       "secTitle": "WILLIAMS COMPANIES, INC.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "WMS",
-      "provisionalSecurityId": "AKR-TICKER:WMS",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001604028",
-      "secTitle": "ADVANCED DRAINAGE SYSTEMS, INC.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"

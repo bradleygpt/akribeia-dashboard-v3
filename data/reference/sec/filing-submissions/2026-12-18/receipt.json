@@ -1,0 +1,123 @@
+{
+  "receiptSchemaVersion": "1.0.0",
+  "snapshotId": "2026-12-18",
+  "retrievedAt": "2026-12-18T14:16:48.938Z",
+  "sourcePolicy": {
+    "provider": "U.S. Securities and Exchange Commission",
+    "api": "EDGAR Submissions",
+    "access": "public-no-api-key",
+    "declaredUserAgent": true,
+    "maxRequestsPerSecond": 10,
+    "updateSchedule": "real-time-as-disseminated"
+  },
+  "sources": [
+    {
+      "cik": "0000046080",
+      "uri": "https://data.sec.gov/submissions/CIK0000046080.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0000046080.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "f1e34c86bc542327aad4aeda068dedc813bf427c2f823fb8471d3bb7a38aae1a",
+      "byteSize": 163669,
+      "recentFilingCount": 1000
+    },
+    {
+      "cik": "0000723125",
+      "uri": "https://data.sec.gov/submissions/CIK0000723125.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0000723125.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "ae15e3a945ad71fda32534f811171f4a1d9ab565cbb303c8c0dce4749e759c85",
+      "byteSize": 165572,
+      "recentFilingCount": 1006
+    },
+    {
+      "cik": "0000872589",
+      "uri": "https://data.sec.gov/submissions/CIK0000872589.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0000872589.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "dcc101004e551ccbaa78f7d46c364a1624611ce34d13e5dff593a44bebf8d249",
+      "byteSize": 160128,
+      "recentFilingCount": 1002
+    },
+    {
+      "cik": "0000875045",
+      "uri": "https://data.sec.gov/submissions/CIK0000875045.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0000875045.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "d51038d77fe411942170c93482318a424429cd185d5b3d9d1529c227557da191",
+      "byteSize": 159044,
+      "recentFilingCount": 1000
+    },
+    {
+      "cik": "0001141391",
+      "uri": "https://data.sec.gov/submissions/CIK0001141391.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001141391.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "cad482206120b42d871aa47755a87b3e25838722d3e445fe2569e80fdbb8718c",
+      "byteSize": 159973,
+      "recentFilingCount": 1001
+    },
+    {
+      "cik": "0001326801",
+      "uri": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001326801.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "8db2799292789e7a0c7d4b7f05e44abbe4a2c8053978775bd0993b0edac1c670",
+      "byteSize": 157050,
+      "recentFilingCount": 1000
+    },
+    {
+      "cik": "0001403161",
+      "uri": "https://data.sec.gov/submissions/CIK0001403161.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001403161.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "e051c18259b9eaed9eadb7d6de829eb4ba9fe6f7cb02fb9e7afe0a5b67c72acc",
+      "byteSize": 160838,
+      "recentFilingCount": 1011
+    },
+    {
+      "cik": "0001592386",
+      "uri": "https://data.sec.gov/submissions/CIK0001592386.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001592386.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "6b2087210a9e85b12af430953c03f8ce6252311a05101022f850f0c5b6127386",
+      "byteSize": 126411,
+      "recentFilingCount": 787
+    },
+    {
+      "cik": "0001692819",
+      "uri": "https://data.sec.gov/submissions/CIK0001692819.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001692819.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "2892e927f9c7e21f0f86397798e9145b5b252747bcb5aa437528a2c49ea1c633",
+      "byteSize": 160453,
+      "recentFilingCount": 1004
+    },
+    {
+      "cik": "0001737806",
+      "uri": "https://data.sec.gov/submissions/CIK0001737806.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001737806.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "1062b639d4f1825ddd62ec751dd79fde3191ba966c0cc235b66795cd3cc1ff9e",
+      "byteSize": 36838,
+      "recentFilingCount": 225
+    },
+    {
+      "cik": "0001937926",
+      "uri": "https://data.sec.gov/submissions/CIK0001937926.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0001937926.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "2c98a59122a36f1269aa32c78afde49f06fb1591cd46dd550949a08298ef263a",
+      "byteSize": 38908,
+      "recentFilingCount": 229
+    },
+    {
+      "cik": "0002023554",
+      "uri": "https://data.sec.gov/submissions/CIK0002023554.json",
+      "path": "data/reference/sec/filing-submissions/2026-12-18/CIK0002023554.json",
+      "retrievedAt": "2026-12-18T14:16:48.938Z",
+      "sha256": "36a2ad2c84fc06ac503b10978d53ad267e0fc239cb3114c3f052e06f58946a89",
+      "byteSize": 45420,
+      "recentFilingCount": 280
+    }
+  ]
+}
