@@ -2,14 +2,26 @@
 
 // UI DECISIONS 2026-08-10 (Bradley): the 12-month model output is displayed ONLY as a
 // percentile ranking ("12-Month ML Ranking") — see prolepsis-model.ts. No raw pred_12m
-// percentages and no target_* price levels may be rendered anywhere on this page.
+// percentages, no per-stream 12-month return levels and no target_* price levels may be
+// rendered anywhere on this page.
+//
+// P(beat) is a research column only (2026-12-18): no portfolio, top-8 basket or capital
+// sizing is shown. Its own as-of date is printed beside it, and a plain note says so when
+// that date is missing or differs from the predictions' effective date.
 
 import { useEffect, useMemo, useState } from "react";
 import {
+  PBEAT_DEFINITION,
   RANKING_EXPLAINER,
-  derivePercentileRanks,
   fmtPercentile,
+  parseProlepsisPayload,
+  pbeatAsOf,
+  prolepsisCoverage,
   streamBreakdown,
+  streamPools,
+  type ProlepsisCoverage,
+  type ProlepsisPayload,
+  type ProlepsisRow,
 } from "./prolepsis-model";
 import styles from "./prolepsis.module.css";
 
@@ -17,58 +29,11 @@ const PAGE_SIZE = 100;
 const LIVE_QUOTE_LIMIT = 120;
 const SCREENER_RENDER_CAP = 100;
 
-type SortKey =
-  "rank" | "ticker" | "sector" | "posterior" | "price" | "mlPercentile" | "returnAvailability";
+type SortKey = "rank" | "ticker" | "sector" | "posterior" | "price" | "mlPercentile";
 
 type SortDirection = "asc" | "desc";
-type ReturnFilter = "all" | "available" | "unavailable";
+type RankingFilter = "all" | "ranked" | "unranked";
 type SubTab = "overview" | "rankings" | "screener" | "detail";
-
-interface ProlepsisRow {
-  ticker: string;
-  sector?: string | null;
-  c78q_post: number;
-  c78q_rank: number;
-  current_price: number | null;
-  /** return-space level — used ONLY to derive the percentile ranking, never rendered */
-  pred_12m: number | null;
-  n_streams_active: number | null;
-  rsi14: number | null;
-  rsi2: number | null;
-  ret_5d: number | null;
-  ret_21d: number | null;
-  ret_63d: number | null;
-  ret_252d: number | null;
-  return_engine_available: boolean;
-  return_engine_unavailable_reason: string | null;
-  price_source: "as_of" | "unavailable";
-  price_as_of: string | null;
-  c78q_top8: number;
-}
-
-type RankedRow = ProlepsisRow & { pred_12m_rank: number | null };
-
-interface Coverage {
-  total_prolepsis_rows: number;
-  eligible_classifier_rows: number;
-  populated_posterior_rows: number;
-  return_engine_covered_rows: number;
-  return_engine_unavailable_rows: number;
-  target_basket_rows: number;
-  contract: {
-    p_beat_definition: string;
-    return_target_definition: string;
-    target_basket_role: string;
-  };
-}
-
-interface ProlepsisPayload {
-  generated_at: string;
-  effective_date: string;
-  n: number;
-  rows: ProlepsisRow[];
-  prolepsis_coverage: Coverage;
-}
 
 interface QuotesPayload {
   ok: boolean;
@@ -113,6 +78,10 @@ function signedPercent(value: number | null, digits = 1): string {
   return `${value >= 0 ? "+" : ""}${(value * 100).toFixed(digits)}%`;
 }
 
+function count(value: number | null): string {
+  return value === null ? "—" : value.toLocaleString("en-US");
+}
+
 function timestamp(value: string | null | undefined): string {
   if (!value) return "—";
   const parsed = new Date(value);
@@ -132,31 +101,35 @@ function compareNullable(left: number | null, right: number | null, direction: n
 }
 
 function sortRows(
-  rows: RankedRow[],
+  rows: ProlepsisRow[],
   sort: SortState,
   livePrices: Record<string, number>,
-): RankedRow[] {
+): ProlepsisRow[] {
   const direction = sort.direction === "asc" ? 1 : -1;
   return [...rows].sort((left, right) => {
     let comparison = 0;
     switch (sort.key) {
       case "rank":
-        comparison = left.c78q_rank - right.c78q_rank;
-        break;
+        return (
+          compareNullable(left.c78q_rank, right.c78q_rank, direction) ||
+          left.ticker.localeCompare(right.ticker)
+        );
       case "ticker":
         comparison = left.ticker.localeCompare(right.ticker);
         break;
       case "sector":
-        comparison = (left.sector ?? "").localeCompare(right.sector ?? "");
+        comparison = sectorLabel(left.sector).localeCompare(sectorLabel(right.sector));
         break;
       case "posterior":
-        comparison = left.c78q_post - right.c78q_post;
-        break;
+        return (
+          compareNullable(left.c78q_post, right.c78q_post, direction) ||
+          left.ticker.localeCompare(right.ticker)
+        );
       case "price":
         return (
           compareNullable(
-            livePrices[left.ticker] ?? left.current_price,
-            livePrices[right.ticker] ?? right.current_price,
+            livePrices[left.ticker] ?? left.price,
+            livePrices[right.ticker] ?? right.price,
             direction,
           ) || left.ticker.localeCompare(right.ticker)
         );
@@ -165,9 +138,6 @@ function sortRows(
           compareNullable(left.pred_12m_rank, right.pred_12m_rank, direction) ||
           left.ticker.localeCompare(right.ticker)
         );
-      case "returnAvailability":
-        comparison = Number(left.return_engine_available) - Number(right.return_engine_available);
-        break;
     }
     if (comparison !== 0) return comparison * direction;
     return left.ticker.localeCompare(right.ticker);
@@ -259,14 +229,7 @@ export function ProlepsisWorkbench() {
           signal: controller.signal,
         });
         if (!response.ok) throw new Error(`Artifact request failed (${response.status}).`);
-        const next = (await response.json()) as ProlepsisPayload;
-        if (
-          !Array.isArray(next.rows) ||
-          next.rows.length !== next.prolepsis_coverage.total_prolepsis_rows
-        ) {
-          throw new Error("Artifact coverage metadata does not reconcile with emitted rows.");
-        }
-        setPayload(next);
+        setPayload(parseProlepsisPayload(await response.json()));
       } catch (error) {
         if (controller.signal.aborted) return;
         setLoadError(error instanceof Error ? error.message : "Unable to load Prolepsis.");
@@ -279,13 +242,17 @@ export function ProlepsisWorkbench() {
   useEffect(() => {
     if (payload === null) return;
     const controller = new AbortController();
-    const candidates = [...payload.rows]
-      .sort((left, right) => left.c78q_rank - right.c78q_rank)
+    // Live quotes overlay the names highest in the P(beat) ranking; rows without a P(beat)
+    // rank are never candidates.
+    const candidates = payload.rows
+      .filter((row) => row.c78q_rank !== null)
+      .sort((left, right) => left.c78q_rank! - right.c78q_rank!)
       .slice(0, LIVE_QUOTE_LIMIT)
       .map(({ ticker }) => ticker);
 
     async function loadQuotes() {
       try {
+        if (candidates.length === 0) throw new Error("No P(beat)-ranked candidates.");
         const response = await fetch(
           `/api/v3/quotes?tickers=${encodeURIComponent(candidates.join(","))}`,
           { cache: "no-store", signal: controller.signal },
@@ -310,22 +277,15 @@ export function ProlepsisWorkbench() {
     return () => controller.abort();
   }, [payload]);
 
-  // The percentile pool contains only rows the return engine actually covered —
-  // rows flagged not_in_return_engine_artifact carry a null rank and never enter
-  // rankings or screener percentiles.
-  const rankedRows = useMemo<RankedRow[]>(
-    () => (payload === null ? [] : derivePercentileRanks(payload.rows)),
-    [payload],
-  );
+  const rows = useMemo<ProlepsisRow[]>(() => payload?.rows ?? [], [payload]);
+  const pools = useMemo(() => streamPools(rows), [rows]);
 
   const sectors = useMemo(
     () =>
-      payload === null
-        ? []
-        : [...new Set(payload.rows.map((row) => sectorLabel(row.sector)))].sort((left, right) =>
-            left.localeCompare(right),
-          ),
-    [payload],
+      [...new Set(rows.map((row) => sectorLabel(row.sector)))].sort((left, right) =>
+        left.localeCompare(right),
+      ),
+    [rows],
   );
 
   if (loadError !== null) {
@@ -345,7 +305,8 @@ export function ProlepsisWorkbench() {
     );
   }
 
-  const coverage = payload.prolepsis_coverage;
+  const coverage = prolepsisCoverage(payload.rows);
+  const asOf = pbeatAsOf(payload);
   const subTabs: [SubTab, string][] = [
     ["overview", "Overview"],
     ["rankings", "Rankings"],
@@ -356,7 +317,7 @@ export function ProlepsisWorkbench() {
   return (
     <div className={styles.page}>
       <section className={styles.hero}>
-        <p className={styles.eyebrow}>PROLEPSIS / 12-MONTH ML RANKING</p>
+        <p className={styles.eyebrow}>PROLEPSIS / 12-MONTH ML RANKING · ONE-MONTH P(BEAT)</p>
         <div>
           <h1>
             Ranked, <em>never a price target.</em>
@@ -366,35 +327,55 @@ export function ProlepsisWorkbench() {
             universe — not an expected return or price target. The ensemble's raw return outputs are
             mechanically conservative, so magnitudes carry no information; the cross-sectional
             ranking is the output V2 evaluates — an experimental research output, not validated by
-            V3 governance (research preview). P(beat) is the separate binary classifier's
-            probability of outperforming over 12 months.
+            V3 governance (research preview). P(beat) is a separate binary classifier's probability
+            that the stock's return over the next 21 trading days (about one month) lands in the top
+            22% of the eligible universe; it is a research column, not a portfolio.
           </p>
         </div>
         <dl>
           <div>
-            <dt>Classifier rows</dt>
-            <dd>{coverage.eligible_classifier_rows.toLocaleString("en-US")}</dd>
+            <dt>Universe rows</dt>
+            <dd>{count(coverage.total)}</dd>
           </div>
           <div>
             <dt>Populated P(beat)</dt>
-            <dd>{coverage.populated_posterior_rows.toLocaleString("en-US")}</dd>
+            <dd>
+              {count(coverage.withPbeat)}
+              <small>P(beat) as of {asOf.label}</small>
+            </dd>
           </div>
           <div>
-            <dt>Return-engine coverage</dt>
-            <dd>{coverage.return_engine_covered_rows.toLocaleString("en-US")}</dd>
+            <dt>12-month ranking</dt>
+            <dd>
+              {count(coverage.withRanking)}
+              <small>effective {payload.effective_date}</small>
+            </dd>
           </div>
           <div>
-            <dt>Coverage gaps</dt>
-            <dd>{coverage.return_engine_unavailable_rows.toLocaleString("en-US")}</dd>
+            <dt>Ranking gaps</dt>
+            <dd>{count(coverage.total - coverage.withRanking)}</dd>
           </div>
         </dl>
       </section>
 
+      {asOf.note !== null ? (
+        <p className={styles.asOfNote} role="note">
+          {asOf.note}
+        </p>
+      ) : null}
+
       <section className={styles.contract} aria-label="Prolepsis contract">
         <strong>P(beat)</strong>
-        <span>{coverage.contract.p_beat_definition}</span>
+        <span>
+          {PBEAT_DEFINITION} As of {asOf.label}
+          {payload.c78q_ranked !== null
+            ? `; the model ranked ${count(payload.c78q_ranked)} names that day.`
+            : "."}
+        </span>
         <strong>12-month ranking</strong>
-        <span>{RANKING_EXPLAINER}</span>
+        <span>
+          {RANKING_EXPLAINER} Effective {payload.effective_date}.
+        </span>
       </section>
 
       <nav className={styles.subTabs} aria-label="Prolepsis views">
@@ -414,7 +395,8 @@ export function ProlepsisWorkbench() {
       {subTab === "overview" ? (
         <OverviewBlock
           coverage={coverage}
-          rows={rankedRows}
+          pbeatAsOfLabel={asOf.label}
+          rows={rows}
           sectors={sectors}
           livePrices={livePrices}
           liveGeneratedAt={liveGeneratedAt}
@@ -423,18 +405,33 @@ export function ProlepsisWorkbench() {
       ) : null}
       {subTab === "rankings" ? (
         <RankingsBlock
-          rows={rankedRows}
+          rows={rows}
           livePrices={livePrices}
           effectiveDate={payload.effective_date}
+          pbeatAsOfLabel={asOf.label}
         />
       ) : null}
       {subTab === "screener" ? (
-        <ScreenerBlock rows={rankedRows} sectors={sectors} livePrices={livePrices} />
+        <ScreenerBlock
+          rows={rows}
+          sectors={sectors}
+          livePrices={livePrices}
+          pbeatAsOfLabel={asOf.label}
+        />
       ) : null}
-      {subTab === "detail" ? <DetailBlock rows={rankedRows} livePrices={livePrices} /> : null}
+      {subTab === "detail" ? (
+        <DetailBlock
+          rows={rows}
+          pools={pools}
+          livePrices={livePrices}
+          pbeatAsOfLabel={asOf.label}
+          pbeatRanked={payload.c78q_ranked}
+        />
+      ) : null}
 
       <footer className={styles.footer}>
         <span>Effective date: {payload.effective_date}</span>
+        <span>P(beat) as of: {asOf.label}</span>
         <span>Artifact generated: {timestamp(payload.generated_at)}</span>
         <span>Live quote failure never changes classifier coverage.</span>
       </footer>
@@ -445,14 +442,16 @@ export function ProlepsisWorkbench() {
 // ── Overview: the full sortable classifier universe ──────────────────────────
 function OverviewBlock({
   coverage,
+  pbeatAsOfLabel,
   rows,
   sectors,
   livePrices,
   liveGeneratedAt,
   liveStatus,
 }: {
-  coverage: Coverage;
-  rows: RankedRow[];
+  coverage: ProlepsisCoverage;
+  pbeatAsOfLabel: string;
+  rows: ProlepsisRow[];
   sectors: string[];
   livePrices: Record<string, number>;
   liveGeneratedAt: string | null;
@@ -461,7 +460,7 @@ function OverviewBlock({
   const [query, setQuery] = useState("");
   const [sector, setSector] = useState("all");
   const [minimumPosterior, setMinimumPosterior] = useState(0);
-  const [returnFilter, setReturnFilter] = useState<ReturnFilter>("all");
+  const [rankingFilter, setRankingFilter] = useState<RankingFilter>("all");
   const [sort, setSort] = useState<SortState>({ key: "rank", direction: "asc" });
   const [visible, setVisible] = useState(PAGE_SIZE);
 
@@ -476,13 +475,16 @@ function OverviewBlock({
         return false;
       }
       if (sector !== "all" && sectorLabel(row.sector) !== sector) return false;
-      if (row.c78q_post < minimumPosterior) return false;
-      if (returnFilter === "available" && !row.return_engine_available) return false;
-      if (returnFilter === "unavailable" && row.return_engine_available) return false;
+      // A row without P(beat) passes only while the minimum is zero.
+      if (minimumPosterior > 0 && (row.c78q_post === null || row.c78q_post < minimumPosterior)) {
+        return false;
+      }
+      if (rankingFilter === "ranked" && row.pred_12m_rank === null) return false;
+      if (rankingFilter === "unranked" && row.pred_12m_rank !== null) return false;
       return true;
     });
     return sortRows(matches, sort, livePrices);
-  }, [livePrices, minimumPosterior, query, returnFilter, rows, sector, sort]);
+  }, [livePrices, minimumPosterior, query, rankingFilter, rows, sector, sort]);
 
   function updateSort(key: SortKey) {
     setSort((current) =>
@@ -500,7 +502,7 @@ function OverviewBlock({
     setQuery("");
     setSector("all");
     setMinimumPosterior(0);
-    setReturnFilter("all");
+    setRankingFilter("all");
     setSort({ key: "rank", direction: "asc" });
     setVisible(PAGE_SIZE);
   }
@@ -513,7 +515,7 @@ function OverviewBlock({
         <div className={styles.controlHeading}>
           <div>
             <p className={styles.eyebrow}>FILTER / SORT / VERIFY</p>
-            <h2 id="prolepsis-controls">Interrogate the complete posterior universe</h2>
+            <h2 id="prolepsis-controls">Interrogate the complete classifier universe</h2>
           </div>
           <button type="button" onClick={resetControls}>
             Reset controls
@@ -564,17 +566,17 @@ function OverviewBlock({
             />
           </label>
           <label>
-            <span>Return-engine status</span>
+            <span>12-month ranking</span>
             <select
-              value={returnFilter}
+              value={rankingFilter}
               onChange={(event) => {
-                setReturnFilter(event.target.value as ReturnFilter);
+                setRankingFilter(event.target.value as RankingFilter);
                 setVisible(PAGE_SIZE);
               }}
             >
               <option value="all">All classifier rows</option>
-              <option value="available">Return engine covered</option>
-              <option value="unavailable">Return engine uncovered</option>
+              <option value="ranked">Ranked</option>
+              <option value="unranked">Not ranked</option>
             </select>
           </label>
         </form>
@@ -596,27 +598,32 @@ function OverviewBlock({
             </strong>
             <span>
               {liveStatus === "available"
-                ? `Top-${LIVE_QUOTE_LIMIT} candidate overlay · ${timestamp(liveGeneratedAt)}`
+                ? `Overlay for up to ${LIVE_QUOTE_LIMIT} names by P(beat) rank · ${timestamp(liveGeneratedAt)}`
                 : "As-of prices remain visible; model rows are never removed by quote failure."}
             </span>
           </div>
         </div>
 
         <p className={styles.noteLine}>
-          {coverage.return_engine_covered_rows.toLocaleString("en-US")} of{" "}
-          {coverage.total_prolepsis_rows.toLocaleString("en-US")} names carry return-engine
-          coverage; the rest are listed for completeness and are excluded from percentile rankings.
+          {count(coverage.withRanking)} of {count(coverage.total)} names carry a 12-month ranking
+          and {count(coverage.withPbeat)} carry P(beat) (as of {pbeatAsOfLabel}). A missing value
+          shows “—” and sorts last.
         </p>
 
         <div className={styles.tableWrap}>
           <table className={styles.table}>
             <caption className={styles.srOnly}>
-              Sortable full-universe Prolepsis classifier and 12-month ML ranking table
+              Sortable full-universe Prolepsis P(beat) and 12-month ML ranking table
             </caption>
             <thead>
               <tr>
                 <th scope="col">
-                  <SortButton label="Rank" sortKey="rank" active={sort} onChange={updateSort} />
+                  <SortButton
+                    label="P(beat) rank"
+                    sortKey="rank"
+                    active={sort}
+                    onChange={updateSort}
+                  />
                 </th>
                 <th scope="col">
                   <SortButton
@@ -629,13 +636,14 @@ function OverviewBlock({
                 <th scope="col">
                   <SortButton label="Sector" sortKey="sector" active={sort} onChange={updateSort} />
                 </th>
-                <th scope="col">
+                <th scope="col" title={PBEAT_DEFINITION}>
                   <SortButton
                     label="P(beat)"
                     sortKey="posterior"
                     active={sort}
                     onChange={updateSort}
                   />
+                  <small>as of {pbeatAsOfLabel}</small>
                 </th>
                 <th scope="col">
                   <SortButton label="Price" sortKey="price" active={sort} onChange={updateSort} />
@@ -649,24 +657,17 @@ function OverviewBlock({
                     onChange={updateSort}
                   />
                 </th>
-                <th scope="col">
-                  <SortButton
-                    label="Return engine"
-                    sortKey="returnAvailability"
-                    active={sort}
-                    onChange={updateSort}
-                  />
-                </th>
               </tr>
             </thead>
             <tbody>
               {filteredRows.slice(0, visible).map((row) => {
                 const livePrice = livePrices[row.ticker];
-                const displayedPrice = livePrice ?? row.current_price;
-                const priceSource = livePrice === undefined ? row.price_source : "live";
+                const displayedPrice = livePrice ?? row.price;
+                const priceSource =
+                  livePrice !== undefined ? "live" : row.price !== null ? "as_of" : "unavailable";
                 return (
                   <tr key={row.ticker}>
-                    <td className={styles.number}>{row.c78q_rank.toLocaleString("en-US")}</td>
+                    <td className={styles.number}>{count(row.c78q_rank)}</td>
                     <td>
                       <TickerLink ticker={row.ticker} />
                     </td>
@@ -683,28 +684,16 @@ function OverviewBlock({
                           <span
                             className={`${styles.sourceBadge} ${styles[`source_${priceSource}`]}`}
                           >
-                            {priceSource}
+                            {priceSource === "live" ? "live" : "as of"}
                           </span>
                           <small>
-                            {priceSource === "live" ? timestamp(liveGeneratedAt) : row.price_as_of}
+                            {priceSource === "live" ? timestamp(liveGeneratedAt) : "published file"}
                           </small>
                         </>
                       )}
                     </td>
                     <td>
                       <PercentileCell rank={row.pred_12m_rank} />
-                    </td>
-                    <td>
-                      {row.return_engine_available ? (
-                        <span className={styles.available}>Covered</span>
-                      ) : (
-                        <span
-                          className={styles.mute}
-                          title={row.return_engine_unavailable_reason ?? "not covered"}
-                        >
-                          —
-                        </span>
-                      )}
                     </td>
                   </tr>
                 );
@@ -731,10 +720,12 @@ function OverviewBlock({
 function PredTable({
   rows,
   livePrices,
+  pbeatAsOfLabel,
   startRank = 1,
 }: {
-  rows: RankedRow[];
+  rows: ProlepsisRow[];
   livePrices: Record<string, number>;
+  pbeatAsOfLabel: string;
   startRank?: number;
 }) {
   if (!rows.length) return <p className={styles.mute}>No rows.</p>;
@@ -750,14 +741,17 @@ function PredTable({
             <th scope="col" title={RANKING_EXPLAINER}>
               ML percentile (12mo)
             </th>
-            <th scope="col">P(beat)</th>
+            <th scope="col" title={PBEAT_DEFINITION}>
+              P(beat)
+              <small>as of {pbeatAsOfLabel}</small>
+            </th>
             <th scope="col">RSI14</th>
           </tr>
         </thead>
         <tbody>
           {rows.map((row, index) => {
             const livePrice = livePrices[row.ticker];
-            const displayedPrice = livePrice ?? row.current_price;
+            const displayedPrice = livePrice ?? row.price;
             return (
               <tr key={row.ticker}>
                 <td className={styles.number}>{startRank + index}</td>
@@ -794,20 +788,22 @@ function RankingsBlock({
   rows,
   livePrices,
   effectiveDate,
+  pbeatAsOfLabel,
 }: {
-  rows: RankedRow[];
+  rows: ProlepsisRow[];
   livePrices: Record<string, number>;
   effectiveDate: string;
+  pbeatAsOfLabel: string;
 }) {
-  const [count, setCount] = useState(25);
+  const [shown, setShown] = useState(25);
 
   const ranked = useMemo(() => {
     const valid = rows.filter((row) => row.pred_12m_rank !== null);
     return [...valid].sort((left, right) => right.pred_12m_rank! - left.pred_12m_rank!);
   }, [rows]);
 
-  const top = ranked.slice(0, count);
-  const bottom = ranked.slice(-count).reverse();
+  const top = ranked.slice(0, shown);
+  const bottom = ranked.slice(-shown).reverse();
 
   return (
     <section className={styles.results} aria-label="12-month ML rankings">
@@ -818,8 +814,8 @@ function RankingsBlock({
             type="button"
             key={value}
             className={styles.pill}
-            aria-pressed={count === value}
-            onClick={() => setCount(value)}
+            aria-pressed={shown === value}
+            onClick={() => setShown(value)}
           >
             {value}
           </button>
@@ -827,17 +823,17 @@ function RankingsBlock({
       </div>
 
       <div className={styles.card}>
-        <h3>Top {count} — 12-Month ML Ranking</h3>
+        <h3>Top {shown} — 12-Month ML Ranking</h3>
         <p className={styles.cardSub}>
           Highest-ranked names as of {effectiveDate}. {RANKING_EXPLAINER}
         </p>
-        <PredTable rows={top} livePrices={livePrices} />
+        <PredTable rows={top} livePrices={livePrices} pbeatAsOfLabel={pbeatAsOfLabel} />
       </div>
 
       <div className={styles.card}>
-        <h3>Bottom {count} — 12-Month ML Ranking</h3>
+        <h3>Bottom {shown} — 12-Month ML Ranking</h3>
         <p className={styles.cardSub}>Lowest-ranked names in the universe.</p>
-        <PredTable rows={bottom} livePrices={livePrices} />
+        <PredTable rows={bottom} livePrices={livePrices} pbeatAsOfLabel={pbeatAsOfLabel} />
       </div>
     </section>
   );
@@ -848,10 +844,12 @@ function ScreenerBlock({
   rows,
   sectors,
   livePrices,
+  pbeatAsOfLabel,
 }: {
-  rows: RankedRow[];
+  rows: ProlepsisRow[];
   sectors: string[];
   livePrices: Record<string, number>;
+  pbeatAsOfLabel: string;
 }) {
   const [sector, setSector] = useState("All");
   const [minPct, setMinPct] = useState(50);
@@ -869,7 +867,7 @@ function ScreenerBlock({
       <div className={styles.card}>
         <h3>Ranking Screener</h3>
         <p className={styles.cardSub}>
-          Filter the return-engine-covered universe by sector and minimum 12-month ML percentile.{" "}
+          Filter the ranked universe by sector and minimum 12-month ML percentile.{" "}
           {RANKING_EXPLAINER}
         </p>
         <div className={styles.screenerBar}>
@@ -907,7 +905,11 @@ function ScreenerBlock({
         <p className={styles.cardSub}>
           {sector} · 12-month ML percentile ≥ {minPct}
         </p>
-        <PredTable rows={filtered.slice(0, SCREENER_RENDER_CAP)} livePrices={livePrices} />
+        <PredTable
+          rows={filtered.slice(0, SCREENER_RENDER_CAP)}
+          livePrices={livePrices}
+          pbeatAsOfLabel={pbeatAsOfLabel}
+        />
         {filtered.length > SCREENER_RENDER_CAP ? (
           <p className={styles.mute}>
             Showing top {SCREENER_RENDER_CAP} of {filtered.length.toLocaleString("en-US")}.
@@ -921,10 +923,16 @@ function ScreenerBlock({
 // ── Stream Detail: per-ticker stream breakdown ───────────────────────────────
 function DetailBlock({
   rows,
+  pools,
   livePrices,
+  pbeatAsOfLabel,
+  pbeatRanked,
 }: {
-  rows: RankedRow[];
+  rows: ProlepsisRow[];
+  pools: ReadonlyMap<string, readonly number[]>;
   livePrices: Record<string, number>;
+  pbeatAsOfLabel: string;
+  pbeatRanked: number | null;
 }) {
   const [ticker, setTicker] = useState(
     () => rows.find((row) => row.pred_12m_rank !== null)?.ticker ?? rows[0]?.ticker ?? "",
@@ -932,20 +940,20 @@ function DetailBlock({
   const row = useMemo(() => rows.find((candidate) => candidate.ticker === ticker), [rows, ticker]);
 
   const streamRows = useMemo(
-    () => (row === undefined ? [] : streamBreakdown(row as unknown as Record<string, unknown>)),
-    [row],
+    () => (row === undefined ? [] : streamBreakdown(row, pools)),
+    [pools, row],
   );
 
-  const displayedPrice = row === undefined ? null : (livePrices[row.ticker] ?? row.current_price);
+  const displayedPrice = row === undefined ? null : (livePrices[row.ticker] ?? row.price);
 
   return (
     <section className={styles.results} aria-label="Per-stream breakdown">
       <div className={styles.card}>
         <h3>Per-Stream Breakdown</h3>
         <p className={styles.cardSub}>
-          Each active stream's z-scored signal and its calibrated 12-month output. Stream outputs
-          are model-internal diagnostics (return-space units, mechanically compressed) — only the
-          cross-sectional ranking they produce is meaningful.
+          Each active stream's z-scored signal and where its 12-month output ranks among the same
+          stream's outputs across the universe. Stream outputs are model-internal (return-space
+          units, mechanically compressed), so only their ranking is shown — never a return.
         </p>
 
         <label className={`${styles.lightControl} ${styles.tickerPicker}`}>
@@ -979,16 +987,20 @@ function DetailBlock({
                   <small>relative ranking, not expected return</small>
                 </dd>
               </div>
-              <div className={styles.tile}>
-                <dt>P(beat, 12m)</dt>
+              <div className={styles.tile} title={PBEAT_DEFINITION}>
+                <dt>P(beat), next 21 trading days</dt>
                 <dd>
                   <PosteriorCell post={row.c78q_post} />
-                  <small>rank {row.c78q_rank.toLocaleString("en-US")}</small>
+                  <small>
+                    rank {count(row.c78q_rank)}
+                    {pbeatRanked !== null ? ` of ${count(pbeatRanked)}` : ""} · top-22% odds · as of{" "}
+                    {pbeatAsOfLabel}
+                  </small>
                 </dd>
               </div>
               <div className={styles.tile}>
                 <dt>Streams active</dt>
-                <dd>{row.n_streams_active !== null ? Math.round(row.n_streams_active) : "—"}</dd>
+                <dd>{row.n_active !== null ? Math.round(row.n_active) : "—"}</dd>
               </div>
               <div className={styles.tile}>
                 <dt>RSI14</dt>
@@ -1001,9 +1013,7 @@ function DetailBlock({
             </dl>
 
             {streamRows.length === 0 ? (
-              <p className={styles.mute}>
-                No stream diagnostics for this name — it is outside the return-engine artifact.
-              </p>
+              <p className={styles.mute}>No stream diagnostics for this name.</p>
             ) : (
               <div className={styles.miniTableWrap}>
                 <table className={styles.miniTable}>
@@ -1011,7 +1021,9 @@ function DetailBlock({
                     <tr>
                       <th scope="col">Stream</th>
                       <th scope="col">Signal (z)</th>
-                      <th scope="col">Stream 12M (model units)</th>
+                      <th scope="col" title={RANKING_EXPLAINER}>
+                        Stream 12-mo percentile
+                      </th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1025,12 +1037,8 @@ function DetailBlock({
                         >
                           {stream.signal.toFixed(3)}
                         </td>
-                        <td
-                          className={`${styles.number} ${
-                            stream.p12m >= 0 ? styles.posText : styles.negText
-                          }`}
-                        >
-                          {signedPercent(stream.p12m)}
+                        <td>
+                          <PercentileCell rank={stream.percentile} />
                         </td>
                       </tr>
                     ))}

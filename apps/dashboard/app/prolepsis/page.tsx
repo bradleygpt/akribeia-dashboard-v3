@@ -4,7 +4,7 @@ import { ProlepsisWorkbench } from "./prolepsis-workbench";
 export const metadata = {
   title: "Prolepsis — Akribeia",
   description:
-    "Full-universe 12-month classifier posteriors with the 12-month ML percentile ranking (never an expected return or price target) and live-price provenance.",
+    "Full-universe 12-month ML percentile ranking (never an expected return or price target) beside P(beat), a research classifier's probability of a top-22% return over the next 21 trading days, each with its as-of date and live-price provenance.",
 };
 
 export default function ProlepsisPage() {

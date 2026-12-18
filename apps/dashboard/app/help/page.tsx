@@ -45,7 +45,7 @@ const routes = [
   [
     "Prolepsis",
     "/prolepsis",
-    "Explore all 1,178 classifier rows. P(beat) and return-forecast availability are separate fields.",
+    "Explore every classifier row V2 published. The 12-month ML ranking and the one-month P(beat) research column are separate fields, each shown with its own as-of date.",
   ],
   [
     "Macro",
