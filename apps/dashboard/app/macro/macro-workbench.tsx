@@ -2,9 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { compareNullable } from "../product-parity";
+import { forecastYears } from "./forecast-years";
 
 type Direction = "ascending" | "descending";
-type ForecastSortKey = "name" | "asOf" | "y2026" | "y2027" | "y2028" | "source";
+// Year columns come from the published consensus (forecast-years.ts), never a fixed list.
+type ForecastSortKey = "name" | "asOf" | `year:${string}` | "source";
 
 interface ReferenceEnvelope {
   ok?: boolean;
@@ -168,29 +170,18 @@ export function MacroWorkbench() {
   const labels = (consensus?.metric_labels as Record<string, string> | undefined) ?? {};
   const units = (consensus?.metric_units as Record<string, string> | undefined) ?? {};
   const metrics = Array.isArray(consensus?.metrics) ? (consensus.metrics as string[]) : [];
+  const years = forecastYears(consensus);
   const sortedForecasts = forecastRows.toSorted((left, right) => {
-    const values: Record<ForecastSortKey, string | number | null> = {
-      name: left.name,
-      asOf: left.asOf,
-      y2026: finite(left.values?.[forecastMetric]?.["2026"]),
-      y2027: finite(left.values?.[forecastMetric]?.["2027"]),
-      y2028: finite(left.values?.[forecastMetric]?.["2028"]),
-      source: left.source,
-    };
-    const rightValues: Record<ForecastSortKey, string | number | null> = {
-      name: right.name,
-      asOf: right.asOf,
-      y2026: finite(right.values?.[forecastMetric]?.["2026"]),
-      y2027: finite(right.values?.[forecastMetric]?.["2027"]),
-      y2028: finite(right.values?.[forecastMetric]?.["2028"]),
-      source: right.source,
+    const sortValue = (row: ForecastRow): string | number | null => {
+      const key = forecastSort.key;
+      if (key === "name") return row.name;
+      if (key === "asOf") return row.asOf;
+      if (key === "source") return row.source;
+      return finite(row.values?.[forecastMetric]?.[key.slice("year:".length)]);
     };
     return (
-      compareValues(
-        values[forecastSort.key],
-        rightValues[forecastSort.key],
-        forecastSort.direction,
-      ) || left.id.localeCompare(right.id)
+      compareValues(sortValue(left), sortValue(right), forecastSort.direction) ||
+      left.id.localeCompare(right.id)
     );
   });
 
@@ -299,26 +290,30 @@ export function MacroWorkbench() {
               </caption>
               <thead>
                 <tr>
-                  {(["name", "asOf", "y2026", "y2027", "y2028", "source"] as ForecastSortKey[]).map(
-                    (key) => (
-                      <SortButton
-                        key={key}
-                        column={key}
-                        label={
-                          {
-                            name: "Forecaster",
-                            asOf: "As of",
-                            y2026: "2026",
-                            y2027: "2027",
-                            y2028: "2028",
-                            source: "Source",
-                          }[key]
-                        }
-                        sort={forecastSort}
-                        onSort={setForecastSort}
-                      />
-                    ),
-                  )}
+                  {(
+                    [
+                      "name",
+                      "asOf",
+                      ...years.map((year) => `year:${year}` as const),
+                      "source",
+                    ] as ForecastSortKey[]
+                  ).map((key) => (
+                    <SortButton
+                      key={key}
+                      column={key}
+                      label={
+                        key === "name"
+                          ? "Forecaster"
+                          : key === "asOf"
+                            ? "As of"
+                            : key === "source"
+                              ? "Source"
+                              : key.slice("year:".length)
+                      }
+                      sort={forecastSort}
+                      onSort={setForecastSort}
+                    />
+                  ))}
                 </tr>
               </thead>
               <tbody>
@@ -329,7 +324,7 @@ export function MacroWorkbench() {
                       <small>{row.live ? "Live at bake time" : "Dated curated snapshot"}</small>
                     </th>
                     <td>{row.asOf ?? "Unavailable"}</td>
-                    {["2026", "2027", "2028"].map((year) => {
+                    {years.map((year) => {
                       const value = finite(row.values?.[forecastMetric]?.[year]);
                       return (
                         <td key={year}>
