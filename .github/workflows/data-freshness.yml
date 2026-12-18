@@ -1,11 +1,14 @@
 name: Data freshness dead-man
 
-# Alerts when the ACTIVE build's data on main is past its own freshness window, or a
-# point-in-time refresh PR has waited more than 36 hours. Before this workflow (audit
+# Alerts when the ACTIVE build's data on main is past its own freshness window, the Prolepsis
+# page's predictions lag the latest served month-end, or a point-in-time refresh PR has
+# waited more than 36 hours. Before this workflow (audit
 # 2026-10-20, findings E1/E2) nothing alerted: main's data sat past its 7-day window for
 # about 33 of 54 days, 14 of them with every run green, and refresh PRs waited up to 19
 # days unmerged. A failure opens one issue, or comments on the open one; a pass closes it
 # (2026-11-02: #103 stayed open after recovery because nothing closed it).
+# The Prolepsis check (2026-12-18) exists because the page served July predictions into
+# December with nothing alerting. The alert issue keeps its title so an open one still matches.
 
 on:
   workflow_dispatch:
@@ -34,7 +37,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Check the active build and waiting refresh PRs
+      - name: Check the active build, the Prolepsis month-end and waiting refresh PRs
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -45,6 +48,10 @@ jobs:
             echo "- $verdict" >> "$problems"
           fi
           echo "$verdict" >> "$GITHUB_STEP_SUMMARY"
+          if ! prolepsis=$(node scripts/data-freshness.node.mjs --prolepsis); then
+            echo "- $prolepsis" >> "$problems"
+          fi
+          echo "$prolepsis" >> "$GITHUB_STEP_SUMMARY"
           waiting=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 \
             --json number,headRefName,createdAt \
             --jq '[.[] | select(.headRefName | startswith("automation/point-in-time-refresh-"))
@@ -91,5 +98,5 @@ jobs:
           if [[ -n "$existing" ]]; then
             run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             gh issue close "$existing" --repo "$GITHUB_REPOSITORY" --reason completed \
-              --comment "Recovered: $run_url passed (active build inside its freshness window, no refresh PR waiting more than 36 h)."
+              --comment "Recovered: $run_url passed (active build inside its freshness window, Prolepsis predictions at the latest served month-end, no refresh PR waiting more than 36 h)."
           fi

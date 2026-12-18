@@ -8,6 +8,12 @@
 // data/observations/current/ together with an updated pipeline recipe at
 // data/preview/vertical-slice-build.json.
 //
+// The same pinned akribeia-data commit also carries V2's mlpred.json (the 12-month ML
+// ranking and P(beat) the Prolepsis page shows). It is fetched the same way, verified against
+// the manifest's digest, and written byte-for-byte to apps/dashboard/public/data/mlpred.json,
+// so the page's predictions move with every refresh (2026-12-18: the page served a one-off
+// July handoff file until then, because nothing rebuilt it).
+//
 // Source of the bake metadata: one V2 source commit (--v2-commit). The nightly
 // bake commits public/data/meta.json and public/data/freshness_manifest.json to
 // bradleygpt/quant-dashboard-pro-v2, and the manifest's `blob` block names the
@@ -17,14 +23,14 @@
 // from the deployed V2 app, which returns HTTP 402 DEPLOYMENT_DISABLED since
 // 2026-10-14 and failed every scheduled refresh from then on.
 //
-// No new upstream data: when all three universe partitions are byte-identical to the
-// active observation's, nothing is ingested. A later bake date gets a "no new upstream data"
+// No new upstream data: when all three universe partitions and mlpred.json are byte-identical
+// to the active observation's, nothing is ingested. A later bake date gets a "no new upstream data"
 // record under data/evidence/upstream-stalls/ (it adds nothing to the prospective count);
 // the same date again is "already-observed". stdout's JSON names the disposition.
 //
 // Fail-closed: any fetch failure, shape mismatch, commit or digest mismatch
-// between the V2 manifest and the universe files, or stale generated_at aborts
-// without touching the observation directory or the recipe.
+// between the V2 manifest and the universe files or mlpred.json, or stale generated_at
+// aborts without touching the observation directory, the recipe or mlpred.json.
 //
 // The immutable V2-to-V3 parity fixtures under data/reference/v2-baseline are
 // never modified by this script.
@@ -48,6 +54,8 @@ const OBS_DIR = "data/observations/current";
 const STAGE_DIR = "data/observations/.staging";
 const STALL_DIR = "data/evidence/upstream-stalls";
 const PUBLIC_STALL_DIR = "apps/dashboard/public/data/evidence/upstream-stalls";
+const MLPRED_NAME = "mlpred.json";
+const MLPRED_PATH = "apps/dashboard/public/data/mlpred.json";
 const STALL_PROJECTION_PATH = "apps/dashboard/app/generated/active-upstream-stalls.json";
 
 const V2_REPOSITORY = "bradleygpt/quant-dashboard-pro-v2";
@@ -179,6 +187,38 @@ for (const floor of FLOORS) {
   };
 }
 
+// ---- mlpred.json (Prolepsis) -------------------------------------------------
+// Only with --v2-commit: the manifest's digest is what makes the bytes trustworthy. The
+// bytes are kept exactly as fetched; the checks below only refuse a file the page cannot read.
+let mlpred = null;
+if (blob) {
+  const url = `https://cdn.jsdelivr.net/gh/${BULK_DATA_REPOSITORY}@${dataCommit}/data/${MLPRED_NAME}`;
+  const pinned = blob.files[MLPRED_NAME];
+  if (!pinned || !/^[0-9a-f]{64}$/.test(pinned.sha256 ?? "")) {
+    throw new Error(`V2 ${v2Commit} pins no SHA-256 for ${MLPRED_NAME}`);
+  }
+  const bytes = await fetchBytes(url);
+  if (sha256(bytes) !== pinned.sha256) {
+    throw new Error(`${MLPRED_NAME} does not match the SHA-256 V2 ${v2Commit} pins for it`);
+  }
+  const parsed = JSON.parse(bytes.toString("utf8"));
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(parsed?.effective_date ?? "")) {
+    throw new Error(`${MLPRED_NAME} has no effective_date`);
+  }
+  if (!Array.isArray(parsed.rows) || parsed.rows.length === 0 || parsed.n !== parsed.rows.length) {
+    throw new Error(`${MLPRED_NAME} row count does not match its n`);
+  }
+  mlpred = {
+    bytes,
+    url,
+    rows: parsed.rows.length,
+    effectiveDate: parsed.effective_date,
+    pbeatAsOf: typeof parsed.c78q_as_of === "string" ? parsed.c78q_as_of : null,
+    pbeatRows: parsed.rows.filter((row) => typeof row?.c78q_post === "number").length,
+    asOf: pinned.as_of ?? null,
+  };
+}
+
 // The universe files and meta must describe the same bake: every partition's
 // row set is produced in the same nightly chain that stamps meta.generated_at.
 // The bulk repo carries no per-file commit stamp, so the receipt binds the
@@ -198,6 +238,9 @@ const dataAsOf = blob ? `${asOfDates.toSorted()[0]}T00:00:00Z` : undefined;
 // to the active observation's, a later bake date is not a new observation. Nothing is
 // ingested; a "no new upstream data" record is written instead so the stall stays visible.
 // It adds nothing to the prospective count or the maturity gates (no build, no ledger date).
+// mlpred.json counts as upstream data too (2026-12-18): a new predictions/P(beat) publish over
+// unchanged universe files is ingested, so the page refreshes. An active observation recorded
+// before mlpred.json was ingested has no mlpred digest, so its first refresh ingests.
 const readJsonIfPresent = async (path) => {
   try {
     return JSON.parse(await readFile(path, "utf8"));
@@ -210,11 +253,14 @@ const activeProvenance = await readJsonIfPresent(resolve(OBS_DIR, "provenance.js
 const universeSha256 = Object.fromEntries(
   Object.entries(files).map(([name, f]) => [name, sha256(f.bytes)]),
 );
+const mlpredSha256 = mlpred === null ? null : sha256(mlpred.bytes);
 const upstreamUnchanged =
   activeProvenance !== null &&
   Object.entries(universeSha256).every(
     ([name, digest]) => activeProvenance.files?.[name]?.sha256 === digest,
-  );
+  ) &&
+  // The legacy form reads no manifest, so it cannot see mlpred.json and compares the universe only.
+  (mlpred === null || activeProvenance.mlpred?.sha256 === mlpredSha256);
 if (upstreamUnchanged) {
   const observationDate = observedAt.toISOString().slice(0, 10);
   const activeDate = String(activeProvenance.observed_at).slice(0, 10);
@@ -239,7 +285,7 @@ if (upstreamUnchanged) {
     dataAsOf: dataAsOf ?? null,
     universeSha256,
     unchangedSince: { observationDate: activeDate, buildId: activeRecipe.buildId },
-    reason: `Every V2 universe partition is byte-identical to the ${activeDate} observation's. This date adds nothing to the prospective count or the maturity gates.`,
+    reason: `Every V2 universe partition${mlpred ? " and mlpred.json" : ""} is byte-identical to the ${activeDate} observation's. This date adds nothing to the prospective count or the maturity gates.`,
   };
   const stallPaths = [STALL_DIR, PUBLIC_STALL_DIR].map((dir) =>
     resolve(dir, `${observationDate}.json`),
@@ -284,6 +330,7 @@ for (const [name, f] of Object.entries(files)) {
   await writeFile(resolve(STAGE_DIR, name), f.bytes);
 }
 await writeFile(resolve(STAGE_DIR, "meta.json"), metaBytes);
+if (mlpred) await writeFile(resolve(STAGE_DIR, MLPRED_NAME), mlpred.bytes);
 
 const provenance = {
   kind: "v2-point-in-time-observation",
@@ -318,9 +365,31 @@ const provenance = {
     ]),
   ),
   meta: { sha256: sha256(metaBytes), bytes: metaBytes.length },
+  // Kept apart from `files` (the universe partitions every consumer iterates).
+  ...(mlpred
+    ? {
+        mlpred: {
+          path: MLPRED_PATH,
+          sha256: mlpredSha256,
+          bytes: mlpred.bytes.length,
+          rows: mlpred.rows,
+          effective_date: mlpred.effectiveDate,
+          c78q_as_of: mlpred.pbeatAsOf,
+          c78q_rows: mlpred.pbeatRows,
+          url: mlpred.url,
+          ...(mlpred.asOf ? { as_of: mlpred.asOf } : {}),
+        },
+      }
+    : {}),
 };
 await writeFile(resolve(STAGE_DIR, "provenance.json"), JSON.stringify(provenance, null, 2) + "\n");
 
+// mlpred.json is staged with the observation and moved out first: rename() over the old file
+// replaces it in one step, so the page never reads a partial file.
+if (mlpred) {
+  await mkdir(resolve(MLPRED_PATH, ".."), { recursive: true });
+  await rename(resolve(STAGE_DIR, MLPRED_NAME), MLPRED_PATH);
+}
 await rm(OBS_DIR, { recursive: true, force: true });
 await rename(STAGE_DIR, OBS_DIR);
 
@@ -354,6 +423,14 @@ process.stdout.write(
       v2SourceCommit: meta.source_commit,
       bulkDataCommit: dataCommit,
       rows: Object.fromEntries(Object.entries(files).map(([n, f]) => [n, f.rows])),
+      mlpred: mlpred
+        ? {
+            effectiveDate: mlpred.effectiveDate,
+            pbeatAsOf: mlpred.pbeatAsOf,
+            rows: mlpred.rows,
+            pbeatRows: mlpred.pbeatRows,
+          }
+        : null,
     },
     null,
     2,
