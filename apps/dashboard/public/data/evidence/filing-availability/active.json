@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
+  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
   "modelVersion": "3.1.0",
-  "generatedAt": "2026-12-18T14:16:48.938Z",
-  "decisionCutoffAt": "2026-12-18T10:46:21Z",
+  "generatedAt": "2026-12-19T11:00:41.047Z",
+  "decisionCutoffAt": "2026-12-19T10:18:43Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-18/receipt.json",
-    "sha256": "ef764ddb2f712e5458446db92aff2b645d3f4bf2e953255b9699b6991318e6fe",
-    "snapshotId": "2026-12-18",
-    "retrievedAt": "2026-12-18T14:16:48.938Z"
+    "path": "data/reference/sec/filing-submissions/2026-12-19/receipt.json",
+    "sha256": "b7982a5aea0a0a568dfb0d19cde3180cff9e505faed31d2bdaba85030edd5f70",
+    "snapshotId": "2026-12-19",
+    "retrievedAt": "2026-12-19T11:00:41.047Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -197,7 +197,7 @@
       "tickerPresentInSubmission": true,
       "latestPeriodic": null,
       "latestCurrent": null,
-      "filingsAfterCutoffExcluded": 1
+      "filingsAfterCutoffExcluded": 0
     },
     {
       "ticker": "REGN",
@@ -347,7 +347,7 @@
     "tickerVerifiedCount": 12,
     "periodicFilingAvailableCount": 11,
     "currentFilingAvailableCount": 11,
-    "excludedPostCutoffFilingCount": 1,
+    "excludedPostCutoffFilingCount": 0,
     "submissionCoverage": 1
   },
   "limitations": [

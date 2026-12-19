@@ -1,0 +1,361 @@
+{
+  "reportSchemaVersion": "1.0.0",
+  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
+  "modelVersion": "3.1.0",
+  "generatedAt": "2026-12-19T11:00:41.047Z",
+  "decisionCutoffAt": "2026-12-19T10:18:43Z",
+  "status": "partial-retrospective-metadata",
+  "historicalValidationEligible": false,
+  "sourceReceipt": {
+    "path": "data/reference/sec/filing-submissions/2026-12-19/receipt.json",
+    "sha256": "b7982a5aea0a0a568dfb0d19cde3180cff9e505faed31d2bdaba85030edd5f70",
+    "snapshotId": "2026-12-19",
+    "retrievedAt": "2026-12-19T11:00:41.047Z"
+  },
+  "selection": {
+    "policy": "dashboard-top-scores-and-active-portfolio",
+    "topScoreTickerCount": 12,
+    "portfolioTickerCount": 9,
+    "selectedTickerCount": 12,
+    "submissionHistoryCount": 12,
+    "unmatchedTickerCount": 0
+  },
+  "entries": [
+    {
+      "ticker": "BAM",
+      "provisionalSecurityId": "AKR-TICKER:BAM",
+      "cik": "0001937926",
+      "secName": "Brookfield Asset Management Ltd.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001628280-26-071827",
+        "form": "10-Q",
+        "filingDate": "2026-11-09",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-06T23:45:52.000Z",
+        "primaryDocument": "bam-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001171843-26-008049",
+        "form": "8-K",
+        "filingDate": "2026-12-15",
+        "reportDate": "2026-12-15",
+        "acceptedAt": "2026-12-15T11:45:16.000Z",
+        "primaryDocument": "f8k_121526.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "BIIB",
+      "provisionalSecurityId": "AKR-TICKER:BIIB",
+      "cik": "0000875045",
+      "secName": "BIOGEN INC.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0000875045-26-000096",
+        "form": "10-Q",
+        "filingDate": "2026-10-28",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-28T10:23:04.000Z",
+        "primaryDocument": "biib-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0000875045-26-000094",
+        "form": "8-K",
+        "filingDate": "2026-10-28",
+        "reportDate": "2026-10-28",
+        "acceptedAt": "2026-10-28T10:07:33.000Z",
+        "primaryDocument": "biib-20261028.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "HAS",
+      "provisionalSecurityId": "AKR-TICKER:HAS",
+      "cik": "0000046080",
+      "secName": "HASBRO, INC.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0000046080-26-000065",
+        "form": "10-Q",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-09-27",
+        "acceptedAt": "2026-10-29T20:06:41.000Z",
+        "primaryDocument": "has-20260927.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0000046080-26-000062",
+        "form": "8-K",
+        "filingDate": "2026-10-27",
+        "reportDate": "2026-10-27",
+        "acceptedAt": "2026-10-27T20:04:22.000Z",
+        "primaryDocument": "has-20261027.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "MA",
+      "provisionalSecurityId": "AKR-TICKER:MA",
+      "cik": "0001141391",
+      "secName": "Mastercard Inc",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001141391-26-000124",
+        "form": "10-Q",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-29T14:19:30.000Z",
+        "primaryDocument": "ma-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001141391-26-000122",
+        "form": "8-K",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-10-29",
+        "acceptedAt": "2026-10-29T12:04:22.000Z",
+        "primaryDocument": "ma-20261029.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "META",
+      "provisionalSecurityId": "AKR-TICKER:META",
+      "cik": "0001326801",
+      "secName": "Meta Platforms, Inc.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001628280-26-066773",
+        "form": "10-Q",
+        "filingDate": "2026-10-22",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-22T00:00:08.000Z",
+        "primaryDocument": "meta-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001628280-26-077948",
+        "form": "8-K",
+        "filingDate": "2026-12-08",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-08T21:38:52.000Z",
+        "primaryDocument": "meta-20261203.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "MU",
+      "provisionalSecurityId": "AKR-TICKER:MU",
+      "cik": "0000723125",
+      "secName": "MICRON TECHNOLOGY INC",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0000723125-26-000044",
+        "form": "10-Q",
+        "filingDate": "2026-12-18",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-18T00:07:14.000Z",
+        "primaryDocument": "mu-20261203.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0000723125-26-000042",
+        "form": "8-K",
+        "filingDate": "2026-12-17",
+        "reportDate": "2026-12-17",
+        "acceptedAt": "2026-12-17T21:02:00.000Z",
+        "primaryDocument": "mu-20261217.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "PDD",
+      "provisionalSecurityId": "AKR-TICKER:PDD",
+      "cik": "0001737806",
+      "secName": "PDD Holdings Inc.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": null,
+      "latestCurrent": null,
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "REGN",
+      "provisionalSecurityId": "AKR-TICKER:REGN",
+      "cik": "0000872589",
+      "secName": "REGENERON PHARMACEUTICALS, INC.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0000872589-26-000034",
+        "form": "10-Q",
+        "filingDate": "2026-10-30",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-30T10:55:31.000Z",
+        "primaryDocument": "regn-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0000872589-26-000032",
+        "form": "8-K",
+        "filingDate": "2026-10-30",
+        "reportDate": "2026-10-30",
+        "acceptedAt": "2026-10-30T10:50:20.000Z",
+        "primaryDocument": "regn-20261030.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "SNDK",
+      "provisionalSecurityId": "AKR-TICKER:SNDK",
+      "cik": "0002023554",
+      "secName": "Sandisk Corp",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001628280-26-068601",
+        "form": "10-Q",
+        "filingDate": "2026-10-30",
+        "reportDate": "2026-10-02",
+        "acceptedAt": "2026-10-30T20:42:14.000Z",
+        "primaryDocument": "sndk-20261002.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001628280-26-075127",
+        "form": "8-K",
+        "filingDate": "2026-11-19",
+        "reportDate": "2026-11-19",
+        "acceptedAt": "2026-11-19T22:10:51.000Z",
+        "primaryDocument": "sndk-20261119.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "V",
+      "provisionalSecurityId": "AKR-TICKER:V",
+      "cik": "0001403161",
+      "secName": "VISA INC.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001403161-26-000134",
+        "form": "10-K",
+        "filingDate": "2026-11-05",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-05T21:07:24.000Z",
+        "primaryDocument": "v-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001403161-26-000143",
+        "form": "8-K",
+        "filingDate": "2026-11-23",
+        "reportDate": "2026-11-18",
+        "acceptedAt": "2026-11-23T21:13:18.000Z",
+        "primaryDocument": "v-20261118.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "VIRT",
+      "provisionalSecurityId": "AKR-TICKER:VIRT",
+      "cik": "0001592386",
+      "secName": "Virtu Financial, Inc.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001592386-26-000034",
+        "form": "10-Q",
+        "filingDate": "2026-11-06",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-06T21:48:07.000Z",
+        "primaryDocument": "virt-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001104659-26-135778",
+        "form": "8-K",
+        "filingDate": "2026-12-09",
+        "reportDate": "2026-12-08",
+        "acceptedAt": "2026-12-09T13:30:23.000Z",
+        "primaryDocument": "tm2631385d1_8k.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "VST",
+      "provisionalSecurityId": "AKR-TICKER:VST",
+      "cik": "0001692819",
+      "secName": "Vistra Corp.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001692819-26-000025",
+        "form": "10-Q",
+        "filingDate": "2026-11-09",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-06T22:46:46.000Z",
+        "primaryDocument": "vistra-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001140361-26-044139",
+        "form": "8-K",
+        "filingDate": "2026-11-16",
+        "reportDate": "2026-11-16",
+        "acceptedAt": "2026-11-16T19:32:44.000Z",
+        "primaryDocument": "ef20085745_8k.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    }
+  ],
+  "unmatched": [],
+  "coverage": {
+    "selectedTickerCount": 12,
+    "submissionHistoryCount": 12,
+    "tickerVerifiedCount": 12,
+    "periodicFilingAvailableCount": 11,
+    "currentFilingAvailableCount": 11,
+    "excludedPostCutoffFilingCount": 0,
+    "submissionCoverage": 1
+  },
+  "limitations": [
+    "This is a retrospective metadata capture, not proof that the research pipeline acquired each filing at its acceptance time.",
+    "EDGAR acceptance time is used as the earliest supported availability boundary; vendor processing and model ingestion latency are not measured.",
+    "Coverage is limited to operating-company CIKs in the visible top-score and active-portfolio set, not the full 643-security universe.",
+    "Current SEC submission histories can be revised and do not provide a versioned as-was API snapshot.",
+    "Filing availability alone does not resolve survivorship, identity history, corporate actions, benchmark, execution-cost, or walk-forward controls."
+  ],
+  "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
+}
