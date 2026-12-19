@@ -1,0 +1,379 @@
+{
+  "evidenceSchemaVersion": "1.0.0",
+  "asOfDate": "2026-12-19",
+  "recordedAt": "2026-12-19T10:59:35Z",
+  "build": {
+    "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
+    "schemaVersion": "3.0.0",
+    "modelVersion": "3.1.0",
+    "generatedAt": "2026-12-19T10:59:35Z",
+    "publishedAt": "2026-12-19T10:59:35Z",
+    "status": "healthy",
+    "publicationDecision": "publish"
+  },
+  "source": {
+    "dataset": "V2 production baseline — $10B+ universe",
+    "repositoryPath": "data/observations/current/universe_floor10.json",
+    "sourceCommit": "9c1917e",
+    "contentSha256": "677c1c2f07cb5ecd72feffcaf95f10e11d5bc1de6510d44440784a925b252c1c",
+    "observedAt": "2026-12-19T10:18:43Z",
+    "dataAsOf": "2026-12-18T00:00:00Z",
+    "rowCount": 628,
+    "freshnessStatus": "current",
+    "ageSeconds": 125975,
+    "maxAgeSeconds": 604800
+  },
+  "artifacts": [
+    {
+      "name": "dashboard",
+      "path": "dashboard.json",
+      "sha256": "9031a70681554c8a4c78c0cc05bb67c00968f3126c324c91f9c543b8e25c9197",
+      "byteSize": 13375,
+      "rowCount": 1
+    },
+    {
+      "name": "portfolio",
+      "path": "portfolio.json",
+      "sha256": "d073c8595c0426ad7568618b914e9e5d5363ed2786632a8288e5880bd0a9d391",
+      "byteSize": 9458,
+      "rowCount": 9
+    },
+    {
+      "name": "scores",
+      "path": "scores.json",
+      "sha256": "450b8fe6efef059e39a8f857706e65f075287b3a7c696cb42049ae4c498d41e2",
+      "byteSize": 861957,
+      "rowCount": 628
+    }
+  ],
+  "scoring": {
+    "method": "weighted-five-pillar",
+    "weights": {
+      "valuation": 0.2,
+      "growth": 0.2,
+      "profitability": 0.2,
+      "momentum": 0.2,
+      "revisions": 0.2
+    },
+    "missingDataPolicy": "renormalize-explicitly",
+    "minimumCoverage": 0.6,
+    "eligibleNormalization": "available-weight",
+    "eligibleSecurities": 573,
+    "excludedSecurities": 55,
+    "notApplicableSecurities": 55,
+    "averageCoverage": 0.9947643979057592,
+    "factorCoverage": [
+      {
+        "pillar": "valuation",
+        "sourceField": "pillars.Valuation",
+        "weight": 0.2,
+        "availableSecurities": 573,
+        "missingSecurities": 0,
+        "coverage": 1
+      },
+      {
+        "pillar": "growth",
+        "sourceField": "pillars.Growth",
+        "weight": 0.2,
+        "availableSecurities": 571,
+        "missingSecurities": 2,
+        "coverage": 0.9965095986038395
+      },
+      {
+        "pillar": "profitability",
+        "sourceField": "pillars.Profitability",
+        "weight": 0.2,
+        "availableSecurities": 572,
+        "missingSecurities": 1,
+        "coverage": 0.9982547993019197
+      },
+      {
+        "pillar": "momentum",
+        "sourceField": "pillars.Momentum",
+        "weight": 0.2,
+        "availableSecurities": 561,
+        "missingSecurities": 12,
+        "coverage": 0.9790575916230366
+      },
+      {
+        "pillar": "revisions",
+        "sourceField": "pillars.EPS Revisions",
+        "weight": 0.2,
+        "availableSecurities": 573,
+        "missingSecurities": 0,
+        "coverage": 1
+      }
+    ]
+  },
+  "portfolio": {
+    "constraints": {
+      "maxPositionWeight": 0.12,
+      "maxSectorWeight": 0.3
+    },
+    "totalWeight": 1,
+    "totalWeightUnits": 1000000000,
+    "positions": [
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "score": 9.727142857142857,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 859.81,
+        "marketCapB": 975.8,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "HAS",
+        "name": "Hasbro, Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Leisure",
+        "score": 8.977142857142857,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 115.15,
+        "marketCapB": 16.1,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "PDD",
+        "name": "PDD Holdings Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Internet Retail",
+        "score": 8.83,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 86.29,
+        "marketCapB": 122.8,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "VST",
+        "name": "Vistra Corp.",
+        "sector": "Utilities",
+        "industry": "Utilities - Independent Power Producers",
+        "score": 8.637142857142859,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 135.5,
+        "marketCapB": 46,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "VIRT",
+        "name": "Virtu Financial, Inc.",
+        "sector": "Financial Services",
+        "industry": "Capital Markets",
+        "score": 8.59952380952381,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 53.78,
+        "marketCapB": 11.7,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "BAM",
+        "name": "Brookfield Asset Management Inc",
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "score": 8.544761904761906,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 49.91,
+        "marketCapB": 79.8,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation",
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "score": 8.541904761904762,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 96.55,
+        "marketCapB": 109.9,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "MA",
+        "name": "Mastercard Incorporated",
+        "sector": "Financial Services",
+        "industry": "Credit Services",
+        "score": 8.493333333333334,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 645.77,
+        "marketCapB": 562.6,
+        "weight": 0.06,
+        "weightUnits": 60000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "BIIB",
+        "name": "Biogen Inc.",
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - General",
+        "score": 8.476190476190476,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 296.52,
+        "marketCapB": 43.8,
+        "weight": 0.1,
+        "weightUnits": 100000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      }
+    ],
+    "sectorWeights": {
+      "Consumer Cyclical": 0.24,
+      "Financial Services": 0.3,
+      "Healthcare": 0.1,
+      "Technology": 0.24,
+      "Utilities": 0.12
+    },
+    "sectorWeightUnits": {
+      "Consumer Cyclical": 240000000,
+      "Financial Services": 300000000,
+      "Healthcare": 100000000,
+      "Technology": 240000000,
+      "Utilities": 120000000
+    },
+    "construction": {
+      "method": "ranked-greedy-integer-units-v1",
+      "weightScale": 1000000000,
+      "candidateCount": 573,
+      "sectorCount": 11,
+      "maximumFeasibleWeight": 3.3,
+      "maximumFeasibleWeightUnits": 3300000000,
+      "sectorCapacities": [
+        {
+          "sector": "Basic Materials",
+          "candidateCapacity": 2.04,
+          "candidateCapacityUnits": 2040000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Communication Services",
+          "candidateCapacity": 3.12,
+          "candidateCapacityUnits": 3120000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "candidateCapacity": 6.96,
+          "candidateCapacityUnits": 6960000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Consumer Defensive",
+          "candidateCapacity": 4.08,
+          "candidateCapacityUnits": 4080000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Energy",
+          "candidateCapacity": 3.24,
+          "candidateCapacityUnits": 3240000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Financial Services",
+          "candidateCapacity": 10.44,
+          "candidateCapacityUnits": 10440000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Healthcare",
+          "candidateCapacity": 8.64,
+          "candidateCapacityUnits": 8640000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Industrials",
+          "candidateCapacity": 9.48,
+          "candidateCapacityUnits": 9480000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Real Estate",
+          "candidateCapacity": 3.72,
+          "candidateCapacityUnits": 3720000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Technology",
+          "candidateCapacity": 13.32,
+          "candidateCapacityUnits": 13320000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Utilities",
+          "candidateCapacity": 3.72,
+          "candidateCapacityUnits": 3720000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        }
+      ],
+      "bindingPositionIds": [
+        "MU",
+        "HAS",
+        "PDD",
+        "VST",
+        "VIRT",
+        "BAM",
+        "SNDK"
+      ],
+      "bindingSectors": [
+        "Financial Services"
+      ]
+    }
+  },
+  "benchmark": {
+    "status": "unavailable",
+    "benchmarkId": null,
+    "observedAt": null,
+    "return": null,
+    "reason": "No point-in-time benchmark input is present in the repository; no benchmark return was computed."
+  },
+  "performance": {
+    "status": "not-computed",
+    "reason": "A single model snapshot cannot establish investment performance; returns and comparisons remain uncomputed."
+  },
+  "maturity": "research-preview",
+  "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
+}

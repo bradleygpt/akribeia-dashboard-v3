@@ -1,19 +1,19 @@
 {
-  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
-  "generatedAt": "2026-12-18T14:15:54Z",
+  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
+  "generatedAt": "2026-12-19T10:59:35Z",
   "schemaVersion": "3.0.0",
   "modelVersion": "3.1.0",
   "status": "healthy",
   "source": {
     "dataset": "V2 production baseline — $10B+ universe",
     "repositoryPath": "data/observations/current/universe_floor10.json",
-    "sourceCommit": "4be6d34",
-    "contentSha256": "0cc223042abc833deb322fb8dd703c97d93a90c164b32cf9624ba8b604f7e131",
-    "observedAt": "2026-12-18T10:46:21Z",
+    "sourceCommit": "9c1917e",
+    "contentSha256": "677c1c2f07cb5ecd72feffcaf95f10e11d5bc1de6510d44440784a925b252c1c",
+    "observedAt": "2026-12-19T10:18:43Z",
     "dataAsOf": "2026-12-18T00:00:00Z",
-    "rowCount": 629,
+    "rowCount": 628,
     "freshnessStatus": "current",
-    "ageSeconds": 51354,
+    "ageSeconds": 125975,
     "maxAgeSeconds": 604800
   },
   "scoring": {
@@ -28,16 +28,16 @@
     "missingDataPolicy": "renormalize-explicitly",
     "minimumCoverage": 0.6,
     "eligibleNormalization": "available-weight",
-    "eligibleSecurities": 574,
+    "eligibleSecurities": 573,
     "excludedSecurities": 55,
     "notApplicableSecurities": 55,
-    "averageCoverage": 0.9947735191637631,
+    "averageCoverage": 0.9947643979057592,
     "factorCoverage": [
       {
         "pillar": "valuation",
         "sourceField": "pillars.Valuation",
         "weight": 0.2,
-        "availableSecurities": 574,
+        "availableSecurities": 573,
         "missingSecurities": 0,
         "coverage": 1
       },
@@ -45,31 +45,31 @@
         "pillar": "growth",
         "sourceField": "pillars.Growth",
         "weight": 0.2,
-        "availableSecurities": 572,
+        "availableSecurities": 571,
         "missingSecurities": 2,
-        "coverage": 0.9965156794425087
+        "coverage": 0.9965095986038395
       },
       {
         "pillar": "profitability",
         "sourceField": "pillars.Profitability",
         "weight": 0.2,
-        "availableSecurities": 573,
+        "availableSecurities": 572,
         "missingSecurities": 1,
-        "coverage": 0.9982578397212544
+        "coverage": 0.9982547993019197
       },
       {
         "pillar": "momentum",
         "sourceField": "pillars.Momentum",
         "weight": 0.2,
-        "availableSecurities": 562,
+        "availableSecurities": 561,
         "missingSecurities": 12,
-        "coverage": 0.9790940766550522
+        "coverage": 0.9790575916230366
       },
       {
         "pillar": "revisions",
         "sourceField": "pillars.EPS Revisions",
         "weight": 0.2,
-        "availableSecurities": 574,
+        "availableSecurities": 573,
         "missingSecurities": 0,
         "coverage": 1
       }
@@ -88,11 +88,11 @@
         "name": "Micron Technology, Inc.",
         "sector": "Technology",
         "industry": "Semiconductors",
-        "score": 9.698571428571428,
+        "score": 9.727142857142857,
         "coverage": 1,
         "missingPillars": [],
-        "price": 835.77,
-        "marketCapB": 946.9,
+        "price": 859.81,
+        "marketCapB": 975.8,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -103,10 +103,10 @@
         "name": "Hasbro, Inc.",
         "sector": "Consumer Cyclical",
         "industry": "Leisure",
-        "score": 8.981904761904762,
+        "score": 8.977142857142857,
         "coverage": 1,
         "missingPillars": [],
-        "price": 115.85,
+        "price": 115.15,
         "marketCapB": 16.1,
         "weight": 0.12,
         "weightUnits": 120000000,
@@ -121,8 +121,8 @@
         "score": 8.83,
         "coverage": 1,
         "missingPillars": [],
-        "price": 86.15,
-        "marketCapB": 122.3,
+        "price": 86.29,
+        "marketCapB": 122.8,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -133,26 +133,26 @@
         "name": "Vistra Corp.",
         "sector": "Utilities",
         "industry": "Utilities - Independent Power Producers",
-        "score": 8.69904761904762,
+        "score": 8.637142857142859,
         "coverage": 1,
         "missingPillars": [],
-        "price": 136.04,
-        "marketCapB": 46.1,
+        "price": 135.5,
+        "marketCapB": 46,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
         "maxWeightUnits": 120000000
       },
       {
-        "ticker": "SNDK",
-        "name": "Sandisk Corporation",
-        "sector": "Technology",
-        "industry": "Computer Hardware",
-        "score": 8.575238095238095,
+        "ticker": "VIRT",
+        "name": "Virtu Financial, Inc.",
+        "sector": "Financial Services",
+        "industry": "Capital Markets",
+        "score": 8.59952380952381,
         "coverage": 1,
         "missingPillars": [],
-        "price": 97.57,
-        "marketCapB": 110.2,
+        "price": 53.78,
+        "marketCapB": 11.7,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -166,10 +166,40 @@
         "score": 8.544761904761906,
         "coverage": 1,
         "missingPillars": [],
-        "price": 50.08,
-        "marketCapB": 80.3,
+        "price": 49.91,
+        "marketCapB": 79.8,
         "weight": 0.12,
         "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation",
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "score": 8.541904761904762,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 96.55,
+        "marketCapB": 109.9,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "MA",
+        "name": "Mastercard Incorporated",
+        "sector": "Financial Services",
+        "industry": "Credit Services",
+        "score": 8.493333333333334,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 645.77,
+        "marketCapB": 562.6,
+        "weight": 0.06,
+        "weightUnits": 60000000,
         "maxWeight": 0.12,
         "maxWeightUnits": 120000000
       },
@@ -181,62 +211,32 @@
         "score": 8.476190476190476,
         "coverage": 1,
         "missingPillars": [],
-        "price": 297.45,
-        "marketCapB": 43.9,
-        "weight": 0.12,
-        "weightUnits": 120000000,
-        "maxWeight": 0.12,
-        "maxWeightUnits": 120000000
-      },
-      {
-        "ticker": "VIRT",
-        "name": "Virtu Financial, Inc.",
-        "sector": "Financial Services",
-        "industry": "Capital Markets",
-        "score": 8.473333333333333,
-        "coverage": 1,
-        "missingPillars": [],
-        "price": 52.33,
-        "marketCapB": 11.4,
-        "weight": 0.12,
-        "weightUnits": 120000000,
-        "maxWeight": 0.12,
-        "maxWeightUnits": 120000000
-      },
-      {
-        "ticker": "V",
-        "name": "Visa Inc.",
-        "sector": "Financial Services",
-        "industry": "Credit Services",
-        "score": 8.471904761904762,
-        "coverage": 1,
-        "missingPillars": [],
-        "price": 421.53,
-        "marketCapB": 786.2,
-        "weight": 0.04,
-        "weightUnits": 40000000,
+        "price": 296.52,
+        "marketCapB": 43.8,
+        "weight": 0.1,
+        "weightUnits": 100000000,
         "maxWeight": 0.12,
         "maxWeightUnits": 120000000
       }
     ],
     "sectorWeights": {
       "Consumer Cyclical": 0.24,
-      "Financial Services": 0.28,
-      "Healthcare": 0.12,
+      "Financial Services": 0.3,
+      "Healthcare": 0.1,
       "Technology": 0.24,
       "Utilities": 0.12
     },
     "sectorWeightUnits": {
       "Consumer Cyclical": 240000000,
-      "Financial Services": 280000000,
-      "Healthcare": 120000000,
+      "Financial Services": 300000000,
+      "Healthcare": 100000000,
       "Technology": 240000000,
       "Utilities": 120000000
     },
     "construction": {
       "method": "ranked-greedy-integer-units-v1",
       "weightScale": 1000000000,
-      "candidateCount": 574,
+      "candidateCount": 573,
       "sectorCount": 11,
       "maximumFeasibleWeight": 3.3,
       "maximumFeasibleWeightUnits": 3300000000,
@@ -292,8 +292,8 @@
         },
         {
           "sector": "Industrials",
-          "candidateCapacity": 9.6,
-          "candidateCapacityUnits": 9600000000,
+          "candidateCapacity": 9.48,
+          "candidateCapacityUnits": 9480000000,
           "cappedCapacity": 0.3,
           "cappedCapacityUnits": 300000000
         },
@@ -324,12 +324,13 @@
         "HAS",
         "PDD",
         "VST",
-        "SNDK",
+        "VIRT",
         "BAM",
-        "BIIB",
-        "VIRT"
+        "SNDK"
       ],
-      "bindingSectors": []
+      "bindingSectors": [
+        "Financial Services"
+      ]
     }
   },
   "pipeline": {
@@ -351,21 +352,21 @@
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "score": 9.698571428571428,
+      "score": 9.727142857142857,
       "coverage": 1,
       "missingPillars": [],
-      "price": 835.77,
-      "marketCapB": 946.9
+      "price": 859.81,
+      "marketCapB": 975.8
     },
     {
       "ticker": "HAS",
       "name": "Hasbro, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Leisure",
-      "score": 8.981904761904762,
+      "score": 8.977142857142857,
       "coverage": 1,
       "missingPillars": [],
-      "price": 115.85,
+      "price": 115.15,
       "marketCapB": 16.1
     },
     {
@@ -376,30 +377,30 @@
       "score": 8.83,
       "coverage": 1,
       "missingPillars": [],
-      "price": 86.15,
-      "marketCapB": 122.3
+      "price": 86.29,
+      "marketCapB": 122.8
     },
     {
       "ticker": "VST",
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
-      "score": 8.69904761904762,
+      "score": 8.637142857142859,
       "coverage": 1,
       "missingPillars": [],
-      "price": 136.04,
-      "marketCapB": 46.1
+      "price": 135.5,
+      "marketCapB": 46
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "score": 8.575238095238095,
+      "ticker": "VIRT",
+      "name": "Virtu Financial, Inc.",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "score": 8.59952380952381,
       "coverage": 1,
       "missingPillars": [],
-      "price": 97.57,
-      "marketCapB": 110.2
+      "price": 53.78,
+      "marketCapB": 11.7
     },
     {
       "ticker": "BAM",
@@ -409,8 +410,30 @@
       "score": 8.544761904761906,
       "coverage": 1,
       "missingPillars": [],
-      "price": 50.08,
-      "marketCapB": 80.3
+      "price": 49.91,
+      "marketCapB": 79.8
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "score": 8.541904761904762,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 96.55,
+      "marketCapB": 109.9
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "score": 8.493333333333334,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 645.77,
+      "marketCapB": 562.6
     },
     {
       "ticker": "BIIB",
@@ -420,19 +443,8 @@
       "score": 8.476190476190476,
       "coverage": 1,
       "missingPillars": [],
-      "price": 297.45,
-      "marketCapB": 43.9
-    },
-    {
-      "ticker": "VIRT",
-      "name": "Virtu Financial, Inc.",
-      "sector": "Financial Services",
-      "industry": "Capital Markets",
-      "score": 8.473333333333333,
-      "coverage": 1,
-      "missingPillars": [],
-      "price": 52.33,
-      "marketCapB": 11.4
+      "price": 296.52,
+      "marketCapB": 43.8
     },
     {
       "ticker": "V",
@@ -442,19 +454,8 @@
       "score": 8.471904761904762,
       "coverage": 1,
       "missingPillars": [],
-      "price": 421.53,
-      "marketCapB": 786.2
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard Incorporated",
-      "sector": "Financial Services",
-      "industry": "Credit Services",
-      "score": 8.46,
-      "coverage": 1,
-      "missingPillars": [],
-      "price": 644.07,
-      "marketCapB": 561
+      "price": 423.64,
+      "marketCapB": 789.8
     },
     {
       "ticker": "REGN",
@@ -464,7 +465,7 @@
       "score": 8.45857142857143,
       "coverage": 1,
       "missingPillars": [],
-      "price": 1025.82,
+      "price": 1023.72,
       "marketCapB": 105.9
     },
     {
@@ -475,8 +476,8 @@
       "score": 8.457619047619048,
       "coverage": 1,
       "missingPillars": [],
-      "price": 709.3,
-      "marketCapB": 1806.4
+      "price": 703.8,
+      "marketCapB": 1799.1
     }
   ],
   "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."

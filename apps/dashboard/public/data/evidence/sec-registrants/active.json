@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
+  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
   "modelVersion": "3.1.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -12,17 +12,17 @@
     "retrievedAt": "2026-07-30T06:49:38.889Z"
   },
   "coverage": {
-    "activeSecurityCount": 629,
-    "matchedSecurityCount": 618,
+    "activeSecurityCount": 628,
+    "matchedSecurityCount": 617,
     "unmatchedSecurityCount": 11,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 574,
-    "companyCikMatchCount": 571,
+    "operatingCompanyCount": 573,
+    "companyCikMatchCount": 570,
     "registeredFundCount": 55,
     "fundClassMatchCount": 47,
-    "uniqueCikCount": 581,
-    "registrantCoverage": 0.9825119236883942,
-    "companyCikCoverage": 0.9947735191637631,
+    "uniqueCikCount": 580,
+    "registrantCoverage": 0.982484076433121,
+    "companyCikCoverage": 0.9947643979057592,
     "fundClassCoverage": 0.8545454545454545,
     "operatingCompanyListingIdentityCoverage": 0
   },
@@ -5996,17 +5996,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000074208",
       "secTitle": "UDR, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "UHAL",
-      "provisionalSecurityId": "AKR-TICKER:UHAL",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000004457",
-      "secTitle": "U-Haul Holding Co /NV/",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"

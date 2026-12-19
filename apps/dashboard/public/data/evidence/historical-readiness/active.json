@@ -1,8 +1,8 @@
 {
   "historicalReadinessSchemaVersion": "1.0.0",
-  "buildId": "preview-20261218-pipeline-v6-0cc223042abc",
+  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
   "modelVersion": "3.1.0",
-  "assessedAt": "2026-12-18T14:15:54Z",
+  "assessedAt": "2026-12-19T10:59:35Z",
   "status": "blocked",
   "historicalValidationEligible": false,
   "inventory": {
