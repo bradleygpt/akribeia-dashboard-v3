@@ -1,4 +1,4 @@
-import { GOVERNED_TOTAL, GOVERNED_STOCKS, floor0Row } from "../observation-fixture";
+import { GOVERNED_ETFS, GOVERNED_STOCKS, GOVERNED_TOTAL, floor0Row } from "../observation-fixture";
 import { describe, expect, it } from "vitest";
 import observationMeta from "../../data/observations/current/meta.json";
 import observationProvenance from "../../data/observations/current/provenance.json";
@@ -63,7 +63,7 @@ describe("Wave 2 research universe", () => {
     const universe = loadResearchUniverse();
     expect(universe.total).toBe(GOVERNED_TOTAL);
     expect(universe.stocks).toBe(GOVERNED_STOCKS);
-    expect(universe.etfs).toBe(70);
+    expect(universe.etfs).toBe(GOVERNED_ETFS);
     expect(new Set(universe.rows.map(({ ticker }) => ticker)).size).toBe(GOVERNED_TOTAL);
   });
 

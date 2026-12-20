@@ -1,4 +1,4 @@
-import { GOVERNED_TOTAL, GOVERNED_STOCKS } from "../observation-fixture";
+import { GOVERNED_ETFS, GOVERNED_STOCKS, GOVERNED_TOTAL } from "../observation-fixture";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
@@ -47,7 +47,7 @@ describe("governed security exclusions", () => {
     expect(universe.rows.some(({ ticker }) => ticker === "MCW")).toBe(false);
     expect(universe.total).toBe(GOVERNED_TOTAL);
     expect(universe.stocks).toBe(GOVERNED_STOCKS);
-    expect(universe.etfs).toBe(70);
+    expect(universe.etfs).toBe(GOVERNED_ETFS);
     expect(universe.total).toBe(universe.rows.length);
     expect(getResearchSecurity("MCW")).toBeNull();
 
@@ -56,7 +56,7 @@ describe("governed security exclusions", () => {
     expect(displayUniverse.rows.some(({ ticker }) => ticker === "MCW")).toBe(false);
     expect(displayUniverse.total).toBe(GOVERNED_TOTAL);
     expect(displayUniverse.stocks).toBe(GOVERNED_STOCKS);
-    expect(displayUniverse.etfs).toBe(70);
+    expect(displayUniverse.etfs).toBe(GOVERNED_ETFS);
   });
 
   it("removes MCW from the canonical ETF artifact with recomputed coverage", () => {

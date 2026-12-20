@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { governedTotalFormatted as GOVERNED_TOTAL } from "./governed-universe.node.mjs";
 import {
+  governedEtfsFormatted as GOVERNED_ETFS,
   governedStocksFormatted as GOVERNED_STOCKS,
   floor0Sha256 as FLOOR0_SHA,
 } from "./governed-universe.node.mjs";
@@ -119,7 +120,7 @@ test("server-renders the active Akribeia evidence dashboard", async () => {
   assert.match(html, /authoritative no-floor universe/);
   assert.match(html, new RegExp(`>${GOVERNED_TOTAL}<`));
   assert.match(html, new RegExp(`>${GOVERNED_STOCKS}<`));
-  assert.match(html, />70</);
+  assert.match(html, new RegExp(`>${GOVERNED_ETFS}<`));
   assert.match(html, /SHA-256/);
   assert.match(html, new RegExp(FLOOR0_SHA));
   assert.match(html, /Highest composite scores/);
