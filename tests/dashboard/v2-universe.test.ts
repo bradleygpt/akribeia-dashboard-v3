@@ -1,4 +1,4 @@
-import { GOVERNED_TOTAL, GOVERNED_STOCKS } from "../observation-fixture";
+import { GOVERNED_ETFS, GOVERNED_STOCKS, GOVERNED_TOTAL } from "../observation-fixture";
 import { describe, expect, it } from "vitest";
 import { filterUniverseRows } from "../../apps/dashboard/app/universe-filtering.js";
 import {
@@ -17,7 +17,7 @@ describe("authoritative V2 universe", () => {
 
     expect(universe.total).toBe(GOVERNED_TOTAL);
     expect(universe.stocks).toBe(GOVERNED_STOCKS);
-    expect(universe.etfs).toBe(70);
+    expect(universe.etfs).toBe(GOVERNED_ETFS);
     expect(new Set(universe.rows.map(({ ticker }) => ticker)).size).toBe(GOVERNED_TOTAL);
     expect(universe.rows.some(({ ticker }) => ticker === "MCW")).toBe(false);
     expect(universe.rows.every(({ ticker, name }) => ticker && name)).toBe(true);
@@ -82,7 +82,7 @@ describe("authoritative V2 universe", () => {
     });
 
     expect(micron.some(({ ticker }) => ticker === "MU")).toBe(true);
-    expect(etfs).toHaveLength(70);
+    expect(etfs).toHaveLength(GOVERNED_ETFS);
     expect(etfs.every(({ isEtf }) => isEtf)).toBe(true);
     expect(byMarketCap[0]?.marketCapB).toBeGreaterThanOrEqual(byMarketCap[1]?.marketCapB ?? 0);
   });

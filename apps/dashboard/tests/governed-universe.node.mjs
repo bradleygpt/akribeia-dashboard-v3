@@ -31,6 +31,7 @@ export const governedStocks = universe.rows.filter(
 ).length;
 export const governedEtfs = governedTotal - governedStocks;
 export const governedStocksFormatted = governedStocks.toLocaleString("en-US");
+export const governedEtfsFormatted = governedEtfs.toLocaleString("en-US");
 
 // The research workbench's first row under its default view (every security,
 // equal-weight model, "Score: high to low"), derived the way the application

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {
   governedTotalFormatted as GOVERNED_TOTAL,
+  governedEtfsFormatted as GOVERNED_ETFS,
   governedStocksFormatted as GOVERNED_STOCKS,
   topScoredResearchTicker as TOP_TICKER,
 } from "./governed-universe.node.mjs";
@@ -89,7 +90,7 @@ test("server-renders the ETF Center", async () => {
   assert.match(html, /Index Watch/);
   assert.match(html, /Holdings \+ look-through/);
   assert.match(html, /Reverse lookup/);
-  assert.match(html, />70</);
+  assert.match(html, new RegExp(`>${GOVERNED_ETFS}<`));
 });
 
 test("server-renders a dedicated ETF detail route", async () => {
