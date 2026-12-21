@@ -399,10 +399,16 @@ const sourceHash12 = provenance.files["universe_floor10.json"].sha256.slice(0, 1
 const previousRecipe = JSON.parse(await readFile(RECIPE_PATH, "utf8"));
 // A legacy-form ingest must not inherit the previous observation's data date.
 delete previousRecipe.dataAsOf;
+// The model version every new build is made under. A change to a pillar, weight, component
+// definition, missing-data policy, minimum coverage or normalization needs a new one
+// (docs/evidence/MODEL_GOVERNANCE.md, "Change control").
+//   v6: model 3.1.0 (ETFs not applicable, input-less pillars dropped), 2026-10-20.
+//   v7: model 3.2.0 (the V2 bake's missing-data policy and Growth components), 2026-12-21.
+const MODEL_VERSION = "3.2.0";
 const recipe = {
   ...previousRecipe,
-  // v6: model 3.1.0 (ETFs not applicable, input-less pillars dropped), 2026-10-20.
-  buildId: `preview-${stamp}-pipeline-v6-${sourceHash12}`,
+  modelVersion: MODEL_VERSION,
+  buildId: `preview-${stamp}-pipeline-v7-${sourceHash12}`,
   evaluatedAt: retrievedAt.toISOString().replace(/\.\d{3}Z$/, "Z"),
   observedAt: observedAt.toISOString().replace(/\.\d{3}Z$/, "Z"),
   ...(dataAsOf ? { dataAsOf } : {}),

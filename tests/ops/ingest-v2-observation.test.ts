@@ -189,8 +189,10 @@ describe("V2 observation ingest", () => {
     expect(provenance.files["universe_floor1.json"].as_of).toBe("2026-10-17");
     const floor10Sha = provenance.files["universe_floor10.json"].sha256;
     expect(recipe.buildId).toMatch(
-      new RegExp(`^preview-\\d{8}-pipeline-v6-${floor10Sha.slice(0, 12)}$`),
+      new RegExp(`^preview-\\d{8}-pipeline-v7-${floor10Sha.slice(0, 12)}$`),
     );
+    // every new build is made under the current model version, whatever the previous recipe said
+    expect(recipe.modelVersion).toBe("3.2.0");
     expect(recipe.observedAt.slice(0, 10)).toBe(
       recipe.buildId.slice(8, 12) +
         "-" +

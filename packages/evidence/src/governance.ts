@@ -39,6 +39,20 @@ const INTERPRETATIONS: Record<ScoringPillar, string> = {
     "Higher preserved V2 EPS-revisions pillar scores contribute more positively to the composite.",
 };
 
+// Model 3.2.0 (owner decisions 2026-12-20/21): the V2 bake's own missing-data policy and Growth
+// components changed. Shown only on cards for 3.2.0 and later, so a 3.1.0 card keeps its bytes.
+const MODEL_3_2_0_NOTE =
+  " Since model 3.2.0 the V2 bake leaves a missing input out of its pillar instead of ranking it best or worst, grades a pillar only when at least half its inputs are present, and gives a stock missing a weighted pillar no composite; its Growth component revenueQuarterlyGrowth is quarter-over-quarter revenue growth from the quarterly statements.";
+
+function versionAtLeast(version: string, floor: string): boolean {
+  const parts = (v: string) => v.split(".").map((part) => Number.parseInt(part, 10) || 0);
+  const [a, b] = [parts(version), parts(floor)];
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    if ((a[i] ?? 0) !== (b[i] ?? 0)) return (a[i] ?? 0) > (b[i] ?? 0);
+  }
+  return true;
+}
+
 export interface GenerateModelGovernanceOptions {
   activeDailyEvidencePath: string;
   evidenceRoot: string;
@@ -229,7 +243,8 @@ export async function generateModelGovernance(
         gate: "scoring-parity",
         status: "pass",
         summary:
-          "Frozen V2 composite scores and ratings reproduced with zero mismatches. Since model 3.1.0 the published score departs from V2 on purpose in two places: ETFs are not scored on placeholder pillars, and a pillar with no observed inputs is dropped rather than scored.",
+          "Frozen V2 composite scores and ratings reproduced with zero mismatches. Since model 3.1.0 the published score departs from V2 on purpose in two places: ETFs are not scored on placeholder pillars, and a pillar with no observed inputs is dropped rather than scored." +
+          (versionAtLeast(activeRecord.build.modelVersion, "3.2.0") ? MODEL_3_2_0_NOTE : ""),
         evidence: ["data/reference/v2-baseline/V2_VALIDATION_FINDINGS.md"],
       },
       {

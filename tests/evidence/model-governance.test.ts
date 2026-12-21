@@ -50,7 +50,13 @@ describe("model governance evidence", () => {
     const dictionary = MetricDictionarySchema.parse(JSON.parse(dictionaryPayload));
 
     expect(result.disposition).toBe("published");
-    expect(card.modelVersion).toBe("3.1.0");
+    // the card describes the model version the active build was made under (3.1.0 until the
+    // first refresh after 2026-12-21, 3.2.0 from then on)
+    const activeRecipe = JSON.parse(
+      await readFile(resolve("data/preview/vertical-slice-build.json"), "utf8"),
+    ) as { modelVersion: string };
+    expect(card.modelVersion).toBe(activeRecipe.modelVersion);
+    expect(["3.1.0", "3.2.0"]).toContain(card.modelVersion);
     expect(card.maturity).toBe("research-preview");
     expect(card.releaseEligible).toBe(false);
     expect(card.validation.map(({ gate, status }) => [gate, status])).toEqual([
