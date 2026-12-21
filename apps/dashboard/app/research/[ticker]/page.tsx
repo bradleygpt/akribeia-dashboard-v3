@@ -131,6 +131,19 @@ export default async function SecurityDetailPage({ params }: PageProps) {
               </span>
               <span>{formatMarketCap(security.marketCapB)}</span>
             </div>
+            {security.ungraded !== undefined && security.ungraded.length > 0 ? (
+              <p className="security-missing-data">
+                {security.composite === null ? "Not rated: " : ""}
+                {security.ungraded
+                  .map(
+                    (pillar) =>
+                      `${pillar} is not graded (missing ${(security.missing?.[pillar] ?? []).join(", ") || "its inputs"})`,
+                  )
+                  .join("; ")}
+                . A pillar needs at least half of its inputs; a missing input is never scored as
+                the best or worst value.
+              </p>
+            ) : null}
             <a
               className="security-compare-link"
               href={`/research?compare=${encodeURIComponent(security.ticker)}`}

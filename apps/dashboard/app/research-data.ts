@@ -98,6 +98,11 @@ export interface ResearchRow {
   grades: Record<string, string>;
   raw: Record<string, number | null>;
   presets: Record<string, ResearchPresetScore>;
+  /** Inputs missing per pillar (stocks; bakes from 2026-12-21). */
+  missing?: Record<string, string[]>;
+  /** Pillars with fewer than half their inputs: not graded. A stock missing a weighted
+   * pillar has no composite and the rating "Not rated". */
+  ungraded?: string[];
 }
 
 export interface ResearchUniverse {
@@ -131,6 +136,8 @@ interface SourceRow {
   grades?: Record<string, string>;
   raw: Record<string, number | null>;
   byPreset: Record<string, SourceCell>;
+  missing?: Record<string, string[]>;
+  ungraded?: string[];
 }
 
 // Each pillar's V2 input metrics, from the same bake metadata the scoring pipeline checks.
@@ -183,6 +190,8 @@ function mapRow(row: SourceRow): ResearchRow {
     rating: equal?.r ?? "Unavailable",
     ...observedPillars(row),
     raw: row.raw,
+    ...(row.missing === undefined ? {} : { missing: row.missing }),
+    ...(row.ungraded === undefined ? {} : { ungraded: row.ungraded }),
     presets: Object.fromEntries(
       Object.entries(row.byPreset).map(([key, cell]) => [
         key,
