@@ -70,6 +70,16 @@ const ACTIVE_BUILD_ID = (
   }
 ).activeBuildId;
 
+// The model version the active build was made under, from its own manifest (what the API reads).
+const ACTIVE_MODEL_VERSION = (
+  JSON.parse(
+    readFileSync(
+      resolvePath(`apps/dashboard/public/data/builds/${ACTIVE_BUILD_ID}/manifest.json`),
+      "utf8",
+    ),
+  ) as { modelVersion: string }
+).modelVersion;
+
 const ACTIVE_PORTFOLIO = (
   JSON.parse(
     readFileSync(
@@ -629,7 +639,7 @@ describe("protected AI assist route", () => {
         provenance: {
           buildId: ACTIVE_BUILD_ID,
           schemaVersion: "3.0.0",
-          modelVersion: "3.1.0",
+          modelVersion: ACTIVE_MODEL_VERSION,
           generatedAt: expect.stringMatching(/^\d{4}-\d{2}-\d{2}T/),
         },
       });
