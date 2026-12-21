@@ -7,6 +7,7 @@ import { SecurityDeepReference } from "../../research/[ticker]/security-deep-ref
 import { SecurityRadar } from "../../research/[ticker]/security-radar";
 import { hasCompleteStockModelEvidence } from "../stock-model-evidence";
 import { EtfDetailReference } from "./etf-detail-reference";
+import { FundGradeSection } from "./fund-grade-section";
 
 interface PageProps {
   params: Promise<{ ticker: string }>;
@@ -109,6 +110,7 @@ export default async function EtfDetailPage({ params }: PageProps) {
             </div>
           </section>
         )}
+        <FundGradeSection fund={fund} />
         <SecurityLivePanel
           ticker={fund.ticker}
           snapshotPrice={fund.price}

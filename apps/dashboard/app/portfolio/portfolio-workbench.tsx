@@ -435,9 +435,13 @@ export function PortfolioWorkbench({ rows, asOf }: { rows: ResearchRow[]; asOf: 
                     <td>
                       {position.rating}
                       <small>
-                        {position.composite === null
-                          ? "Score not applicable"
-                          : "Score " + position.composite.toFixed(2)}
+                        {position.indexGrade !== undefined
+                          ? `Index grade ${position.indexGrade.grade} (${position.indexGrade.index}) · ${position.indexGrade.leverage}x · vol ${position.indexGrade.realizedVol1y === null ? "unavailable" : (position.indexGrade.realizedVol1y * 100).toFixed(0) + "%"}`
+                          : position.fundKind !== undefined
+                            ? position.fundKind + ", not graded"
+                            : position.composite === null
+                              ? "Score not applicable"
+                              : "Score " + position.composite.toFixed(2)}
                       </small>
                     </td>
                     <td>
