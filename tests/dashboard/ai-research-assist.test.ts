@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import { isAbsolute, relative, resolve } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import {
@@ -105,6 +106,19 @@ function geminiReply(text: string): Response {
   });
 }
 
+// The model version the active build was made under, from its own manifest (what the API reads).
+const ACTIVE_BUILD = JSON.parse(
+  readFileSync(resolve("apps/dashboard/public/data/active-build.json"), "utf8"),
+) as { activeBuildId: string };
+const ACTIVE_MODEL_VERSION = (
+  JSON.parse(
+    readFileSync(
+      resolve(`apps/dashboard/public/data/builds/${ACTIVE_BUILD.activeBuildId}/manifest.json`),
+      "utf8",
+    ),
+  ) as { modelVersion: string }
+).modelVersion;
+
 describe("protected AI assist research kind", () => {
   it("fails closed when no external model is configured", async () => {
     const fetchSpy = vi.fn();
@@ -185,7 +199,7 @@ describe("protected AI assist research kind", () => {
         provenance: {
           buildId: expect.stringMatching(/^preview-\d{8}-/),
           schemaVersion: "3.0.0",
-          modelVersion: "3.1.0",
+          modelVersion: ACTIVE_MODEL_VERSION,
           generatedAt: expect.stringMatching(/^\d{4}-\d{2}-\d{2}T/),
         },
       });
