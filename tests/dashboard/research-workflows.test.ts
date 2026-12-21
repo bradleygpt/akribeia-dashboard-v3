@@ -92,11 +92,15 @@ describe("Wave 2 research universe", () => {
     expect(spy?.raw.grossMargins).toBeNull();
     expect(typeof spy?.raw.momentum_1m).toBe("number");
     expect(spy?.raw.analyst_mean_target_upside).toBeNull();
-    // SPY keeps the Valuation grade V2 publishes for it in the current observation (it
-    // read "B-" on 2026-11-03 and 2026-12-18; its Momentum grade moved B to B- between them).
-    const spySource = floor0Row("SPY") as { grades?: Record<string, string> } | undefined;
-    expect(spy?.grades.Valuation).toMatch(/^[A-F][+-]?$/);
-    expect(spy?.grades.Valuation).toBe(spySource?.grades?.Valuation);
+    // A fund carries no stock pillar score or grade (owner's rule). Observations before the
+    // 2026-12-21 bake still published them (SPY read Valuation "B-" on 2026-11-03 and
+    // 2026-12-18); none reaches a research row, and later bakes publish none.
+    const spySource = floor0Row("SPY") as { grades?: Record<string, string | null> } | undefined;
+    expect(spySource).toBeDefined();
+    expect(spy?.grades).toEqual({});
+    expect(Object.values(spy?.pillars ?? { missing: 1 }).every((value) => value === null)).toBe(
+      true,
+    );
     expect(hasCompleteStockModelEvidence(spy!)).toBe(false);
     expect(scoreForModel(spy!, "equal")).toEqual({
       composite: null,
@@ -249,7 +253,18 @@ describe("Wave 2 research universe", () => {
   it("reconciles sector membership to all 1,290 governed stocks", () => {
     const sectors = buildSectorResearch();
     expect(sectors.reduce((sum, sector) => sum + sector.count, 0)).toBe(GOVERNED_STOCKS);
-    expect(sectors.every(({ averageScore }) => averageScore !== null)).toBe(true);
+    // A sector average exists exactly when the sector has a rated stock: a stock missing a
+    // pillar the model weighs is "Not rated" and has no composite (2026-12-21).
+    const stocks = loadResearchUniverse().rows.filter(({ isEtf }) => !isEtf);
+    for (const { sector, averageScore } of sectors) {
+      const rated = stocks.filter((row) => row.sector === sector && row.composite !== null);
+      expect(averageScore === null, sector).toBe(rated.length === 0);
+      if (rated.length > 0) {
+        const mean = rated.reduce((sum, row) => sum + (row.composite as number), 0) / rated.length;
+        expect(averageScore, sector).toBeCloseTo(mean, 9);
+      }
+    }
+    expect(sectors.filter(({ averageScore }) => averageScore !== null).length).toBeGreaterThan(9);
     expect(sectors.some(({ sector }) => sector === "Technology")).toBe(true);
   });
 });

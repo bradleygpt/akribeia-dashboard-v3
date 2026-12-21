@@ -80,6 +80,30 @@ export interface MonteCarlo {
   };
 }
 
+// Volatility (2026-12-21): a holding's volatility is never below its realized volatility over
+// its one-year daily closes, and the cap is 200%, not 100%. The estimate above, from the spread
+// of four annualized period returns, gave SOXL (a 3x semiconductor fund) 89.9% against 164.9%
+// realized, and a 100% cap could not have shown its risk even with a better estimate.
+const MAX_ANNUAL_VOL = 2.0;
+const MIN_CLOSES_FOR_REALIZED_VOL = 22;
+
+/** Annualized sample standard deviation of daily simple returns over the last year of closes
+ * (253 closes, 252 returns), or null for a series under 22 closes. */
+export function realizedVol(series: readonly number[] | null | undefined): number | null {
+  if (!series || series.length < MIN_CLOSES_FOR_REALIZED_VOL) return null;
+  const closes = series.slice(-253);
+  const rets: number[] = [];
+  for (let i = 1; i < closes.length; i++) {
+    const a = closes[i - 1],
+      b = closes[i];
+    if (a != null && b != null && a > 0 && b > 0) rets.push(b / a - 1);
+  }
+  if (rets.length < MIN_CLOSES_FOR_REALIZED_VOL - 1) return null;
+  const mean = rets.reduce((x, y) => x + y, 0) / rets.length;
+  const variance = rets.reduce((x, r) => x + (r - mean) ** 2, 0) / (rets.length - 1);
+  return Math.sqrt(variance) * Math.sqrt(252);
+}
+
 // V2 mulberry32 — the deterministic acceptance seed is 42, always.
 function mulberry32(a: number): () => number {
   return () => {
@@ -155,12 +179,14 @@ function estimateParams(
     const avgAbs = periodRets.reduce((a, r) => a + Math.abs(r), 0) / periodRets.length;
     vol = Math.max(std, avgAbs * 0.5);
   } else vol = 0.3;
+  const realized = realizedVol(closes);
+  if (realized != null) vol = Math.max(vol, realized);
   if (isEtf) vol = Math.max(vol, VOL_FLOORS.etf);
   else if (mcapB != null && mcapB >= 50) vol = Math.max(vol, VOL_FLOORS.large);
   else if (mcapB != null && mcapB >= 10) vol = Math.max(vol, VOL_FLOORS.mid);
   else if (mcapB != null && mcapB >= 2) vol = Math.max(vol, VOL_FLOORS.small);
   else vol = Math.max(vol, VOL_FLOORS.micro);
-  vol = Math.min(vol, 1.0);
+  vol = Math.min(vol, MAX_ANNUAL_VOL);
   return { expRet, vol };
 }
 

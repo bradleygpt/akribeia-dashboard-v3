@@ -98,6 +98,11 @@ export interface ResearchRow {
   grades: Record<string, string>;
   raw: Record<string, number | null>;
   presets: Record<string, ResearchPresetScore>;
+  /** Inputs missing per pillar (stocks; bakes from 2026-12-21). */
+  missing?: Record<string, string[]>;
+  /** Pillars with fewer than half their inputs: not graded. A stock missing a weighted
+   * pillar has no composite and the rating "Not rated". */
+  ungraded?: string[];
 }
 
 export interface ResearchUniverse {
@@ -131,6 +136,8 @@ interface SourceRow {
   grades?: Record<string, string>;
   raw: Record<string, number | null>;
   byPreset: Record<string, SourceCell>;
+  missing?: Record<string, string[]>;
+  ungraded?: string[];
 }
 
 // Each pillar's V2 input metrics, from the same bake metadata the scoring pipeline checks.
@@ -150,15 +157,22 @@ export function pillarHasObservedInputs(raw: Record<string, number | null>, pill
 // Model 3.1.0 (owner decision 2026-10-20): a pillar with no observed input is unavailable.
 // V2 still publishes a score and grade for it (CTRA and BK Momentum 12, the top grade, with
 // every momentum input null); both are withheld here, where every research row is built.
+// A fund never carries a stock pillar score or grade (owner's rule, enforced in the bake from
+// 2026-12-21): older observations published them for every ETF (SPY read Valuation "B-"), so
+// they are withheld here too, whatever the observation carries.
 function observedPillars(row: SourceRow) {
+  if (row.sector === "ETF") {
+    return {
+      pillars: Object.fromEntries(Object.keys(row.pillars ?? {}).map((pillar) => [pillar, null])),
+      grades: {},
+    };
+  }
   const pillars = { ...row.pillars };
   const grades = { ...row.grades };
-  if (row.sector !== "ETF") {
-    for (const pillar of Object.keys(PILLAR_INPUT_KEYS)) {
-      if (pillarHasObservedInputs(row.raw, pillar)) continue;
-      pillars[pillar] = null;
-      delete grades[pillar];
-    }
+  for (const pillar of Object.keys(PILLAR_INPUT_KEYS)) {
+    if (pillarHasObservedInputs(row.raw, pillar)) continue;
+    pillars[pillar] = null;
+    delete grades[pillar];
   }
   return { pillars, grades };
 }
@@ -183,6 +197,8 @@ function mapRow(row: SourceRow): ResearchRow {
     rating: equal?.r ?? "Unavailable",
     ...observedPillars(row),
     raw: row.raw,
+    ...(row.missing === undefined ? {} : { missing: row.missing }),
+    ...(row.ungraded === undefined ? {} : { ungraded: row.ungraded }),
     presets: Object.fromEntries(
       Object.entries(row.byPreset).map(([key, cell]) => [
         key,
@@ -279,9 +295,16 @@ export function buildSectorResearch(rows = loadResearchUniverse().rows): SectorR
           : sum;
       }, 0);
       const ratingCounts = Object.fromEntries(
-        ["Strong Buy+", "Strong Buy", "Buy", "Hold", "Sell", "Strong Sell", "Unavailable"].map(
-          (rating) => [rating, members.filter((row) => row.rating === rating).length],
-        ),
+        [
+          "Strong Buy+",
+          "Strong Buy",
+          "Buy",
+          "Hold",
+          "Sell",
+          "Strong Sell",
+          "Not rated",
+          "Unavailable",
+        ].map((rating) => [rating, members.filter((row) => row.rating === rating).length]),
       );
       const buyTier =
         (ratingCounts["Strong Buy+"] ?? 0) +
