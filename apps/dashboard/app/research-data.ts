@@ -103,6 +103,34 @@ export interface ResearchRow {
   /** Pillars with fewer than half their inputs: not graded. A stock missing a weighted
    * pillar has no composite and the rating "Not rated". */
   ungraded?: string[];
+  /** Funds: what the fund holds when no grade applies (e.g. "Bitcoin fund"). */
+  fundKind?: string;
+  /** TQQQ, SPXL, SOXL: the grade of the index the fund tracks, never a grade of the fund. */
+  indexGrade?: IndexGrade;
+}
+
+export interface IndexGrade {
+  index: string;
+  label: string;
+  composite: number;
+  grade: string;
+  pillars: Record<string, number | null>;
+  grades: Record<string, string | null>;
+  leverage: number;
+  dailyReset: boolean;
+  /** The fund's realized one-year volatility (decimal). */
+  realizedVol1y: number | null;
+  weighting: "index" | "equal";
+  nConstituents: number;
+  nRated: number;
+  coverage: number;
+  notInUniverse: number;
+  notRated: number;
+  source: string;
+  issuer: string;
+  asOf: string | null;
+  stale: boolean;
+  model: string;
 }
 
 export interface ResearchUniverse {
@@ -138,6 +166,8 @@ interface SourceRow {
   byPreset: Record<string, SourceCell>;
   missing?: Record<string, string[]>;
   ungraded?: string[];
+  fundKind?: string;
+  indexGrade?: IndexGrade;
 }
 
 // Each pillar's V2 input metrics, from the same bake metadata the scoring pipeline checks.
@@ -199,6 +229,8 @@ function mapRow(row: SourceRow): ResearchRow {
     raw: row.raw,
     ...(row.missing === undefined ? {} : { missing: row.missing }),
     ...(row.ungraded === undefined ? {} : { ungraded: row.ungraded }),
+    ...(row.fundKind === undefined ? {} : { fundKind: row.fundKind }),
+    ...(row.indexGrade === undefined ? {} : { indexGrade: row.indexGrade }),
     presets: Object.fromEntries(
       Object.entries(row.byPreset).map(([key, cell]) => [
         key,

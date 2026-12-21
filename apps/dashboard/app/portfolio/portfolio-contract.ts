@@ -1,4 +1,4 @@
-import type { ResearchRow } from "../research-data";
+import type { IndexGrade, ResearchRow } from "../research-data";
 
 export const PORTFOLIO_STORAGE_KEY = "qd_holdings";
 export const PORTFOLIO_SOURCE_COMMIT = "b477349a8691fdc5000641a6ae2893dbbfae2de6";
@@ -12,6 +12,10 @@ export interface Holding {
 export interface PortfolioPosition extends Holding {
   name: string;
   isEtf: boolean;
+  /** Leveraged index funds: the grade of the index the fund tracks (never the fund's own). */
+  indexGrade?: IndexGrade;
+  /** Funds the model cannot grade, e.g. "Bitcoin fund". */
+  fundKind?: string;
   sector: string;
   price: number | null;
   priceSource: "as_of" | "unavailable";
@@ -165,6 +169,8 @@ export function analyzePortfolio(
         weight: null,
         composite: row.isEtf ? null : row.composite,
         rating: row.isEtf ? "Not applicable (ETF)" : row.rating,
+        ...(row.indexGrade === undefined ? {} : { indexGrade: row.indexGrade }),
+        ...(row.fundKind === undefined ? {} : { fundKind: row.fundKind }),
         marketCapB: row.marketCapB,
         momentum: {
           m1: row.raw.momentum_1m ?? null,
