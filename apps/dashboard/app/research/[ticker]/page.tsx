@@ -140,8 +140,8 @@ export default async function SecurityDetailPage({ params }: PageProps) {
                       `${pillar} is not graded (missing ${(security.missing?.[pillar] ?? []).join(", ") || "its inputs"})`,
                   )
                   .join("; ")}
-                . A pillar needs at least half of its inputs; a missing input is never scored as
-                the best or worst value.
+                . A pillar needs at least half of its inputs; a missing input is never scored as the
+                best or worst value.
               </p>
             ) : null}
             <a

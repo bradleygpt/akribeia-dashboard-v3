@@ -94,7 +94,8 @@ export function realizedVol(series: readonly number[] | null | undefined): numbe
   const closes = series.slice(-253);
   const rets: number[] = [];
   for (let i = 1; i < closes.length; i++) {
-    const a = closes[i - 1], b = closes[i];
+    const a = closes[i - 1],
+      b = closes[i];
     if (a != null && b != null && a > 0 && b > 0) rets.push(b / a - 1);
   }
   if (rets.length < MIN_CLOSES_FOR_REALIZED_VOL - 1) return null;
