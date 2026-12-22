@@ -1,0 +1,5142 @@
+{
+  "vintageSchemaVersion": "1.0.0",
+  "observationDate": "2026-12-22",
+  "capturedAt": "2026-12-22T06:13:06.931Z",
+  "signalId": "akribeia-composite-v3",
+  "modelVersion": "3.2.0",
+  "sourceBuildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "sourceScoresSha256": "318d7822eb7014c8d995326fd098727d01a08155bb0da1f20d9310ba064c17fe",
+  "universeCount": 570,
+  "securities": [
+    {
+      "ticker": "MU",
+      "rank": 1,
+      "score": 10.031904761904762,
+      "sector": "Technology",
+      "price": 800,
+      "marketCapB": 904.5,
+      "eligible": true
+    },
+    {
+      "ticker": "VST",
+      "rank": 2,
+      "score": 9.428095238095239,
+      "sector": "Utilities",
+      "price": 148.9,
+      "marketCapB": 50.5,
+      "eligible": true
+    },
+    {
+      "ticker": "SNDK",
+      "rank": 3,
+      "score": 9.186666666666667,
+      "sector": "Technology",
+      "price": 91.85,
+      "marketCapB": 104.6,
+      "eligible": true
+    },
+    {
+      "ticker": "HAS",
+      "rank": 4,
+      "score": 8.950476190476191,
+      "sector": "Consumer Cyclical",
+      "price": 105.07,
+      "marketCapB": 14.7,
+      "eligible": true
+    },
+    {
+      "ticker": "REGN",
+      "rank": 5,
+      "score": 8.874761904761906,
+      "sector": "Healthcare",
+      "price": 1029.86,
+      "marketCapB": 106.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NBIX",
+      "rank": 6,
+      "score": 8.77952380952381,
+      "sector": "Healthcare",
+      "price": 162.92,
+      "marketCapB": 16.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NEM",
+      "rank": 7,
+      "score": 8.720952380952383,
+      "sector": "Basic Materials",
+      "price": 106.69,
+      "marketCapB": 110.9,
+      "eligible": true
+    },
+    {
+      "ticker": "NUE",
+      "rank": 8,
+      "score": 8.69904761904762,
+      "sector": "Basic Materials",
+      "price": 265.7,
+      "marketCapB": 59.8,
+      "eligible": true
+    },
+    {
+      "ticker": "APP",
+      "rank": 9,
+      "score": 8.685714285714287,
+      "sector": "Communication Services",
+      "price": 496.16,
+      "marketCapB": 164.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ABNB",
+      "rank": 10,
+      "score": 8.66,
+      "sector": "Consumer Cyclical",
+      "price": 185.18,
+      "marketCapB": 110.5,
+      "eligible": true
+    },
+    {
+      "ticker": "PDD",
+      "rank": 11,
+      "score": 8.636666666666667,
+      "sector": "Consumer Cyclical",
+      "price": 87.74,
+      "marketCapB": 124.9,
+      "eligible": true
+    },
+    {
+      "ticker": "WDC",
+      "rank": 12,
+      "score": 8.634761904761906,
+      "sector": "Technology",
+      "price": 366.45,
+      "marketCapB": 137.2,
+      "eligible": true
+    },
+    {
+      "ticker": "APA",
+      "rank": 13,
+      "score": 8.618095238095238,
+      "sector": "Energy",
+      "price": 40.82,
+      "marketCapB": 13.7,
+      "eligible": true
+    },
+    {
+      "ticker": "CEG",
+      "rank": 14,
+      "score": 8.591428571428573,
+      "sector": "Utilities",
+      "price": 280.73,
+      "marketCapB": 98.7,
+      "eligible": true
+    },
+    {
+      "ticker": "META",
+      "rank": 15,
+      "score": 8.591428571428573,
+      "sector": "Communication Services",
+      "price": 722.49,
+      "marketCapB": 1846.9,
+      "eligible": true
+    },
+    {
+      "ticker": "AVGO",
+      "rank": 16,
+      "score": 8.584285714285715,
+      "sector": "Technology",
+      "price": 399.79,
+      "marketCapB": 1912.6,
+      "eligible": true
+    },
+    {
+      "ticker": "SMCI",
+      "rank": 17,
+      "score": 8.577619047619049,
+      "sector": "Technology",
+      "price": 26.45,
+      "marketCapB": 17.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ALNY",
+      "rank": 18,
+      "score": 8.556190476190476,
+      "sector": "Healthcare",
+      "price": 173.27,
+      "marketCapB": 23.2,
+      "eligible": true
+    },
+    {
+      "ticker": "MA",
+      "rank": 19,
+      "score": 8.53857142857143,
+      "sector": "Financial Services",
+      "price": 658.99,
+      "marketCapB": 574.1,
+      "eligible": true
+    },
+    {
+      "ticker": "BAM",
+      "rank": 20,
+      "score": 8.535238095238096,
+      "sector": "Financial Services",
+      "price": 51.05,
+      "marketCapB": 81.6,
+      "eligible": true
+    },
+    {
+      "ticker": "URI",
+      "rank": 21,
+      "score": 8.503809523809524,
+      "sector": "Industrials",
+      "price": 1107.24,
+      "marketCapB": 68.6,
+      "eligible": true
+    },
+    {
+      "ticker": "NVDA",
+      "rank": 22,
+      "score": 8.497142857142858,
+      "sector": "Technology",
+      "price": 141.44,
+      "marketCapB": 3394.6,
+      "eligible": true
+    },
+    {
+      "ticker": "DINO",
+      "rank": 23,
+      "score": 8.469047619047622,
+      "sector": "Energy",
+      "price": 87.28,
+      "marketCapB": 14.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ANET",
+      "rank": 24,
+      "score": 8.436666666666667,
+      "sector": "Technology",
+      "price": 230.67,
+      "marketCapB": 291.4,
+      "eligible": true
+    },
+    {
+      "ticker": "TPR",
+      "rank": 25,
+      "score": 8.43047619047619,
+      "sector": "Consumer Cyclical",
+      "price": 123.14,
+      "marketCapB": 24.2,
+      "eligible": true
+    },
+    {
+      "ticker": "VIRT",
+      "rank": 26,
+      "score": 8.406666666666666,
+      "sector": "Financial Services",
+      "price": 52.21,
+      "marketCapB": 11.3,
+      "eligible": true
+    },
+    {
+      "ticker": "V",
+      "rank": 27,
+      "score": 8.405238095238095,
+      "sector": "Financial Services",
+      "price": 432.7,
+      "marketCapB": 806.7,
+      "eligible": true
+    },
+    {
+      "ticker": "VRT",
+      "rank": 28,
+      "score": 8.403809523809525,
+      "sector": "Industrials",
+      "price": 195.08,
+      "marketCapB": 75.1,
+      "eligible": true
+    },
+    {
+      "ticker": "VLO",
+      "rank": 29,
+      "score": 8.346190476190475,
+      "sector": "Energy",
+      "price": 360.98,
+      "marketCapB": 100.7,
+      "eligible": true
+    },
+    {
+      "ticker": "STX",
+      "rank": 30,
+      "score": 8.340476190476192,
+      "sector": "Technology",
+      "price": 611.68,
+      "marketCapB": 140.4,
+      "eligible": true
+    },
+    {
+      "ticker": "AFRM",
+      "rank": 31,
+      "score": 8.31952380952381,
+      "sector": "Financial Services",
+      "price": 67.78,
+      "marketCapB": 23,
+      "eligible": true
+    },
+    {
+      "ticker": "TSM",
+      "rank": 32,
+      "score": 8.308095238095238,
+      "sector": "Technology",
+      "price": 358.04,
+      "marketCapB": 1857,
+      "eligible": true
+    },
+    {
+      "ticker": "HALO",
+      "rank": 33,
+      "score": 8.303333333333335,
+      "sector": "Healthcare",
+      "price": 101.73,
+      "marketCapB": 11.6,
+      "eligible": true
+    },
+    {
+      "ticker": "BKNG",
+      "rank": 34,
+      "score": 8.295238095238096,
+      "sector": "Consumer Cyclical",
+      "price": 151.25,
+      "marketCapB": 112.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NRG",
+      "rank": 35,
+      "score": 8.284761904761906,
+      "sector": "Utilities",
+      "price": 109.08,
+      "marketCapB": 22.9,
+      "eligible": true
+    },
+    {
+      "ticker": "RCL",
+      "rank": 36,
+      "score": 8.275238095238095,
+      "sector": "Consumer Cyclical",
+      "price": 318.11,
+      "marketCapB": 85.1,
+      "eligible": true
+    },
+    {
+      "ticker": "BTSG",
+      "rank": 37,
+      "score": 8.273333333333333,
+      "sector": "Healthcare",
+      "price": 69.55,
+      "marketCapB": 13.8,
+      "eligible": true
+    },
+    {
+      "ticker": "RGLD",
+      "rank": 38,
+      "score": 8.262380952380953,
+      "sector": "Basic Materials",
+      "price": 256.34,
+      "marketCapB": 21.7,
+      "eligible": true
+    },
+    {
+      "ticker": "JLL",
+      "rank": 39,
+      "score": 8.257619047619048,
+      "sector": "Real Estate",
+      "price": 347.44,
+      "marketCapB": 15.9,
+      "eligible": true
+    },
+    {
+      "ticker": "SU",
+      "rank": 40,
+      "score": 8.23904761904762,
+      "sector": "Energy",
+      "price": 66.55,
+      "marketCapB": 76.6,
+      "eligible": true
+    },
+    {
+      "ticker": "NU",
+      "rank": 41,
+      "score": 8.233333333333334,
+      "sector": "Financial Services",
+      "price": 12.87,
+      "marketCapB": 62.3,
+      "eligible": true
+    },
+    {
+      "ticker": "FIX",
+      "rank": 42,
+      "score": 8.229523809523808,
+      "sector": "Industrials",
+      "price": 1217.41,
+      "marketCapB": 42.6,
+      "eligible": true
+    },
+    {
+      "ticker": "GEV",
+      "rank": 43,
+      "score": 8.224285714285713,
+      "sector": "Industrials",
+      "price": 822.17,
+      "marketCapB": 217.6,
+      "eligible": true
+    },
+    {
+      "ticker": "LLY",
+      "rank": 44,
+      "score": 8.205238095238096,
+      "sector": "Healthcare",
+      "price": 1314.47,
+      "marketCapB": 1170.9,
+      "eligible": true
+    },
+    {
+      "ticker": "RGA",
+      "rank": 45,
+      "score": 8.198095238095238,
+      "sector": "Financial Services",
+      "price": 246.37,
+      "marketCapB": 16,
+      "eligible": true
+    },
+    {
+      "ticker": "PSX",
+      "rank": 46,
+      "score": 8.192857142857143,
+      "sector": "Energy",
+      "price": 248.6,
+      "marketCapB": 97,
+      "eligible": true
+    },
+    {
+      "ticker": "STZ",
+      "rank": 47,
+      "score": 8.184285714285714,
+      "sector": "Consumer Defensive",
+      "price": 132.95,
+      "marketCapB": 22.5,
+      "eligible": true
+    },
+    {
+      "ticker": "PLTR",
+      "rank": 48,
+      "score": 8.180952380952382,
+      "sector": "Technology",
+      "price": 207.04,
+      "marketCapB": 498.9,
+      "eligible": true
+    },
+    {
+      "ticker": "HWM",
+      "rank": 49,
+      "score": 8.173809523809524,
+      "sector": "Industrials",
+      "price": 246.51,
+      "marketCapB": 98,
+      "eligible": true
+    },
+    {
+      "ticker": "XEL",
+      "rank": 50,
+      "score": 8.172380952380953,
+      "sector": "Utilities",
+      "price": 78.22,
+      "marketCapB": 50.2,
+      "eligible": true
+    },
+    {
+      "ticker": "FOX",
+      "rank": 51,
+      "score": 8.163333333333334,
+      "sector": "Communication Services",
+      "price": 64.13,
+      "marketCapB": 27.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CLX",
+      "rank": 52,
+      "score": 8.152380952380954,
+      "sector": "Consumer Defensive",
+      "price": 104.45,
+      "marketCapB": 12.7,
+      "eligible": true
+    },
+    {
+      "ticker": "AMT",
+      "rank": 53,
+      "score": 8.134285714285713,
+      "sector": "Real Estate",
+      "price": 199.07,
+      "marketCapB": 92.3,
+      "eligible": true
+    },
+    {
+      "ticker": "SCHW",
+      "rank": 54,
+      "score": 8.120000000000001,
+      "sector": "Financial Services",
+      "price": 94.04,
+      "marketCapB": 162.3,
+      "eligible": true
+    },
+    {
+      "ticker": "COKE",
+      "rank": 55,
+      "score": 8.094285714285714,
+      "sector": "Consumer Defensive",
+      "price": 218.85,
+      "marketCapB": 14.6,
+      "eligible": true
+    },
+    {
+      "ticker": "EXPE",
+      "rank": 56,
+      "score": 8.093809523809524,
+      "sector": "Consumer Cyclical",
+      "price": 236.78,
+      "marketCapB": 28.1,
+      "eligible": true
+    },
+    {
+      "ticker": "RL",
+      "rank": 57,
+      "score": 8.085238095238095,
+      "sector": "Consumer Cyclical",
+      "price": 380.39,
+      "marketCapB": 22.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BIIB",
+      "rank": 58,
+      "score": 8.083809523809524,
+      "sector": "Healthcare",
+      "price": 297.38,
+      "marketCapB": 44,
+      "eligible": true
+    },
+    {
+      "ticker": "DECK",
+      "rank": 59,
+      "score": 8.067142857142859,
+      "sector": "Consumer Cyclical",
+      "price": 75.68,
+      "marketCapB": 10.1,
+      "eligible": true
+    },
+    {
+      "ticker": "YUM",
+      "rank": 60,
+      "score": 8.066666666666666,
+      "sector": "Consumer Cyclical",
+      "price": 162.05,
+      "marketCapB": 43.5,
+      "eligible": true
+    },
+    {
+      "ticker": "FOXA",
+      "rank": 61,
+      "score": 8.065714285714286,
+      "sector": "Communication Services",
+      "price": 71.76,
+      "marketCapB": 40.8,
+      "eligible": true
+    },
+    {
+      "ticker": "TDG",
+      "rank": 62,
+      "score": 8.05,
+      "sector": "Industrials",
+      "price": 1279.04,
+      "marketCapB": 69.8,
+      "eligible": true
+    },
+    {
+      "ticker": "PWR",
+      "rank": 63,
+      "score": 8.013333333333334,
+      "sector": "Industrials",
+      "price": 662.64,
+      "marketCapB": 99.8,
+      "eligible": true
+    },
+    {
+      "ticker": "DIS",
+      "rank": 64,
+      "score": 8.001904761904761,
+      "sector": "Communication Services",
+      "price": 130.73,
+      "marketCapB": 223.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ABBV",
+      "rank": 65,
+      "score": 7.9785714285714295,
+      "sector": "Healthcare",
+      "price": 287.33,
+      "marketCapB": 507.9,
+      "eligible": true
+    },
+    {
+      "ticker": "CCL",
+      "rank": 66,
+      "score": 7.9680952380952395,
+      "sector": "Consumer Cyclical",
+      "price": 31.09,
+      "marketCapB": 41.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BMRN",
+      "rank": 67,
+      "score": 7.960000000000001,
+      "sector": "Healthcare",
+      "price": 64.76,
+      "marketCapB": 12.5,
+      "eligible": true
+    },
+    {
+      "ticker": "SBAC",
+      "rank": 68,
+      "score": 7.95952380952381,
+      "sector": "Real Estate",
+      "price": 188.45,
+      "marketCapB": 19.7,
+      "eligible": true
+    },
+    {
+      "ticker": "GH",
+      "rank": 69,
+      "score": 7.946666666666667,
+      "sector": "Healthcare",
+      "price": 177.04,
+      "marketCapB": 24,
+      "eligible": true
+    },
+    {
+      "ticker": "TGT",
+      "rank": 70,
+      "score": 7.945238095238096,
+      "sector": "Consumer Defensive",
+      "price": 159.19,
+      "marketCapB": 72.1,
+      "eligible": true
+    },
+    {
+      "ticker": "IR",
+      "rank": 71,
+      "score": 7.932857142857143,
+      "sector": "Industrials",
+      "price": 85.04,
+      "marketCapB": 32.7,
+      "eligible": true
+    },
+    {
+      "ticker": "WCC",
+      "rank": 72,
+      "score": 7.9280952380952385,
+      "sector": "Industrials",
+      "price": 320.17,
+      "marketCapB": 15.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CLH",
+      "rank": 73,
+      "score": 7.923333333333334,
+      "sector": "Industrials",
+      "price": 285.38,
+      "marketCapB": 15,
+      "eligible": true
+    },
+    {
+      "ticker": "DLTR",
+      "rank": 74,
+      "score": 7.896666666666667,
+      "sector": "Consumer Defensive",
+      "price": 145.5,
+      "marketCapB": 27.1,
+      "eligible": true
+    },
+    {
+      "ticker": "EVRG",
+      "rank": 75,
+      "score": 7.894285714285716,
+      "sector": "Utilities",
+      "price": 82.46,
+      "marketCapB": 19.3,
+      "eligible": true
+    },
+    {
+      "ticker": "MKSI",
+      "rank": 76,
+      "score": 7.890476190476191,
+      "sector": "Technology",
+      "price": 207.19,
+      "marketCapB": 14,
+      "eligible": true
+    },
+    {
+      "ticker": "SO",
+      "rank": 77,
+      "score": 7.880952380952381,
+      "sector": "Utilities",
+      "price": 92.14,
+      "marketCapB": 107.3,
+      "eligible": true
+    },
+    {
+      "ticker": "AMGN",
+      "rank": 78,
+      "score": 7.878095238095239,
+      "sector": "Healthcare",
+      "price": 470.13,
+      "marketCapB": 254.3,
+      "eligible": true
+    },
+    {
+      "ticker": "APH",
+      "rank": 79,
+      "score": 7.864761904761906,
+      "sector": "Technology",
+      "price": 79.21,
+      "marketCapB": 195.6,
+      "eligible": true
+    },
+    {
+      "ticker": "NVT",
+      "rank": 80,
+      "score": 7.8571428571428585,
+      "sector": "Industrials",
+      "price": 121.46,
+      "marketCapB": 19.6,
+      "eligible": true
+    },
+    {
+      "ticker": "BLK",
+      "rank": 81,
+      "score": 7.843333333333333,
+      "sector": "Financial Services",
+      "price": 1117.8,
+      "marketCapB": 172.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MSCI",
+      "rank": 82,
+      "score": 7.838095238095239,
+      "sector": "Financial Services",
+      "price": 637,
+      "marketCapB": 45.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NDAQ",
+      "rank": 83,
+      "score": 7.837142857142858,
+      "sector": "Financial Services",
+      "price": 112.27,
+      "marketCapB": 62.3,
+      "eligible": true
+    },
+    {
+      "ticker": "GM",
+      "rank": 84,
+      "score": 7.832380952380953,
+      "sector": "Consumer Cyclical",
+      "price": 91.43,
+      "marketCapB": 77.1,
+      "eligible": true
+    },
+    {
+      "ticker": "ICE",
+      "rank": 85,
+      "score": 7.803333333333334,
+      "sector": "Financial Services",
+      "price": 177.5,
+      "marketCapB": 99.2,
+      "eligible": true
+    },
+    {
+      "ticker": "KIM",
+      "rank": 86,
+      "score": 7.787142857142857,
+      "sector": "Real Estate",
+      "price": 24.46,
+      "marketCapB": 16.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ADI",
+      "rank": 87,
+      "score": 7.772380952380953,
+      "sector": "Technology",
+      "price": 368.22,
+      "marketCapB": 177.7,
+      "eligible": true
+    },
+    {
+      "ticker": "KR",
+      "rank": 88,
+      "score": 7.765238095238096,
+      "sector": "Consumer Defensive",
+      "price": 67.39,
+      "marketCapB": 39.3,
+      "eligible": true
+    },
+    {
+      "ticker": "LTH",
+      "rank": 89,
+      "score": 7.753809523809524,
+      "sector": "Consumer Cyclical",
+      "price": 43.48,
+      "marketCapB": 10.1,
+      "eligible": true
+    },
+    {
+      "ticker": "UNP",
+      "rank": 90,
+      "score": 7.750000000000001,
+      "sector": "Industrials",
+      "price": 282.65,
+      "marketCapB": 168,
+      "eligible": true
+    },
+    {
+      "ticker": "EOG",
+      "rank": 91,
+      "score": 7.742857142857144,
+      "sector": "Energy",
+      "price": 143.57,
+      "marketCapB": 74.4,
+      "eligible": true
+    },
+    {
+      "ticker": "GEN",
+      "rank": 92,
+      "score": 7.732380952380953,
+      "sector": "Technology",
+      "price": 32.26,
+      "marketCapB": 19.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CLS",
+      "rank": 93,
+      "score": 7.723333333333334,
+      "sector": "Technology",
+      "price": 243.38,
+      "marketCapB": 30.7,
+      "eligible": true
+    },
+    {
+      "ticker": "UDR",
+      "rank": 94,
+      "score": 7.711904761904762,
+      "sector": "Real Estate",
+      "price": 37.19,
+      "marketCapB": 13.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NTAP",
+      "rank": 95,
+      "score": 7.707142857142857,
+      "sector": "Technology",
+      "price": 198.4,
+      "marketCapB": 38.8,
+      "eligible": true
+    },
+    {
+      "ticker": "MPC",
+      "rank": 96,
+      "score": 7.7023809523809526,
+      "sector": "Energy",
+      "price": 362.5,
+      "marketCapB": 98.7,
+      "eligible": true
+    },
+    {
+      "ticker": "CBOE",
+      "rank": 97,
+      "score": 7.699047619047619,
+      "sector": "Financial Services",
+      "price": 368.13,
+      "marketCapB": 38.4,
+      "eligible": true
+    },
+    {
+      "ticker": "BE",
+      "rank": 98,
+      "score": 7.696190476190477,
+      "sector": "Industrials",
+      "price": 210.72,
+      "marketCapB": 62.3,
+      "eligible": true
+    },
+    {
+      "ticker": "EXPD",
+      "rank": 99,
+      "score": 7.690952380952382,
+      "sector": "Industrials",
+      "price": 199.27,
+      "marketCapB": 25.7,
+      "eligible": true
+    },
+    {
+      "ticker": "GLPI",
+      "rank": 100,
+      "score": 7.680000000000001,
+      "sector": "Real Estate",
+      "price": 37.22,
+      "marketCapB": 11.1,
+      "eligible": true
+    },
+    {
+      "ticker": "BBY",
+      "rank": 101,
+      "score": 7.671904761904762,
+      "sector": "Consumer Cyclical",
+      "price": 91.88,
+      "marketCapB": 19.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CSGP",
+      "rank": 102,
+      "score": 7.665238095238095,
+      "sector": "Real Estate",
+      "price": 33.13,
+      "marketCapB": 13.3,
+      "eligible": true
+    },
+    {
+      "ticker": "SMTC",
+      "rank": 103,
+      "score": 7.663809523809524,
+      "sector": "Technology",
+      "price": 122.74,
+      "marketCapB": 11.5,
+      "eligible": true
+    },
+    {
+      "ticker": "EL",
+      "rank": 104,
+      "score": 7.663333333333335,
+      "sector": "Consumer Defensive",
+      "price": 104.33,
+      "marketCapB": 37.8,
+      "eligible": true
+    },
+    {
+      "ticker": "EVR",
+      "rank": 105,
+      "score": 7.660000000000001,
+      "sector": "Financial Services",
+      "price": 279.52,
+      "marketCapB": 10.6,
+      "eligible": true
+    },
+    {
+      "ticker": "AMZN",
+      "rank": 106,
+      "score": 7.657619047619048,
+      "sector": "Consumer Cyclical",
+      "price": 269.62,
+      "marketCapB": 2915.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ALL",
+      "rank": 107,
+      "score": 7.655714285714287,
+      "sector": "Financial Services",
+      "price": 257.79,
+      "marketCapB": 63.8,
+      "eligible": true
+    },
+    {
+      "ticker": "RDDT",
+      "rank": 108,
+      "score": 7.652857142857143,
+      "sector": "Communication Services",
+      "price": 113.44,
+      "marketCapB": 21.9,
+      "eligible": true
+    },
+    {
+      "ticker": "GKOS",
+      "rank": 109,
+      "score": 7.636666666666668,
+      "sector": "Healthcare",
+      "price": 275,
+      "marketCapB": 16.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ASML",
+      "rank": 110,
+      "score": 7.619523809523811,
+      "sector": "Technology",
+      "price": 1408.56,
+      "marketCapB": 542.9,
+      "eligible": true
+    },
+    {
+      "ticker": "AIG",
+      "rank": 111,
+      "score": 7.617142857142857,
+      "sector": "Financial Services",
+      "price": 75.28,
+      "marketCapB": 39,
+      "eligible": true
+    },
+    {
+      "ticker": "IBKR",
+      "rank": 112,
+      "score": 7.616666666666666,
+      "sector": "Financial Services",
+      "price": 83.03,
+      "marketCapB": 141.5,
+      "eligible": true
+    },
+    {
+      "ticker": "OVV",
+      "rank": 113,
+      "score": 7.614761904761906,
+      "sector": "Energy",
+      "price": 56.24,
+      "marketCapB": 15.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PAYC",
+      "rank": 114,
+      "score": 7.605238095238096,
+      "sector": "Technology",
+      "price": 241.71,
+      "marketCapB": 10.9,
+      "eligible": true
+    },
+    {
+      "ticker": "SPG",
+      "rank": 115,
+      "score": 7.601904761904762,
+      "sector": "Real Estate",
+      "price": 219.53,
+      "marketCapB": 83.1,
+      "eligible": true
+    },
+    {
+      "ticker": "SE",
+      "rank": 116,
+      "score": 7.600476190476191,
+      "sector": "Consumer Cyclical",
+      "price": 75.74,
+      "marketCapB": 46.4,
+      "eligible": true
+    },
+    {
+      "ticker": "SPCX",
+      "rank": 117,
+      "score": 7.6000000000000005,
+      "sector": "Industrials",
+      "price": 151.77,
+      "marketCapB": 2061.2,
+      "eligible": true
+    },
+    {
+      "ticker": "NXPI",
+      "rank": 118,
+      "score": 7.59904761904762,
+      "sector": "Technology",
+      "price": 272.35,
+      "marketCapB": 68.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CSX",
+      "rank": 119,
+      "score": 7.58952380952381,
+      "sector": "Industrials",
+      "price": 48.1,
+      "marketCapB": 88.7,
+      "eligible": true
+    },
+    {
+      "ticker": "HUM",
+      "rank": 120,
+      "score": 7.576666666666667,
+      "sector": "Healthcare",
+      "price": 439.91,
+      "marketCapB": 52.8,
+      "eligible": true
+    },
+    {
+      "ticker": "PG",
+      "rank": 121,
+      "score": 7.575238095238096,
+      "sector": "Consumer Defensive",
+      "price": 173.06,
+      "marketCapB": 401.1,
+      "eligible": true
+    },
+    {
+      "ticker": "ORLY",
+      "rank": 122,
+      "score": 7.573809523809524,
+      "sector": "Consumer Cyclical",
+      "price": 86.64,
+      "marketCapB": 69.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CRWV",
+      "rank": 123,
+      "score": 7.566666666666666,
+      "sector": "Technology",
+      "price": 54.86,
+      "marketCapB": 30.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ORCL",
+      "rank": 124,
+      "score": 7.566190476190476,
+      "sector": "Technology",
+      "price": 120.98,
+      "marketCapB": 379.8,
+      "eligible": true
+    },
+    {
+      "ticker": "AEP",
+      "rank": 125,
+      "score": 7.563809523809525,
+      "sector": "Utilities",
+      "price": 124.05,
+      "marketCapB": 67.5,
+      "eligible": true
+    },
+    {
+      "ticker": "COP",
+      "rank": 126,
+      "score": 7.561904761904762,
+      "sector": "Energy",
+      "price": 132.37,
+      "marketCapB": 156.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NXT",
+      "rank": 127,
+      "score": 7.558095238095238,
+      "sector": "Technology",
+      "price": 76.63,
+      "marketCapB": 11.7,
+      "eligible": true
+    },
+    {
+      "ticker": "CHWY",
+      "rank": 128,
+      "score": 7.5528571428571425,
+      "sector": "Consumer Cyclical",
+      "price": 28.1,
+      "marketCapB": 11,
+      "eligible": true
+    },
+    {
+      "ticker": "DASH",
+      "rank": 129,
+      "score": 7.550476190476191,
+      "sector": "Consumer Cyclical",
+      "price": 175.56,
+      "marketCapB": 76.5,
+      "eligible": true
+    },
+    {
+      "ticker": "MCD",
+      "rank": 130,
+      "score": 7.55,
+      "sector": "Consumer Cyclical",
+      "price": 281.54,
+      "marketCapB": 198.7,
+      "eligible": true
+    },
+    {
+      "ticker": "GNRC",
+      "rank": 131,
+      "score": 7.543333333333334,
+      "sector": "Industrials",
+      "price": 228.43,
+      "marketCapB": 13.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CART",
+      "rank": 132,
+      "score": 7.53047619047619,
+      "sector": "Consumer Cyclical",
+      "price": 56.27,
+      "marketCapB": 13.3,
+      "eligible": true
+    },
+    {
+      "ticker": "CCK",
+      "rank": 133,
+      "score": 7.519047619047619,
+      "sector": "Consumer Cyclical",
+      "price": 118.41,
+      "marketCapB": 12.8,
+      "eligible": true
+    },
+    {
+      "ticker": "LMT",
+      "rank": 134,
+      "score": 7.508095238095239,
+      "sector": "Industrials",
+      "price": 609.81,
+      "marketCapB": 140.9,
+      "eligible": true
+    },
+    {
+      "ticker": "TRV",
+      "rank": 135,
+      "score": 7.506666666666668,
+      "sector": "Financial Services",
+      "price": 379.08,
+      "marketCapB": 77.7,
+      "eligible": true
+    },
+    {
+      "ticker": "TMUS",
+      "rank": 136,
+      "score": 7.500476190476191,
+      "sector": "Communication Services",
+      "price": 168.55,
+      "marketCapB": 178.5,
+      "eligible": true
+    },
+    {
+      "ticker": "DUK",
+      "rank": 137,
+      "score": 7.5,
+      "sector": "Utilities",
+      "price": 125.64,
+      "marketCapB": 98,
+      "eligible": true
+    },
+    {
+      "ticker": "EQIX",
+      "rank": 138,
+      "score": 7.498571428571429,
+      "sector": "Real Estate",
+      "price": 1055.02,
+      "marketCapB": 104.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ULTA",
+      "rank": 139,
+      "score": 7.496666666666668,
+      "sector": "Consumer Cyclical",
+      "price": 611.43,
+      "marketCapB": 25.7,
+      "eligible": true
+    },
+    {
+      "ticker": "TXN",
+      "rank": 140,
+      "score": 7.489047619047618,
+      "sector": "Technology",
+      "price": 299.03,
+      "marketCapB": 273.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CVNA",
+      "rank": 141,
+      "score": 7.482857142857143,
+      "sector": "Consumer Cyclical",
+      "price": 81.05,
+      "marketCapB": 89.4,
+      "eligible": true
+    },
+    {
+      "ticker": "GEHC",
+      "rank": 142,
+      "score": 7.482380952380953,
+      "sector": "Healthcare",
+      "price": 77.82,
+      "marketCapB": 35.2,
+      "eligible": true
+    },
+    {
+      "ticker": "ADSK",
+      "rank": 143,
+      "score": 7.481428571428572,
+      "sector": "Technology",
+      "price": 215.97,
+      "marketCapB": 44.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MSFT",
+      "rank": 144,
+      "score": 7.481428571428571,
+      "sector": "Technology",
+      "price": 458.76,
+      "marketCapB": 3406.8,
+      "eligible": true
+    },
+    {
+      "ticker": "VEEV",
+      "rank": 145,
+      "score": 7.480476190476191,
+      "sector": "Healthcare",
+      "price": 268.92,
+      "marketCapB": 44,
+      "eligible": true
+    },
+    {
+      "ticker": "P",
+      "rank": 146,
+      "score": 7.475238095238096,
+      "sector": "Technology",
+      "price": 137.17,
+      "marketCapB": 45.9,
+      "eligible": true
+    },
+    {
+      "ticker": "CSCO",
+      "rank": 147,
+      "score": 7.472857142857143,
+      "sector": "Technology",
+      "price": 131.5,
+      "marketCapB": 518.4,
+      "eligible": true
+    },
+    {
+      "ticker": "WEC",
+      "rank": 148,
+      "score": 7.471904761904762,
+      "sector": "Utilities",
+      "price": 114.95,
+      "marketCapB": 37.8,
+      "eligible": true
+    },
+    {
+      "ticker": "TW",
+      "rank": 149,
+      "score": 7.466666666666667,
+      "sector": "Financial Services",
+      "price": 125.91,
+      "marketCapB": 27,
+      "eligible": true
+    },
+    {
+      "ticker": "RBRK",
+      "rank": 150,
+      "score": 7.463333333333335,
+      "sector": "Technology",
+      "price": 139.4,
+      "marketCapB": 29.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CVX",
+      "rank": 151,
+      "score": 7.456666666666667,
+      "sector": "Energy",
+      "price": 204.29,
+      "marketCapB": 398.6,
+      "eligible": true
+    },
+    {
+      "ticker": "GS",
+      "rank": 152,
+      "score": 7.456666666666667,
+      "sector": "Financial Services",
+      "price": 820.7,
+      "marketCapB": 236.7,
+      "eligible": true
+    },
+    {
+      "ticker": "MET",
+      "rank": 153,
+      "score": 7.452857142857144,
+      "sector": "Financial Services",
+      "price": 90.48,
+      "marketCapB": 56.9,
+      "eligible": true
+    },
+    {
+      "ticker": "FSLR",
+      "rank": 154,
+      "score": 7.448095238095238,
+      "sector": "Technology",
+      "price": 153.15,
+      "marketCapB": 16.5,
+      "eligible": true
+    },
+    {
+      "ticker": "AMAT",
+      "rank": 155,
+      "score": 7.445238095238095,
+      "sector": "Technology",
+      "price": 317.75,
+      "marketCapB": 250.1,
+      "eligible": true
+    },
+    {
+      "ticker": "OWL",
+      "rank": 156,
+      "score": 7.443333333333333,
+      "sector": "Financial Services",
+      "price": 9.42,
+      "marketCapB": 14.8,
+      "eligible": true
+    },
+    {
+      "ticker": "TER",
+      "rank": 157,
+      "score": 7.4419047619047625,
+      "sector": "Technology",
+      "price": 244.31,
+      "marketCapB": 38.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PH",
+      "rank": 158,
+      "score": 7.433333333333334,
+      "sector": "Industrials",
+      "price": 946.02,
+      "marketCapB": 119.3,
+      "eligible": true
+    },
+    {
+      "ticker": "JD",
+      "rank": 159,
+      "score": 7.431904761904763,
+      "sector": "Consumer Cyclical",
+      "price": 26.25,
+      "marketCapB": 35.5,
+      "eligible": true
+    },
+    {
+      "ticker": "AXP",
+      "rank": 160,
+      "score": 7.426666666666668,
+      "sector": "Financial Services",
+      "price": 299.53,
+      "marketCapB": 200.9,
+      "eligible": true
+    },
+    {
+      "ticker": "LSCC",
+      "rank": 161,
+      "score": 7.425714285714285,
+      "sector": "Technology",
+      "price": 190.08,
+      "marketCapB": 27,
+      "eligible": true
+    },
+    {
+      "ticker": "VICI",
+      "rank": 162,
+      "score": 7.42,
+      "sector": "Real Estate",
+      "price": 23.52,
+      "marketCapB": 25.9,
+      "eligible": true
+    },
+    {
+      "ticker": "KDP",
+      "rank": 163,
+      "score": 7.415238095238095,
+      "sector": "Consumer Defensive",
+      "price": 32.62,
+      "marketCapB": 46.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MAR",
+      "rank": 164,
+      "score": 7.411904761904763,
+      "sector": "Consumer Cyclical",
+      "price": 401.12,
+      "marketCapB": 103.3,
+      "eligible": true
+    },
+    {
+      "ticker": "KEYS",
+      "rank": 165,
+      "score": 7.408095238095239,
+      "sector": "Technology",
+      "price": 329.13,
+      "marketCapB": 56.1,
+      "eligible": true
+    },
+    {
+      "ticker": "INTU",
+      "rank": 166,
+      "score": 7.404761904761905,
+      "sector": "Technology",
+      "price": 276.47,
+      "marketCapB": 72.8,
+      "eligible": true
+    },
+    {
+      "ticker": "KO",
+      "rank": 167,
+      "score": 7.3966666666666665,
+      "sector": "Consumer Defensive",
+      "price": 92.78,
+      "marketCapB": 399.1,
+      "eligible": true
+    },
+    {
+      "ticker": "DPZ",
+      "rank": 168,
+      "score": 7.390476190476191,
+      "sector": "Consumer Cyclical",
+      "price": 365.79,
+      "marketCapB": 12,
+      "eligible": true
+    },
+    {
+      "ticker": "STLD",
+      "rank": 169,
+      "score": 7.386190476190476,
+      "sector": "Basic Materials",
+      "price": 215.5,
+      "marketCapB": 30.6,
+      "eligible": true
+    },
+    {
+      "ticker": "AIZ",
+      "rank": 170,
+      "score": 7.385714285714286,
+      "sector": "Financial Services",
+      "price": 300.49,
+      "marketCapB": 14.7,
+      "eligible": true
+    },
+    {
+      "ticker": "EXR",
+      "rank": 171,
+      "score": 7.384761904761905,
+      "sector": "Real Estate",
+      "price": 155.2,
+      "marketCapB": 33.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MTCH",
+      "rank": 172,
+      "score": 7.380952380952381,
+      "sector": "Communication Services",
+      "price": 43.97,
+      "marketCapB": 10,
+      "eligible": true
+    },
+    {
+      "ticker": "LITE",
+      "rank": 173,
+      "score": 7.380000000000001,
+      "sector": "Technology",
+      "price": 688.78,
+      "marketCapB": 62.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BABA",
+      "rank": 174,
+      "score": 7.377619047619048,
+      "sector": "Consumer Cyclical",
+      "price": 84.72,
+      "marketCapB": 210.9,
+      "eligible": true
+    },
+    {
+      "ticker": "AZO",
+      "rank": 175,
+      "score": 7.373809523809523,
+      "sector": "Consumer Cyclical",
+      "price": 2932.51,
+      "marketCapB": 46.7,
+      "eligible": true
+    },
+    {
+      "ticker": "BEN",
+      "rank": 176,
+      "score": 7.370476190476191,
+      "sector": "Financial Services",
+      "price": 30.92,
+      "marketCapB": 15.8,
+      "eligible": true
+    },
+    {
+      "ticker": "MO",
+      "rank": 177,
+      "score": 7.369047619047619,
+      "sector": "Consumer Defensive",
+      "price": 75.8,
+      "marketCapB": 126.1,
+      "eligible": true
+    },
+    {
+      "ticker": "FCX",
+      "rank": 178,
+      "score": 7.366190476190477,
+      "sector": "Basic Materials",
+      "price": 51.53,
+      "marketCapB": 73.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MCHP",
+      "rank": 179,
+      "score": 7.355714285714287,
+      "sector": "Technology",
+      "price": 64.93,
+      "marketCapB": 35.3,
+      "eligible": true
+    },
+    {
+      "ticker": "U",
+      "rank": 180,
+      "score": 7.3533333333333335,
+      "sector": "Technology",
+      "price": 54.13,
+      "marketCapB": 24,
+      "eligible": true
+    },
+    {
+      "ticker": "ALLE",
+      "rank": 181,
+      "score": 7.35095238095238,
+      "sector": "Industrials",
+      "price": 180.44,
+      "marketCapB": 15.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CF",
+      "rank": 182,
+      "score": 7.349047619047621,
+      "sector": "Basic Materials",
+      "price": 110.9,
+      "marketCapB": 16.2,
+      "eligible": true
+    },
+    {
+      "ticker": "AMD",
+      "rank": 183,
+      "score": 7.347619047619048,
+      "sector": "Technology",
+      "price": 504.94,
+      "marketCapB": 835.7,
+      "eligible": true
+    },
+    {
+      "ticker": "SPGI",
+      "rank": 184,
+      "score": 7.346190476190476,
+      "sector": "Financial Services",
+      "price": 465.43,
+      "marketCapB": 134.9,
+      "eligible": true
+    },
+    {
+      "ticker": "EIX",
+      "rank": 185,
+      "score": 7.341904761904763,
+      "sector": "Utilities",
+      "price": 63.65,
+      "marketCapB": 24.5,
+      "eligible": true
+    },
+    {
+      "ticker": "ALAB",
+      "rank": 186,
+      "score": 7.338095238095238,
+      "sector": "Technology",
+      "price": 224.49,
+      "marketCapB": 39.2,
+      "eligible": true
+    },
+    {
+      "ticker": "DG",
+      "rank": 187,
+      "score": 7.337619047619048,
+      "sector": "Consumer Defensive",
+      "price": 138.99,
+      "marketCapB": 30.4,
+      "eligible": true
+    },
+    {
+      "ticker": "GWW",
+      "rank": 188,
+      "score": 7.332857142857143,
+      "sector": "Industrials",
+      "price": 1421.31,
+      "marketCapB": 66.5,
+      "eligible": true
+    },
+    {
+      "ticker": "DXCM",
+      "rank": 189,
+      "score": 7.327619047619049,
+      "sector": "Healthcare",
+      "price": 80.29,
+      "marketCapB": 29.9,
+      "eligible": true
+    },
+    {
+      "ticker": "GDDY",
+      "rank": 190,
+      "score": 7.321428571428571,
+      "sector": "Technology",
+      "price": 101.27,
+      "marketCapB": 11.5,
+      "eligible": true
+    },
+    {
+      "ticker": "PNFP",
+      "rank": 191,
+      "score": 7.316666666666667,
+      "sector": "Financial Services",
+      "price": 85.13,
+      "marketCapB": 12.9,
+      "eligible": true
+    },
+    {
+      "ticker": "RJF",
+      "rank": 192,
+      "score": 7.316666666666667,
+      "sector": "Financial Services",
+      "price": 152.81,
+      "marketCapB": 29.2,
+      "eligible": true
+    },
+    {
+      "ticker": "TRGP",
+      "rank": 193,
+      "score": 7.310476190476191,
+      "sector": "Energy",
+      "price": 308.51,
+      "marketCapB": 66.2,
+      "eligible": true
+    },
+    {
+      "ticker": "LRCX",
+      "rank": 194,
+      "score": 7.303809523809524,
+      "sector": "Technology",
+      "price": 191.13,
+      "marketCapB": 238.8,
+      "eligible": true
+    },
+    {
+      "ticker": "IT",
+      "rank": 195,
+      "score": 7.302857142857143,
+      "sector": "Technology",
+      "price": 170.57,
+      "marketCapB": 10.8,
+      "eligible": true
+    },
+    {
+      "ticker": "COF",
+      "rank": 196,
+      "score": 7.296666666666668,
+      "sector": "Financial Services",
+      "price": 170.37,
+      "marketCapB": 102.5,
+      "eligible": true
+    },
+    {
+      "ticker": "C",
+      "rank": 197,
+      "score": 7.293333333333333,
+      "sector": "Financial Services",
+      "price": 110.65,
+      "marketCapB": 183.1,
+      "eligible": true
+    },
+    {
+      "ticker": "EMR",
+      "rank": 198,
+      "score": 7.29047619047619,
+      "sector": "Industrials",
+      "price": 162.6,
+      "marketCapB": 89.3,
+      "eligible": true
+    },
+    {
+      "ticker": "DVN",
+      "rank": 199,
+      "score": 7.278095238095239,
+      "sector": "Energy",
+      "price": 42.06,
+      "marketCapB": 47.9,
+      "eligible": true
+    },
+    {
+      "ticker": "DHR",
+      "rank": 200,
+      "score": 7.276190476190477,
+      "sector": "Healthcare",
+      "price": 238.5,
+      "marketCapB": 167.8,
+      "eligible": true
+    },
+    {
+      "ticker": "CNQ",
+      "rank": 201,
+      "score": 7.275714285714286,
+      "sector": "Energy",
+      "price": 44.89,
+      "marketCapB": 91.4,
+      "eligible": true
+    },
+    {
+      "ticker": "MAS",
+      "rank": 202,
+      "score": 7.2738095238095255,
+      "sector": "Industrials",
+      "price": 77.24,
+      "marketCapB": 14.9,
+      "eligible": true
+    },
+    {
+      "ticker": "HSY",
+      "rank": 203,
+      "score": 7.273333333333333,
+      "sector": "Consumer Defensive",
+      "price": 167.93,
+      "marketCapB": 33.8,
+      "eligible": true
+    },
+    {
+      "ticker": "LUV",
+      "rank": 204,
+      "score": 7.256666666666667,
+      "sector": "Industrials",
+      "price": 42.2,
+      "marketCapB": 20.7,
+      "eligible": true
+    },
+    {
+      "ticker": "UAL",
+      "rank": 205,
+      "score": 7.250952380952381,
+      "sector": "Industrials",
+      "price": 106.51,
+      "marketCapB": 34.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ACGL",
+      "rank": 206,
+      "score": 7.248095238095238,
+      "sector": "Financial Services",
+      "price": 100.78,
+      "marketCapB": 32.8,
+      "eligible": true
+    },
+    {
+      "ticker": "AEE",
+      "rank": 207,
+      "score": 7.240000000000001,
+      "sector": "Utilities",
+      "price": 107.18,
+      "marketCapB": 29.7,
+      "eligible": true
+    },
+    {
+      "ticker": "VLTO",
+      "rank": 208,
+      "score": 7.240000000000001,
+      "sector": "Industrials",
+      "price": 115.68,
+      "marketCapB": 28.1,
+      "eligible": true
+    },
+    {
+      "ticker": "GD",
+      "rank": 209,
+      "score": 7.237619047619048,
+      "sector": "Industrials",
+      "price": 374.88,
+      "marketCapB": 101.3,
+      "eligible": true
+    },
+    {
+      "ticker": "IQV",
+      "rank": 210,
+      "score": 7.23,
+      "sector": "Healthcare",
+      "price": 272,
+      "marketCapB": 44.8,
+      "eligible": true
+    },
+    {
+      "ticker": "CTSH",
+      "rank": 211,
+      "score": 7.22952380952381,
+      "sector": "Technology",
+      "price": 60.24,
+      "marketCapB": 26.9,
+      "eligible": true
+    },
+    {
+      "ticker": "TWLO",
+      "rank": 212,
+      "score": 7.225238095238096,
+      "sector": "Technology",
+      "price": 178.33,
+      "marketCapB": 27.6,
+      "eligible": true
+    },
+    {
+      "ticker": "LHX",
+      "rank": 213,
+      "score": 7.217142857142858,
+      "sector": "Industrials",
+      "price": 272.31,
+      "marketCapB": 50.7,
+      "eligible": true
+    },
+    {
+      "ticker": "NFLX",
+      "rank": 214,
+      "score": 7.20952380952381,
+      "sector": "Communication Services",
+      "price": 63.07,
+      "marketCapB": 259,
+      "eligible": true
+    },
+    {
+      "ticker": "KNTK",
+      "rank": 215,
+      "score": 7.20857142857143,
+      "sector": "Energy",
+      "price": 58.4,
+      "marketCapB": 10.1,
+      "eligible": true
+    },
+    {
+      "ticker": "OXY",
+      "rank": 216,
+      "score": 7.208571428571429,
+      "sector": "Energy",
+      "price": 50.98,
+      "marketCapB": 51,
+      "eligible": true
+    },
+    {
+      "ticker": "RMD",
+      "rank": 217,
+      "score": 7.207142857142857,
+      "sector": "Healthcare",
+      "price": 241.25,
+      "marketCapB": 33.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ETR",
+      "rank": 218,
+      "score": 7.203333333333333,
+      "sector": "Utilities",
+      "price": 103.65,
+      "marketCapB": 49.5,
+      "eligible": true
+    },
+    {
+      "ticker": "GOOGL",
+      "rank": 219,
+      "score": 7.19904761904762,
+      "sector": "Communication Services",
+      "price": 290.16,
+      "marketCapB": 3567.2,
+      "eligible": true
+    },
+    {
+      "ticker": "IRM",
+      "rank": 220,
+      "score": 7.195238095238096,
+      "sector": "Real Estate",
+      "price": 112.17,
+      "marketCapB": 33.4,
+      "eligible": true
+    },
+    {
+      "ticker": "WST",
+      "rank": 221,
+      "score": 7.18904761904762,
+      "sector": "Healthcare",
+      "price": 377.83,
+      "marketCapB": 26.3,
+      "eligible": true
+    },
+    {
+      "ticker": "NOC",
+      "rank": 222,
+      "score": 7.182380952380953,
+      "sector": "Industrials",
+      "price": 566.83,
+      "marketCapB": 80.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CRM",
+      "rank": 223,
+      "score": 7.179047619047619,
+      "sector": "Technology",
+      "price": 155.35,
+      "marketCapB": 123.7,
+      "eligible": true
+    },
+    {
+      "ticker": "AFG",
+      "rank": 224,
+      "score": 7.173809523809524,
+      "sector": "Financial Services",
+      "price": 145.09,
+      "marketCapB": 12,
+      "eligible": true
+    },
+    {
+      "ticker": "AME",
+      "rank": 225,
+      "score": 7.159047619047619,
+      "sector": "Industrials",
+      "price": 241.49,
+      "marketCapB": 55.4,
+      "eligible": true
+    },
+    {
+      "ticker": "NEE",
+      "rank": 226,
+      "score": 7.155714285714286,
+      "sector": "Utilities",
+      "price": 82.23,
+      "marketCapB": 172.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CME",
+      "rank": 227,
+      "score": 7.155238095238096,
+      "sector": "Financial Services",
+      "price": 313.81,
+      "marketCapB": 112.3,
+      "eligible": true
+    },
+    {
+      "ticker": "MPWR",
+      "rank": 228,
+      "score": 7.154285714285715,
+      "sector": "Technology",
+      "price": 1532.54,
+      "marketCapB": 74.7,
+      "eligible": true
+    },
+    {
+      "ticker": "CHRW",
+      "rank": 229,
+      "score": 7.1538095238095245,
+      "sector": "Industrials",
+      "price": 144.15,
+      "marketCapB": 16.7,
+      "eligible": true
+    },
+    {
+      "ticker": "AZN",
+      "rank": 230,
+      "score": 7.1485714285714295,
+      "sector": "Healthcare",
+      "price": 173.85,
+      "marketCapB": 269.6,
+      "eligible": true
+    },
+    {
+      "ticker": "COHR",
+      "rank": 231,
+      "score": 7.148571428571428,
+      "sector": "Technology",
+      "price": 284.54,
+      "marketCapB": 56,
+      "eligible": true
+    },
+    {
+      "ticker": "RIVN",
+      "rank": 232,
+      "score": 7.1466666666666665,
+      "sector": "Consumer Cyclical",
+      "price": 13.86,
+      "marketCapB": 20.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CRDO",
+      "rank": 233,
+      "score": 7.145238095238096,
+      "sector": "Technology",
+      "price": 100.83,
+      "marketCapB": 19.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CAT",
+      "rank": 234,
+      "score": 7.139523809523811,
+      "sector": "Industrials",
+      "price": 581.44,
+      "marketCapB": 266.1,
+      "eligible": true
+    },
+    {
+      "ticker": "BMY",
+      "rank": 235,
+      "score": 7.138571428571428,
+      "sector": "Healthcare",
+      "price": 55.75,
+      "marketCapB": 114,
+      "eligible": true
+    },
+    {
+      "ticker": "AMP",
+      "rank": 236,
+      "score": 7.136666666666667,
+      "sector": "Financial Services",
+      "price": 472.32,
+      "marketCapB": 41,
+      "eligible": true
+    },
+    {
+      "ticker": "FNF",
+      "rank": 237,
+      "score": 7.136190476190476,
+      "sector": "Financial Services",
+      "price": 42.49,
+      "marketCapB": 11.4,
+      "eligible": true
+    },
+    {
+      "ticker": "EW",
+      "rank": 238,
+      "score": 7.134285714285714,
+      "sector": "Healthcare",
+      "price": 105.85,
+      "marketCapB": 60.9,
+      "eligible": true
+    },
+    {
+      "ticker": "BN",
+      "rank": 239,
+      "score": 7.132380952380952,
+      "sector": "Financial Services",
+      "price": 41.78,
+      "marketCapB": 93,
+      "eligible": true
+    },
+    {
+      "ticker": "DD",
+      "rank": 240,
+      "score": 7.123809523809523,
+      "sector": "Basic Materials",
+      "price": 150.61,
+      "marketCapB": 20,
+      "eligible": true
+    },
+    {
+      "ticker": "ECL",
+      "rank": 241,
+      "score": 7.1223809523809525,
+      "sector": "Basic Materials",
+      "price": 303.39,
+      "marketCapB": 85.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CBRE",
+      "rank": 242,
+      "score": 7.119047619047619,
+      "sector": "Real Estate",
+      "price": 135.37,
+      "marketCapB": 39,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSK",
+      "rank": 243,
+      "score": 7.119047619047619,
+      "sector": "Industrials",
+      "price": 206.69,
+      "marketCapB": 26.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BXP",
+      "rank": 244,
+      "score": 7.114761904761905,
+      "sector": "Real Estate",
+      "price": 62.99,
+      "marketCapB": 11.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ARMK",
+      "rank": 245,
+      "score": 7.111904761904762,
+      "sector": "Industrials",
+      "price": 60.52,
+      "marketCapB": 15.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MDLZ",
+      "rank": 246,
+      "score": 7.097619047619048,
+      "sector": "Consumer Defensive",
+      "price": 62.71,
+      "marketCapB": 79.4,
+      "eligible": true
+    },
+    {
+      "ticker": "WPC",
+      "rank": 247,
+      "score": 7.096190476190476,
+      "sector": "Real Estate",
+      "price": 64.38,
+      "marketCapB": 14.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ENSG",
+      "rank": 248,
+      "score": 7.093809523809525,
+      "sector": "Healthcare",
+      "price": 197.35,
+      "marketCapB": 11.5,
+      "eligible": true
+    },
+    {
+      "ticker": "WM",
+      "rank": 249,
+      "score": 7.093333333333334,
+      "sector": "Industrials",
+      "price": 235.42,
+      "marketCapB": 93.6,
+      "eligible": true
+    },
+    {
+      "ticker": "UTHR",
+      "rank": 250,
+      "score": 7.09047619047619,
+      "sector": "Healthcare",
+      "price": 561.06,
+      "marketCapB": 23.9,
+      "eligible": true
+    },
+    {
+      "ticker": "NDSN",
+      "rank": 251,
+      "score": 7.088571428571429,
+      "sector": "Industrials",
+      "price": 328.12,
+      "marketCapB": 18.2,
+      "eligible": true
+    },
+    {
+      "ticker": "MCO",
+      "rank": 252,
+      "score": 7.08809523809524,
+      "sector": "Financial Services",
+      "price": 479.14,
+      "marketCapB": 82.6,
+      "eligible": true
+    },
+    {
+      "ticker": "DKS",
+      "rank": 253,
+      "score": 7.082857142857144,
+      "sector": "Consumer Cyclical",
+      "price": 129.5,
+      "marketCapB": 10.8,
+      "eligible": true
+    },
+    {
+      "ticker": "RTX",
+      "rank": 254,
+      "score": 7.07,
+      "sector": "Industrials",
+      "price": 205.41,
+      "marketCapB": 277.2,
+      "eligible": true
+    },
+    {
+      "ticker": "WTW",
+      "rank": 255,
+      "score": 7.068571428571429,
+      "sector": "Financial Services",
+      "price": 348.54,
+      "marketCapB": 32.1,
+      "eligible": true
+    },
+    {
+      "ticker": "FTNT",
+      "rank": 256,
+      "score": 7.065714285714287,
+      "sector": "Technology",
+      "price": 195.13,
+      "marketCapB": 143.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ED",
+      "rank": 257,
+      "score": 7.064761904761905,
+      "sector": "Utilities",
+      "price": 114.75,
+      "marketCapB": 42.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MMM",
+      "rank": 258,
+      "score": 7.063809523809525,
+      "sector": "Industrials",
+      "price": 185.23,
+      "marketCapB": 95.7,
+      "eligible": true
+    },
+    {
+      "ticker": "LOW",
+      "rank": 259,
+      "score": 7.057142857142857,
+      "sector": "Consumer Cyclical",
+      "price": 215.68,
+      "marketCapB": 121,
+      "eligible": true
+    },
+    {
+      "ticker": "SYF",
+      "rank": 260,
+      "score": 7.056666666666667,
+      "sector": "Financial Services",
+      "price": 62.67,
+      "marketCapB": 19.5,
+      "eligible": true
+    },
+    {
+      "ticker": "HCA",
+      "rank": 261,
+      "score": 7.0547619047619055,
+      "sector": "Healthcare",
+      "price": 492.43,
+      "marketCapB": 102.9,
+      "eligible": true
+    },
+    {
+      "ticker": "PM",
+      "rank": 262,
+      "score": 7.0547619047619055,
+      "sector": "Consumer Defensive",
+      "price": 180.68,
+      "marketCapB": 281.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ENTG",
+      "rank": 263,
+      "score": 7.053809523809525,
+      "sector": "Technology",
+      "price": 156.83,
+      "marketCapB": 24,
+      "eligible": true
+    },
+    {
+      "ticker": "TMO",
+      "rank": 264,
+      "score": 7.053333333333334,
+      "sector": "Healthcare",
+      "price": 721.57,
+      "marketCapB": 267.4,
+      "eligible": true
+    },
+    {
+      "ticker": "SHOP",
+      "rank": 265,
+      "score": 7.03952380952381,
+      "sector": "Technology",
+      "price": 173.65,
+      "marketCapB": 223.4,
+      "eligible": true
+    },
+    {
+      "ticker": "CHTR",
+      "rank": 266,
+      "score": 7.038095238095239,
+      "sector": "Communication Services",
+      "price": 174.92,
+      "marketCapB": 31.3,
+      "eligible": true
+    },
+    {
+      "ticker": "DVA",
+      "rank": 267,
+      "score": 7.0376190476190486,
+      "sector": "Healthcare",
+      "price": 161.62,
+      "marketCapB": 10.2,
+      "eligible": true
+    },
+    {
+      "ticker": "BNY",
+      "rank": 268,
+      "score": 7.036666666666667,
+      "sector": "Financial Services",
+      "price": 140.05,
+      "marketCapB": 94.2,
+      "eligible": true
+    },
+    {
+      "ticker": "RBLX",
+      "rank": 269,
+      "score": 7.033333333333333,
+      "sector": "Communication Services",
+      "price": 78.08,
+      "marketCapB": 55.9,
+      "eligible": true
+    },
+    {
+      "ticker": "KLAC",
+      "rank": 270,
+      "score": 7.028095238095238,
+      "sector": "Technology",
+      "price": 147.04,
+      "marketCapB": 191.6,
+      "eligible": true
+    },
+    {
+      "ticker": "UNH",
+      "rank": 271,
+      "score": 7.027619047619049,
+      "sector": "Healthcare",
+      "price": 348.73,
+      "marketCapB": 312.5,
+      "eligible": true
+    },
+    {
+      "ticker": "MRNA",
+      "rank": 272,
+      "score": 7.026666666666667,
+      "sector": "Healthcare",
+      "price": 245.66,
+      "marketCapB": 99.4,
+      "eligible": true
+    },
+    {
+      "ticker": "GE",
+      "rank": 273,
+      "score": 7.025714285714285,
+      "sector": "Industrials",
+      "price": 349.22,
+      "marketCapB": 360.9,
+      "eligible": true
+    },
+    {
+      "ticker": "CVS",
+      "rank": 274,
+      "score": 7.025238095238095,
+      "sector": "Healthcare",
+      "price": 79.11,
+      "marketCapB": 101.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CMI",
+      "rank": 275,
+      "score": 7.022857142857143,
+      "sector": "Industrials",
+      "price": 440.11,
+      "marketCapB": 60.3,
+      "eligible": true
+    },
+    {
+      "ticker": "CAH",
+      "rank": 276,
+      "score": 7.016666666666667,
+      "sector": "Healthcare",
+      "price": 270.18,
+      "marketCapB": 62.4,
+      "eligible": true
+    },
+    {
+      "ticker": "LH",
+      "rank": 277,
+      "score": 7.015238095238096,
+      "sector": "Healthcare",
+      "price": 380.49,
+      "marketCapB": 30.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MDT",
+      "rank": 278,
+      "score": 7.010952380952382,
+      "sector": "Healthcare",
+      "price": 92.7,
+      "marketCapB": 113.7,
+      "eligible": true
+    },
+    {
+      "ticker": "WSM",
+      "rank": 279,
+      "score": 7.005238095238096,
+      "sector": "Consumer Cyclical",
+      "price": 181.63,
+      "marketCapB": 21.3,
+      "eligible": true
+    },
+    {
+      "ticker": "EWBC",
+      "rank": 280,
+      "score": 7.000000000000001,
+      "sector": "Financial Services",
+      "price": 113.99,
+      "marketCapB": 15.6,
+      "eligible": true
+    },
+    {
+      "ticker": "STT",
+      "rank": 281,
+      "score": 6.996666666666667,
+      "sector": "Financial Services",
+      "price": 155.83,
+      "marketCapB": 42.4,
+      "eligible": true
+    },
+    {
+      "ticker": "SJM",
+      "rank": 282,
+      "score": 6.995238095238096,
+      "sector": "Consumer Defensive",
+      "price": 124.48,
+      "marketCapB": 13.3,
+      "eligible": true
+    },
+    {
+      "ticker": "KMB",
+      "rank": 283,
+      "score": 6.992380952380953,
+      "sector": "Consumer Defensive",
+      "price": 102.59,
+      "marketCapB": 63,
+      "eligible": true
+    },
+    {
+      "ticker": "SNAP",
+      "rank": 284,
+      "score": 6.99,
+      "sector": "Communication Services",
+      "price": 5.81,
+      "marketCapB": 10,
+      "eligible": true
+    },
+    {
+      "ticker": "CB",
+      "rank": 285,
+      "score": 6.987619047619049,
+      "sector": "Financial Services",
+      "price": 355.37,
+      "marketCapB": 135.8,
+      "eligible": true
+    },
+    {
+      "ticker": "KRYS",
+      "rank": 286,
+      "score": 6.986190476190477,
+      "sector": "Healthcare",
+      "price": 348.37,
+      "marketCapB": 10.3,
+      "eligible": true
+    },
+    {
+      "ticker": "BDX",
+      "rank": 287,
+      "score": 6.984285714285715,
+      "sector": "Healthcare",
+      "price": 207.25,
+      "marketCapB": 56.3,
+      "eligible": true
+    },
+    {
+      "ticker": "TT",
+      "rank": 288,
+      "score": 6.982380952380954,
+      "sector": "Industrials",
+      "price": 395.77,
+      "marketCapB": 86.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CCI",
+      "rank": 289,
+      "score": 6.980952380952381,
+      "sector": "Real Estate",
+      "price": 89.96,
+      "marketCapB": 38.3,
+      "eligible": true
+    },
+    {
+      "ticker": "SWK",
+      "rank": 290,
+      "score": 6.976666666666667,
+      "sector": "Industrials",
+      "price": 99.77,
+      "marketCapB": 14.8,
+      "eligible": true
+    },
+    {
+      "ticker": "UHS",
+      "rank": 291,
+      "score": 6.971904761904763,
+      "sector": "Healthcare",
+      "price": 190.11,
+      "marketCapB": 11,
+      "eligible": true
+    },
+    {
+      "ticker": "PYPL",
+      "rank": 292,
+      "score": 6.971428571428572,
+      "sector": "Financial Services",
+      "price": 55.42,
+      "marketCapB": 46,
+      "eligible": true
+    },
+    {
+      "ticker": "PEP",
+      "rank": 293,
+      "score": 6.9714285714285715,
+      "sector": "Consumer Defensive",
+      "price": 136.83,
+      "marketCapB": 186.5,
+      "eligible": true
+    },
+    {
+      "ticker": "SRE",
+      "rank": 294,
+      "score": 6.9714285714285715,
+      "sector": "Utilities",
+      "price": 78.05,
+      "marketCapB": 51.1,
+      "eligible": true
+    },
+    {
+      "ticker": "MCK",
+      "rank": 295,
+      "score": 6.966666666666667,
+      "sector": "Healthcare",
+      "price": 1059.04,
+      "marketCapB": 122.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ZBRA",
+      "rank": 296,
+      "score": 6.957619047619048,
+      "sector": "Technology",
+      "price": 327.53,
+      "marketCapB": 15.4,
+      "eligible": true
+    },
+    {
+      "ticker": "LYV",
+      "rank": 297,
+      "score": 6.956666666666667,
+      "sector": "Communication Services",
+      "price": 190.85,
+      "marketCapB": 45,
+      "eligible": true
+    },
+    {
+      "ticker": "SCI",
+      "rank": 298,
+      "score": 6.956666666666667,
+      "sector": "Consumer Cyclical",
+      "price": 75.15,
+      "marketCapB": 10.2,
+      "eligible": true
+    },
+    {
+      "ticker": "DGX",
+      "rank": 299,
+      "score": 6.956190476190477,
+      "sector": "Healthcare",
+      "price": 268.34,
+      "marketCapB": 29.5,
+      "eligible": true
+    },
+    {
+      "ticker": "TOST",
+      "rank": 300,
+      "score": 6.951428571428571,
+      "sector": "Technology",
+      "price": 33.45,
+      "marketCapB": 19.4,
+      "eligible": true
+    },
+    {
+      "ticker": "MRSH",
+      "rank": 301,
+      "score": 6.936190476190477,
+      "sector": "Financial Services",
+      "price": 207.55,
+      "marketCapB": 98.7,
+      "eligible": true
+    },
+    {
+      "ticker": "STE",
+      "rank": 302,
+      "score": 6.934285714285714,
+      "sector": "Healthcare",
+      "price": 248.71,
+      "marketCapB": 24.2,
+      "eligible": true
+    },
+    {
+      "ticker": "FDS",
+      "rank": 303,
+      "score": 6.931904761904762,
+      "sector": "Financial Services",
+      "price": 302.8,
+      "marketCapB": 10.7,
+      "eligible": true
+    },
+    {
+      "ticker": "TEL",
+      "rank": 304,
+      "score": 6.927142857142859,
+      "sector": "Technology",
+      "price": 217.94,
+      "marketCapB": 62.5,
+      "eligible": true
+    },
+    {
+      "ticker": "MRK",
+      "rank": 305,
+      "score": 6.925714285714286,
+      "sector": "Healthcare",
+      "price": 136.08,
+      "marketCapB": 335.5,
+      "eligible": true
+    },
+    {
+      "ticker": "TPG",
+      "rank": 306,
+      "score": 6.923333333333334,
+      "sector": "Financial Services",
+      "price": 47.28,
+      "marketCapB": 18.2,
+      "eligible": true
+    },
+    {
+      "ticker": "HUBB",
+      "rank": 307,
+      "score": 6.914285714285715,
+      "sector": "Industrials",
+      "price": 440.11,
+      "marketCapB": 23.3,
+      "eligible": true
+    },
+    {
+      "ticker": "KEY",
+      "rank": 308,
+      "score": 6.91,
+      "sector": "Financial Services",
+      "price": 17.98,
+      "marketCapB": 19,
+      "eligible": true
+    },
+    {
+      "ticker": "IEX",
+      "rank": 309,
+      "score": 6.897619047619047,
+      "sector": "Industrials",
+      "price": 232.15,
+      "marketCapB": 17.1,
+      "eligible": true
+    },
+    {
+      "ticker": "AJG",
+      "rank": 310,
+      "score": 6.894761904761905,
+      "sector": "Financial Services",
+      "price": 280.4,
+      "marketCapB": 71.9,
+      "eligible": true
+    },
+    {
+      "ticker": "BJ",
+      "rank": 311,
+      "score": 6.892857142857143,
+      "sector": "Consumer Defensive",
+      "price": 93.54,
+      "marketCapB": 11.8,
+      "eligible": true
+    },
+    {
+      "ticker": "IOT",
+      "rank": 312,
+      "score": 6.890000000000001,
+      "sector": "Technology",
+      "price": 42.84,
+      "marketCapB": 25.2,
+      "eligible": true
+    },
+    {
+      "ticker": "FE",
+      "rank": 313,
+      "score": 6.888095238095239,
+      "sector": "Utilities",
+      "price": 44.9,
+      "marketCapB": 26.3,
+      "eligible": true
+    },
+    {
+      "ticker": "DAL",
+      "rank": 314,
+      "score": 6.882857142857143,
+      "sector": "Industrials",
+      "price": 82.21,
+      "marketCapB": 54.1,
+      "eligible": true
+    },
+    {
+      "ticker": "FITB",
+      "rank": 315,
+      "score": 6.880000000000001,
+      "sector": "Financial Services",
+      "price": 46.69,
+      "marketCapB": 42.2,
+      "eligible": true
+    },
+    {
+      "ticker": "GOOG",
+      "rank": 316,
+      "score": 6.880000000000001,
+      "sector": "Communication Services",
+      "price": 285.87,
+      "marketCapB": 3514.5,
+      "eligible": true
+    },
+    {
+      "ticker": "HON",
+      "rank": 317,
+      "score": 6.878571428571428,
+      "sector": "Industrials",
+      "price": 229.6,
+      "marketCapB": 72.9,
+      "eligible": true
+    },
+    {
+      "ticker": "VTR",
+      "rank": 318,
+      "score": 6.875238095238096,
+      "sector": "Real Estate",
+      "price": 90.31,
+      "marketCapB": 47.8,
+      "eligible": true
+    },
+    {
+      "ticker": "O",
+      "rank": 319,
+      "score": 6.874761904761905,
+      "sector": "Real Estate",
+      "price": 58.23,
+      "marketCapB": 55.5,
+      "eligible": true
+    },
+    {
+      "ticker": "LDOS",
+      "rank": 320,
+      "score": 6.872857142857143,
+      "sector": "Technology",
+      "price": 139.31,
+      "marketCapB": 17,
+      "eligible": true
+    },
+    {
+      "ticker": "COST",
+      "rank": 321,
+      "score": 6.866666666666667,
+      "sector": "Consumer Defensive",
+      "price": 1030.56,
+      "marketCapB": 457.3,
+      "eligible": true
+    },
+    {
+      "ticker": "DDOG",
+      "rank": 322,
+      "score": 6.86,
+      "sector": "Technology",
+      "price": 204.14,
+      "marketCapB": 73.7,
+      "eligible": true
+    },
+    {
+      "ticker": "EFX",
+      "rank": 323,
+      "score": 6.855714285714286,
+      "sector": "Industrials",
+      "price": 168.62,
+      "marketCapB": 19.7,
+      "eligible": true
+    },
+    {
+      "ticker": "PCAR",
+      "rank": 324,
+      "score": 6.849047619047619,
+      "sector": "Industrials",
+      "price": 103.51,
+      "marketCapB": 54.5,
+      "eligible": true
+    },
+    {
+      "ticker": "D",
+      "rank": 325,
+      "score": 6.846666666666668,
+      "sector": "Utilities",
+      "price": 65.48,
+      "marketCapB": 57.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CMCSA",
+      "rank": 326,
+      "score": 6.845714285714287,
+      "sector": "Communication Services",
+      "price": 26.23,
+      "marketCapB": 93.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PPG",
+      "rank": 327,
+      "score": 6.834761904761905,
+      "sector": "Basic Materials",
+      "price": 115.28,
+      "marketCapB": 25.5,
+      "eligible": true
+    },
+    {
+      "ticker": "WFC",
+      "rank": 328,
+      "score": 6.826666666666667,
+      "sector": "Financial Services",
+      "price": 78.25,
+      "marketCapB": 234.9,
+      "eligible": true
+    },
+    {
+      "ticker": "INVH",
+      "rank": 329,
+      "score": 6.820952380952382,
+      "sector": "Real Estate",
+      "price": 27.12,
+      "marketCapB": 15.7,
+      "eligible": true
+    },
+    {
+      "ticker": "MELI",
+      "rank": 330,
+      "score": 6.819047619047621,
+      "sector": "Consumer Cyclical",
+      "price": 1488.75,
+      "marketCapB": 75.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NTRA",
+      "rank": 331,
+      "score": 6.816666666666667,
+      "sector": "Healthcare",
+      "price": 325.06,
+      "marketCapB": 47.1,
+      "eligible": true
+    },
+    {
+      "ticker": "DRI",
+      "rank": 332,
+      "score": 6.813809523809525,
+      "sector": "Consumer Cyclical",
+      "price": 241.8,
+      "marketCapB": 27.4,
+      "eligible": true
+    },
+    {
+      "ticker": "WELL",
+      "rank": 333,
+      "score": 6.812380952380953,
+      "sector": "Real Estate",
+      "price": 255.56,
+      "marketCapB": 187.5,
+      "eligible": true
+    },
+    {
+      "ticker": "FDX",
+      "rank": 334,
+      "score": 6.8080952380952375,
+      "sector": "Industrials",
+      "price": 303.07,
+      "marketCapB": 71,
+      "eligible": true
+    },
+    {
+      "ticker": "J",
+      "rank": 335,
+      "score": 6.805714285714285,
+      "sector": "Industrials",
+      "price": 145.59,
+      "marketCapB": 16.9,
+      "eligible": true
+    },
+    {
+      "ticker": "FICO",
+      "rank": 336,
+      "score": 6.802380952380954,
+      "sector": "Technology",
+      "price": 614.04,
+      "marketCapB": 13.1,
+      "eligible": true
+    },
+    {
+      "ticker": "EBAY",
+      "rank": 337,
+      "score": 6.802380952380953,
+      "sector": "Consumer Cyclical",
+      "price": 99.05,
+      "marketCapB": 43.5,
+      "eligible": true
+    },
+    {
+      "ticker": "LNT",
+      "rank": 338,
+      "score": 6.801904761904762,
+      "sector": "Utilities",
+      "price": 69.59,
+      "marketCapB": 18,
+      "eligible": true
+    },
+    {
+      "ticker": "LAMR",
+      "rank": 339,
+      "score": 6.797142857142857,
+      "sector": "Real Estate",
+      "price": 151.74,
+      "marketCapB": 15.4,
+      "eligible": true
+    },
+    {
+      "ticker": "MKC",
+      "rank": 340,
+      "score": 6.7961904761904774,
+      "sector": "Consumer Defensive",
+      "price": 45.56,
+      "marketCapB": 12.3,
+      "eligible": true
+    },
+    {
+      "ticker": "USB",
+      "rank": 341,
+      "score": 6.790000000000001,
+      "sector": "Financial Services",
+      "price": 52.62,
+      "marketCapB": 82,
+      "eligible": true
+    },
+    {
+      "ticker": "ITT",
+      "rank": 342,
+      "score": 6.789047619047619,
+      "sector": "Industrials",
+      "price": 229.67,
+      "marketCapB": 20.5,
+      "eligible": true
+    },
+    {
+      "ticker": "VZ",
+      "rank": 343,
+      "score": 6.786190476190477,
+      "sector": "Communication Services",
+      "price": 50.18,
+      "marketCapB": 208,
+      "eligible": true
+    },
+    {
+      "ticker": "OMC",
+      "rank": 344,
+      "score": 6.7857142857142865,
+      "sector": "Communication Services",
+      "price": 87.5,
+      "marketCapB": 23.9,
+      "eligible": true
+    },
+    {
+      "ticker": "HAL",
+      "rank": 345,
+      "score": 6.783333333333334,
+      "sector": "Energy",
+      "price": 30.06,
+      "marketCapB": 24.9,
+      "eligible": true
+    },
+    {
+      "ticker": "SBUX",
+      "rank": 346,
+      "score": 6.780952380952382,
+      "sector": "Consumer Cyclical",
+      "price": 103.44,
+      "marketCapB": 117.9,
+      "eligible": true
+    },
+    {
+      "ticker": "DOV",
+      "rank": 347,
+      "score": 6.777142857142858,
+      "sector": "Industrials",
+      "price": 197.36,
+      "marketCapB": 26.3,
+      "eligible": true
+    },
+    {
+      "ticker": "RBC",
+      "rank": 348,
+      "score": 6.7700000000000005,
+      "sector": "Industrials",
+      "price": 529.38,
+      "marketCapB": 16.8,
+      "eligible": true
+    },
+    {
+      "ticker": "APD",
+      "rank": 349,
+      "score": 6.767619047619047,
+      "sector": "Basic Materials",
+      "price": 291.09,
+      "marketCapB": 64.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ALLY",
+      "rank": 350,
+      "score": 6.766666666666667,
+      "sector": "Financial Services",
+      "price": 36.96,
+      "marketCapB": 11.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PPL",
+      "rank": 351,
+      "score": 6.763333333333334,
+      "sector": "Utilities",
+      "price": 32.83,
+      "marketCapB": 24.7,
+      "eligible": true
+    },
+    {
+      "ticker": "DLR",
+      "rank": 352,
+      "score": 6.762857142857143,
+      "sector": "Real Estate",
+      "price": 172.42,
+      "marketCapB": 66.4,
+      "eligible": true
+    },
+    {
+      "ticker": "PLD",
+      "rank": 353,
+      "score": 6.753333333333334,
+      "sector": "Real Estate",
+      "price": 128.76,
+      "marketCapB": 125.2,
+      "eligible": true
+    },
+    {
+      "ticker": "ROST",
+      "rank": 354,
+      "score": 6.7476190476190485,
+      "sector": "Consumer Cyclical",
+      "price": 196.3,
+      "marketCapB": 62.4,
+      "eligible": true
+    },
+    {
+      "ticker": "CRL",
+      "rank": 355,
+      "score": 6.743333333333334,
+      "sector": "Healthcare",
+      "price": 350.07,
+      "marketCapB": 16.8,
+      "eligible": true
+    },
+    {
+      "ticker": "CPRT",
+      "rank": 356,
+      "score": 6.743333333333333,
+      "sector": "Industrials",
+      "price": 33.43,
+      "marketCapB": 29.2,
+      "eligible": true
+    },
+    {
+      "ticker": "CL",
+      "rank": 357,
+      "score": 6.7371428571428575,
+      "sector": "Consumer Defensive",
+      "price": 94.53,
+      "marketCapB": 75.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PNC",
+      "rank": 358,
+      "score": 6.736666666666668,
+      "sector": "Financial Services",
+      "price": 200.17,
+      "marketCapB": 79.4,
+      "eligible": true
+    },
+    {
+      "ticker": "UPS",
+      "rank": 359,
+      "score": 6.726190476190477,
+      "sector": "Industrials",
+      "price": 112.34,
+      "marketCapB": 95.7,
+      "eligible": true
+    },
+    {
+      "ticker": "PKG",
+      "rank": 360,
+      "score": 6.716666666666668,
+      "sector": "Consumer Cyclical",
+      "price": 227.71,
+      "marketCapB": 20.3,
+      "eligible": true
+    },
+    {
+      "ticker": "MEDP",
+      "rank": 361,
+      "score": 6.716666666666667,
+      "sector": "Healthcare",
+      "price": 641.9,
+      "marketCapB": 18,
+      "eligible": true
+    },
+    {
+      "ticker": "JKHY",
+      "rank": 362,
+      "score": 6.715714285714286,
+      "sector": "Technology",
+      "price": 151.36,
+      "marketCapB": 10.5,
+      "eligible": true
+    },
+    {
+      "ticker": "LIN",
+      "rank": 363,
+      "score": 6.707142857142857,
+      "sector": "Basic Materials",
+      "price": 500.5,
+      "marketCapB": 229.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ETN",
+      "rank": 364,
+      "score": 6.706666666666668,
+      "sector": "Industrials",
+      "price": 337.04,
+      "marketCapB": 130.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MNST",
+      "rank": 365,
+      "score": 6.697619047619048,
+      "sector": "Consumer Defensive",
+      "price": 43.57,
+      "marketCapB": 85.3,
+      "eligible": true
+    },
+    {
+      "ticker": "IVZ",
+      "rank": 366,
+      "score": 6.696666666666666,
+      "sector": "Financial Services",
+      "price": 27.9,
+      "marketCapB": 12.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ROP",
+      "rank": 367,
+      "score": 6.695714285714286,
+      "sector": "Technology",
+      "price": 450.68,
+      "marketCapB": 44.6,
+      "eligible": true
+    },
+    {
+      "ticker": "OKE",
+      "rank": 368,
+      "score": 6.694761904761905,
+      "sector": "Energy",
+      "price": 91.18,
+      "marketCapB": 57.5,
+      "eligible": true
+    },
+    {
+      "ticker": "NTRS",
+      "rank": 369,
+      "score": 6.693333333333333,
+      "sector": "Financial Services",
+      "price": 153.96,
+      "marketCapB": 27.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ZTS",
+      "rank": 370,
+      "score": 6.683809523809524,
+      "sector": "Healthcare",
+      "price": 81.68,
+      "marketCapB": 33.2,
+      "eligible": true
+    },
+    {
+      "ticker": "PFG",
+      "rank": 371,
+      "score": 6.681904761904763,
+      "sector": "Financial Services",
+      "price": 96.58,
+      "marketCapB": 20.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CHD",
+      "rank": 372,
+      "score": 6.680952380952382,
+      "sector": "Consumer Defensive",
+      "price": 110.34,
+      "marketCapB": 26,
+      "eligible": true
+    },
+    {
+      "ticker": "NET",
+      "rank": 373,
+      "score": 6.6800000000000015,
+      "sector": "Technology",
+      "price": 398,
+      "marketCapB": 142.6,
+      "eligible": true
+    },
+    {
+      "ticker": "T",
+      "rank": 374,
+      "score": 6.673809523809524,
+      "sector": "Communication Services",
+      "price": 23.57,
+      "marketCapB": 158.8,
+      "eligible": true
+    },
+    {
+      "ticker": "FTV",
+      "rank": 375,
+      "score": 6.673333333333335,
+      "sector": "Technology",
+      "price": 64.38,
+      "marketCapB": 19.2,
+      "eligible": true
+    },
+    {
+      "ticker": "DOW",
+      "rank": 376,
+      "score": 6.673333333333334,
+      "sector": "Basic Materials",
+      "price": 26.11,
+      "marketCapB": 18.9,
+      "eligible": true
+    },
+    {
+      "ticker": "AAPL",
+      "rank": 377,
+      "score": 6.667619047619048,
+      "sector": "Technology",
+      "price": 342.01,
+      "marketCapB": 4970.2,
+      "eligible": true
+    },
+    {
+      "ticker": "JCI",
+      "rank": 378,
+      "score": 6.664761904761905,
+      "sector": "Industrials",
+      "price": 141.57,
+      "marketCapB": 85,
+      "eligible": true
+    },
+    {
+      "ticker": "PSA",
+      "rank": 379,
+      "score": 6.66,
+      "sector": "Real Estate",
+      "price": 320.59,
+      "marketCapB": 59.9,
+      "eligible": true
+    },
+    {
+      "ticker": "NI",
+      "rank": 380,
+      "score": 6.654285714285715,
+      "sector": "Utilities",
+      "price": 42.91,
+      "marketCapB": 20.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ISRG",
+      "rank": 381,
+      "score": 6.648571428571429,
+      "sector": "Healthcare",
+      "price": 429.9,
+      "marketCapB": 149,
+      "eligible": true
+    },
+    {
+      "ticker": "GILD",
+      "rank": 382,
+      "score": 6.643333333333334,
+      "sector": "Healthcare",
+      "price": 155.66,
+      "marketCapB": 193.1,
+      "eligible": true
+    },
+    {
+      "ticker": "ACM",
+      "rank": 383,
+      "score": 6.640476190476191,
+      "sector": "Industrials",
+      "price": 81.17,
+      "marketCapB": 10.5,
+      "eligible": true
+    },
+    {
+      "ticker": "DOCU",
+      "rank": 384,
+      "score": 6.635714285714286,
+      "sector": "Technology",
+      "price": 79.6,
+      "marketCapB": 14.7,
+      "eligible": true
+    },
+    {
+      "ticker": "ADBE",
+      "rank": 385,
+      "score": 6.631428571428572,
+      "sector": "Technology",
+      "price": 202.61,
+      "marketCapB": 78.9,
+      "eligible": true
+    },
+    {
+      "ticker": "WMB",
+      "rank": 386,
+      "score": 6.625238095238096,
+      "sector": "Energy",
+      "price": 73.68,
+      "marketCapB": 92.1,
+      "eligible": true
+    },
+    {
+      "ticker": "RBA",
+      "rank": 387,
+      "score": 6.621904761904763,
+      "sector": "Industrials",
+      "price": 90.56,
+      "marketCapB": 16.4,
+      "eligible": true
+    },
+    {
+      "ticker": "CDW",
+      "rank": 388,
+      "score": 6.614285714285715,
+      "sector": "Technology",
+      "price": 183.93,
+      "marketCapB": 23,
+      "eligible": true
+    },
+    {
+      "ticker": "CMG",
+      "rank": 389,
+      "score": 6.613333333333333,
+      "sector": "Consumer Cyclical",
+      "price": 36.08,
+      "marketCapB": 45.6,
+      "eligible": true
+    },
+    {
+      "ticker": "WAB",
+      "rank": 390,
+      "score": 6.610952380952382,
+      "sector": "Industrials",
+      "price": 284.15,
+      "marketCapB": 47.7,
+      "eligible": true
+    },
+    {
+      "ticker": "PGR",
+      "rank": 391,
+      "score": 6.61,
+      "sector": "Financial Services",
+      "price": 224.52,
+      "marketCapB": 129.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ODFL",
+      "rank": 392,
+      "score": 6.609523809523809,
+      "sector": "Industrials",
+      "price": 169.46,
+      "marketCapB": 34.9,
+      "eligible": true
+    },
+    {
+      "ticker": "MTD",
+      "rank": 393,
+      "score": 6.604761904761905,
+      "sector": "Healthcare",
+      "price": 1683.13,
+      "marketCapB": 33.5,
+      "eligible": true
+    },
+    {
+      "ticker": "MS",
+      "rank": 394,
+      "score": 6.6,
+      "sector": "Financial Services",
+      "price": 168.4,
+      "marketCapB": 263.2,
+      "eligible": true
+    },
+    {
+      "ticker": "IDXX",
+      "rank": 395,
+      "score": 6.597619047619048,
+      "sector": "Healthcare",
+      "price": 719.28,
+      "marketCapB": 56.7,
+      "eligible": true
+    },
+    {
+      "ticker": "MTZ",
+      "rank": 396,
+      "score": 6.597619047619048,
+      "sector": "Industrials",
+      "price": 191.11,
+      "marketCapB": 15.3,
+      "eligible": true
+    },
+    {
+      "ticker": "BX",
+      "rank": 397,
+      "score": 6.596666666666666,
+      "sector": "Financial Services",
+      "price": 115.61,
+      "marketCapB": 142.7,
+      "eligible": true
+    },
+    {
+      "ticker": "SPOT",
+      "rank": 398,
+      "score": 6.596190476190477,
+      "sector": "Communication Services",
+      "price": 611.14,
+      "marketCapB": 125.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ILMN",
+      "rank": 399,
+      "score": 6.593333333333334,
+      "sector": "Healthcare",
+      "price": 237.82,
+      "marketCapB": 36,
+      "eligible": true
+    },
+    {
+      "ticker": "VRSN",
+      "rank": 400,
+      "score": 6.5928571428571425,
+      "sector": "Technology",
+      "price": 332.69,
+      "marketCapB": 29.8,
+      "eligible": true
+    },
+    {
+      "ticker": "RSG",
+      "rank": 401,
+      "score": 6.590952380952382,
+      "sector": "Industrials",
+      "price": 242.61,
+      "marketCapB": 73.9,
+      "eligible": true
+    },
+    {
+      "ticker": "CFG",
+      "rank": 402,
+      "score": 6.59,
+      "sector": "Financial Services",
+      "price": 54.95,
+      "marketCapB": 23,
+      "eligible": true
+    },
+    {
+      "ticker": "SOFI",
+      "rank": 403,
+      "score": 6.580000000000001,
+      "sector": "Financial Services",
+      "price": 13.06,
+      "marketCapB": 16.9,
+      "eligible": true
+    },
+    {
+      "ticker": "PFE",
+      "rank": 404,
+      "score": 6.577619047619049,
+      "sector": "Healthcare",
+      "price": 26.11,
+      "marketCapB": 148.8,
+      "eligible": true
+    },
+    {
+      "ticker": "KKR",
+      "rank": 405,
+      "score": 6.5633333333333335,
+      "sector": "Financial Services",
+      "price": 93.78,
+      "marketCapB": 86.1,
+      "eligible": true
+    },
+    {
+      "ticker": "AON",
+      "rank": 406,
+      "score": 6.555714285714286,
+      "sector": "Financial Services",
+      "price": 319.74,
+      "marketCapB": 67.8,
+      "eligible": true
+    },
+    {
+      "ticker": "PCG",
+      "rank": 407,
+      "score": 6.546666666666667,
+      "sector": "Utilities",
+      "price": 14.69,
+      "marketCapB": 32.4,
+      "eligible": true
+    },
+    {
+      "ticker": "RF",
+      "rank": 408,
+      "score": 6.546666666666667,
+      "sector": "Financial Services",
+      "price": 24.09,
+      "marketCapB": 20.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ACN",
+      "rank": 409,
+      "score": 6.542380952380952,
+      "sector": "Technology",
+      "price": 218.71,
+      "marketCapB": 129,
+      "eligible": true
+    },
+    {
+      "ticker": "VRTX",
+      "rank": 410,
+      "score": 6.53952380952381,
+      "sector": "Healthcare",
+      "price": 524.14,
+      "marketCapB": 132.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ROK",
+      "rank": 411,
+      "score": 6.537142857142857,
+      "sector": "Industrials",
+      "price": 398.02,
+      "marketCapB": 43.7,
+      "eligible": true
+    },
+    {
+      "ticker": "LVS",
+      "rank": 412,
+      "score": 6.536190476190476,
+      "sector": "Consumer Cyclical",
+      "price": 35.58,
+      "marketCapB": 21.4,
+      "eligible": true
+    },
+    {
+      "ticker": "XOM",
+      "rank": 413,
+      "score": 6.531904761904762,
+      "sector": "Energy",
+      "price": 155.9,
+      "marketCapB": 636,
+      "eligible": true
+    },
+    {
+      "ticker": "INCY",
+      "rank": 414,
+      "score": 6.530952380952381,
+      "sector": "Healthcare",
+      "price": 116.26,
+      "marketCapB": 23.7,
+      "eligible": true
+    },
+    {
+      "ticker": "DT",
+      "rank": 415,
+      "score": 6.512380952380953,
+      "sector": "Technology",
+      "price": 51.57,
+      "marketCapB": 14.8,
+      "eligible": true
+    },
+    {
+      "ticker": "IBM",
+      "rank": 416,
+      "score": 6.511428571428572,
+      "sector": "Technology",
+      "price": 281.44,
+      "marketCapB": 266,
+      "eligible": true
+    },
+    {
+      "ticker": "PNR",
+      "rank": 417,
+      "score": 6.5061904761904765,
+      "sector": "Industrials",
+      "price": 65.63,
+      "marketCapB": 10.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CDNS",
+      "rank": 418,
+      "score": 6.505238095238095,
+      "sector": "Technology",
+      "price": 322.41,
+      "marketCapB": 88.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BRK-B",
+      "rank": 419,
+      "score": 6.493809523809524,
+      "sector": "Financial Services",
+      "price": 577.74,
+      "marketCapB": 1227.4,
+      "eligible": true
+    },
+    {
+      "ticker": "CW",
+      "rank": 420,
+      "score": 6.477142857142857,
+      "sector": "Industrials",
+      "price": 509.75,
+      "marketCapB": 18.5,
+      "eligible": true
+    },
+    {
+      "ticker": "BRO",
+      "rank": 421,
+      "score": 6.474761904761905,
+      "sector": "Financial Services",
+      "price": 72.81,
+      "marketCapB": 24.2,
+      "eligible": true
+    },
+    {
+      "ticker": "HST",
+      "rank": 422,
+      "score": 6.473333333333334,
+      "sector": "Real Estate",
+      "price": 23.85,
+      "marketCapB": 16.6,
+      "eligible": true
+    },
+    {
+      "ticker": "TROW",
+      "rank": 423,
+      "score": 6.4714285714285715,
+      "sector": "Financial Services",
+      "price": 94.02,
+      "marketCapB": 20.1,
+      "eligible": true
+    },
+    {
+      "ticker": "BG",
+      "rank": 424,
+      "score": 6.4661904761904765,
+      "sector": "Consumer Defensive",
+      "price": 87.5,
+      "marketCapB": 16.8,
+      "eligible": true
+    },
+    {
+      "ticker": "SHW",
+      "rank": 425,
+      "score": 6.465714285714286,
+      "sector": "Basic Materials",
+      "price": 339.68,
+      "marketCapB": 82.1,
+      "eligible": true
+    },
+    {
+      "ticker": "RVTY",
+      "rank": 426,
+      "score": 6.458571428571429,
+      "sector": "Healthcare",
+      "price": 158.39,
+      "marketCapB": 17.7,
+      "eligible": true
+    },
+    {
+      "ticker": "LFUS",
+      "rank": 427,
+      "score": 6.457619047619048,
+      "sector": "Technology",
+      "price": 396.77,
+      "marketCapB": 10.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CNP",
+      "rank": 428,
+      "score": 6.4523809523809526,
+      "sector": "Utilities",
+      "price": 39.88,
+      "marketCapB": 26.4,
+      "eligible": true
+    },
+    {
+      "ticker": "FTI",
+      "rank": 429,
+      "score": 6.450476190476191,
+      "sector": "Energy",
+      "price": 61.24,
+      "marketCapB": 23.8,
+      "eligible": true
+    },
+    {
+      "ticker": "TSN",
+      "rank": 430,
+      "score": 6.440952380952382,
+      "sector": "Consumer Defensive",
+      "price": 62.22,
+      "marketCapB": 21.5,
+      "eligible": true
+    },
+    {
+      "ticker": "RNR",
+      "rank": 431,
+      "score": 6.436666666666667,
+      "sector": "Financial Services",
+      "price": 320.48,
+      "marketCapB": 13,
+      "eligible": true
+    },
+    {
+      "ticker": "TXT",
+      "rank": 432,
+      "score": 6.431428571428572,
+      "sector": "Industrials",
+      "price": 80.27,
+      "marketCapB": 13.6,
+      "eligible": true
+    },
+    {
+      "ticker": "VMC",
+      "rank": 433,
+      "score": 6.428571428571429,
+      "sector": "Basic Materials",
+      "price": 279.1,
+      "marketCapB": 35.8,
+      "eligible": true
+    },
+    {
+      "ticker": "LI",
+      "rank": 434,
+      "score": 6.426666666666668,
+      "sector": "Consumer Cyclical",
+      "price": 12.24,
+      "marketCapB": 12,
+      "eligible": true
+    },
+    {
+      "ticker": "TDY",
+      "rank": 435,
+      "score": 6.422380952380953,
+      "sector": "Technology",
+      "price": 675.84,
+      "marketCapB": 31.1,
+      "eligible": true
+    },
+    {
+      "ticker": "FFIV",
+      "rank": 436,
+      "score": 6.413809523809523,
+      "sector": "Technology",
+      "price": 453.54,
+      "marketCapB": 25.8,
+      "eligible": true
+    },
+    {
+      "ticker": "PTC",
+      "rank": 437,
+      "score": 6.413333333333334,
+      "sector": "Technology",
+      "price": 196.57,
+      "marketCapB": 21.4,
+      "eligible": true
+    },
+    {
+      "ticker": "HOOD",
+      "rank": 438,
+      "score": 6.4,
+      "sector": "Financial Services",
+      "price": 75.05,
+      "marketCapB": 67.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CTAS",
+      "rank": 439,
+      "score": 6.396190476190477,
+      "sector": "Industrials",
+      "price": 223.06,
+      "marketCapB": 88.6,
+      "eligible": true
+    },
+    {
+      "ticker": "JPM",
+      "rank": 440,
+      "score": 6.3900000000000015,
+      "sector": "Financial Services",
+      "price": 305.93,
+      "marketCapB": 812.4,
+      "eligible": true
+    },
+    {
+      "ticker": "PCOR",
+      "rank": 441,
+      "score": 6.386666666666667,
+      "sector": "Technology",
+      "price": 74.56,
+      "marketCapB": 11.2,
+      "eligible": true
+    },
+    {
+      "ticker": "REG",
+      "rank": 442,
+      "score": 6.3842857142857135,
+      "sector": "Real Estate",
+      "price": 72.56,
+      "marketCapB": 13.6,
+      "eligible": true
+    },
+    {
+      "ticker": "GRMN",
+      "rank": 443,
+      "score": 6.378095238095239,
+      "sector": "Technology",
+      "price": 278.13,
+      "marketCapB": 53.6,
+      "eligible": true
+    },
+    {
+      "ticker": "AVY",
+      "rank": 444,
+      "score": 6.3761904761904775,
+      "sector": "Consumer Cyclical",
+      "price": 172.46,
+      "marketCapB": 13,
+      "eligible": true
+    },
+    {
+      "ticker": "SYY",
+      "rank": 445,
+      "score": 6.345238095238096,
+      "sector": "Consumer Defensive",
+      "price": 77.07,
+      "marketCapB": 37.9,
+      "eligible": true
+    },
+    {
+      "ticker": "OTIS",
+      "rank": 446,
+      "score": 6.342857142857143,
+      "sector": "Industrials",
+      "price": 69.71,
+      "marketCapB": 26.5,
+      "eligible": true
+    },
+    {
+      "ticker": "XYZ",
+      "rank": 447,
+      "score": 6.331428571428571,
+      "sector": "Technology",
+      "price": 73.52,
+      "marketCapB": 44.4,
+      "eligible": true
+    },
+    {
+      "ticker": "ALGN",
+      "rank": 448,
+      "score": 6.330952380952382,
+      "sector": "Healthcare",
+      "price": 145.55,
+      "marketCapB": 10.3,
+      "eligible": true
+    },
+    {
+      "ticker": "MLM",
+      "rank": 449,
+      "score": 6.32952380952381,
+      "sector": "Basic Materials",
+      "price": 547.21,
+      "marketCapB": 38.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ON",
+      "rank": 450,
+      "score": 6.327619047619048,
+      "sector": "Technology",
+      "price": 71.07,
+      "marketCapB": 27.7,
+      "eligible": true
+    },
+    {
+      "ticker": "JBHT",
+      "rank": 451,
+      "score": 6.303809523809524,
+      "sector": "Industrials",
+      "price": 220.78,
+      "marketCapB": 20.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ZBH",
+      "rank": 452,
+      "score": 6.296190476190477,
+      "sector": "Healthcare",
+      "price": 102.88,
+      "marketCapB": 19.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CCEP",
+      "rank": 453,
+      "score": 6.294761904761906,
+      "sector": "Consumer Defensive",
+      "price": 113.86,
+      "marketCapB": 49.9,
+      "eligible": true
+    },
+    {
+      "ticker": "FIS",
+      "rank": 454,
+      "score": 6.292380952380953,
+      "sector": "Technology",
+      "price": 24.55,
+      "marketCapB": 12.7,
+      "eligible": true
+    },
+    {
+      "ticker": "CNC",
+      "rank": 455,
+      "score": 6.289523809523811,
+      "sector": "Healthcare",
+      "price": 64.15,
+      "marketCapB": 31.8,
+      "eligible": true
+    },
+    {
+      "ticker": "GLW",
+      "rank": 456,
+      "score": 6.287142857142857,
+      "sector": "Technology",
+      "price": 110.73,
+      "marketCapB": 95.4,
+      "eligible": true
+    },
+    {
+      "ticker": "VMRK",
+      "rank": 457,
+      "score": 6.28,
+      "sector": "Real Estate",
+      "price": 66.19,
+      "marketCapB": 51.3,
+      "eligible": true
+    },
+    {
+      "ticker": "NSC",
+      "rank": 458,
+      "score": 6.272380952380952,
+      "sector": "Industrials",
+      "price": 321.37,
+      "marketCapB": 72.2,
+      "eligible": true
+    },
+    {
+      "ticker": "PANW",
+      "rank": 459,
+      "score": 6.270476190476192,
+      "sector": "Technology",
+      "price": 493.26,
+      "marketCapB": 405,
+      "eligible": true
+    },
+    {
+      "ticker": "MSI",
+      "rank": 460,
+      "score": 6.2595238095238095,
+      "sector": "Technology",
+      "price": 560.19,
+      "marketCapB": 92.6,
+      "eligible": true
+    },
+    {
+      "ticker": "CI",
+      "rank": 461,
+      "score": 6.255238095238095,
+      "sector": "Healthcare",
+      "price": 260.63,
+      "marketCapB": 68.7,
+      "eligible": true
+    },
+    {
+      "ticker": "WDAY",
+      "rank": 462,
+      "score": 6.253809523809524,
+      "sector": "Technology",
+      "price": 165.43,
+      "marketCapB": 39.4,
+      "eligible": true
+    },
+    {
+      "ticker": "EQT",
+      "rank": 463,
+      "score": 6.248095238095239,
+      "sector": "Energy",
+      "price": 46.35,
+      "marketCapB": 29,
+      "eligible": true
+    },
+    {
+      "ticker": "VTRS",
+      "rank": 464,
+      "score": 6.243333333333334,
+      "sector": "Healthcare",
+      "price": 19.59,
+      "marketCapB": 22.5,
+      "eligible": true
+    },
+    {
+      "ticker": "WAT",
+      "rank": 465,
+      "score": 6.2404761904761905,
+      "sector": "Healthcare",
+      "price": 487,
+      "marketCapB": 47.9,
+      "eligible": true
+    },
+    {
+      "ticker": "FANG",
+      "rank": 466,
+      "score": 6.230952380952381,
+      "sector": "Energy",
+      "price": 171.13,
+      "marketCapB": 47.8,
+      "eligible": true
+    },
+    {
+      "ticker": "SNOW",
+      "rank": 467,
+      "score": 6.2299999999999995,
+      "sector": "Technology",
+      "price": 296.92,
+      "marketCapB": 105.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ADM",
+      "rank": 468,
+      "score": 6.220952380952381,
+      "sector": "Consumer Defensive",
+      "price": 61.19,
+      "marketCapB": 29.1,
+      "eligible": true
+    },
+    {
+      "ticker": "HBAN",
+      "rank": 469,
+      "score": 6.22,
+      "sector": "Financial Services",
+      "price": 13.34,
+      "marketCapB": 26.9,
+      "eligible": true
+    },
+    {
+      "ticker": "NWSA",
+      "rank": 470,
+      "score": 6.215238095238096,
+      "sector": "Communication Services",
+      "price": 26.42,
+      "marketCapB": 14.2,
+      "eligible": true
+    },
+    {
+      "ticker": "ATO",
+      "rank": 471,
+      "score": 6.2128571428571435,
+      "sector": "Utilities",
+      "price": 163.48,
+      "marketCapB": 27.8,
+      "eligible": true
+    },
+    {
+      "ticker": "BSX",
+      "rank": 472,
+      "score": 6.204761904761906,
+      "sector": "Healthcare",
+      "price": 45.54,
+      "marketCapB": 66,
+      "eligible": true
+    },
+    {
+      "ticker": "GRAB",
+      "rank": 473,
+      "score": 6.199523809523809,
+      "sector": "Technology",
+      "price": 2.69,
+      "marketCapB": 10.9,
+      "eligible": true
+    },
+    {
+      "ticker": "GL",
+      "rank": 474,
+      "score": 6.197619047619048,
+      "sector": "Financial Services",
+      "price": 140.37,
+      "marketCapB": 10.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ALKS",
+      "rank": 475,
+      "score": 6.193333333333333,
+      "sector": "Healthcare",
+      "price": 66.6,
+      "marketCapB": 11.2,
+      "eligible": true
+    },
+    {
+      "ticker": "IP",
+      "rank": 476,
+      "score": 6.193333333333333,
+      "sector": "Consumer Cyclical",
+      "price": 28.82,
+      "marketCapB": 15.3,
+      "eligible": true
+    },
+    {
+      "ticker": "FAST",
+      "rank": 477,
+      "score": 6.161904761904762,
+      "sector": "Industrials",
+      "price": 51.45,
+      "marketCapB": 59,
+      "eligible": true
+    },
+    {
+      "ticker": "PNW",
+      "rank": 478,
+      "score": 6.161428571428572,
+      "sector": "Utilities",
+      "price": 98.85,
+      "marketCapB": 12,
+      "eligible": true
+    },
+    {
+      "ticker": "TD",
+      "rank": 479,
+      "score": 6.136666666666667,
+      "sector": "Financial Services",
+      "price": 107.88,
+      "marketCapB": 175.1,
+      "eligible": true
+    },
+    {
+      "ticker": "SNPS",
+      "rank": 480,
+      "score": 6.131428571428572,
+      "sector": "Technology",
+      "price": 472.57,
+      "marketCapB": 89.9,
+      "eligible": true
+    },
+    {
+      "ticker": "RKLB",
+      "rank": 481,
+      "score": 6.130000000000001,
+      "sector": "Industrials",
+      "price": 61.12,
+      "marketCapB": 41.1,
+      "eligible": true
+    },
+    {
+      "ticker": "WMT",
+      "rank": 482,
+      "score": 6.123333333333334,
+      "sector": "Consumer Defensive",
+      "price": 121.66,
+      "marketCapB": 963.4,
+      "eligible": true
+    },
+    {
+      "ticker": "QCOM",
+      "rank": 483,
+      "score": 6.111428571428572,
+      "sector": "Technology",
+      "price": 165.15,
+      "marketCapB": 176.7,
+      "eligible": true
+    },
+    {
+      "ticker": "COO",
+      "rank": 484,
+      "score": 6.101904761904763,
+      "sector": "Healthcare",
+      "price": 57.99,
+      "marketCapB": 10.9,
+      "eligible": true
+    },
+    {
+      "ticker": "CINF",
+      "rank": 485,
+      "score": 6.092857142857143,
+      "sector": "Financial Services",
+      "price": 177.13,
+      "marketCapB": 27.2,
+      "eligible": true
+    },
+    {
+      "ticker": "AMCR",
+      "rank": 486,
+      "score": 6.092380952380953,
+      "sector": "Consumer Cyclical",
+      "price": 40.6,
+      "marketCapB": 18.8,
+      "eligible": true
+    },
+    {
+      "ticker": "SYK",
+      "rank": 487,
+      "score": 6.09,
+      "sector": "Healthcare",
+      "price": 291.46,
+      "marketCapB": 111,
+      "eligible": true
+    },
+    {
+      "ticker": "EXC",
+      "rank": 488,
+      "score": 6.0876190476190475,
+      "sector": "Utilities",
+      "price": 43.38,
+      "marketCapB": 44.9,
+      "eligible": true
+    },
+    {
+      "ticker": "PAYX",
+      "rank": 489,
+      "score": 6.087142857142858,
+      "sector": "Technology",
+      "price": 107.46,
+      "marketCapB": 38.3,
+      "eligible": true
+    },
+    {
+      "ticker": "BURL",
+      "rank": 490,
+      "score": 6.086666666666668,
+      "sector": "Consumer Cyclical",
+      "price": 221.6,
+      "marketCapB": 13.9,
+      "eligible": true
+    },
+    {
+      "ticker": "TEAM",
+      "rank": 491,
+      "score": 6.086666666666667,
+      "sector": "Technology",
+      "price": 129.55,
+      "marketCapB": 32.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MTB",
+      "rank": 492,
+      "score": 6.07,
+      "sector": "Financial Services",
+      "price": 188.05,
+      "marketCapB": 27,
+      "eligible": true
+    },
+    {
+      "ticker": "MANH",
+      "rank": 493,
+      "score": 6.06952380952381,
+      "sector": "Technology",
+      "price": 231.3,
+      "marketCapB": 13.4,
+      "eligible": true
+    },
+    {
+      "ticker": "TSCO",
+      "rank": 494,
+      "score": 6.067619047619048,
+      "sector": "Consumer Cyclical",
+      "price": 34.66,
+      "marketCapB": 18,
+      "eligible": true
+    },
+    {
+      "ticker": "BR",
+      "rank": 495,
+      "score": 6.059047619047619,
+      "sector": "Technology",
+      "price": 192.26,
+      "marketCapB": 21.7,
+      "eligible": true
+    },
+    {
+      "ticker": "ABT",
+      "rank": 496,
+      "score": 6.053809523809524,
+      "sector": "Healthcare",
+      "price": 105.55,
+      "marketCapB": 182.8,
+      "eligible": true
+    },
+    {
+      "ticker": "BAC",
+      "rank": 497,
+      "score": 6.053333333333334,
+      "sector": "Financial Services",
+      "price": 46.9,
+      "marketCapB": 323.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ADP",
+      "rank": 498,
+      "score": 6.050476190476191,
+      "sector": "Technology",
+      "price": 307.76,
+      "marketCapB": 121.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CRWD",
+      "rank": 499,
+      "score": 6.046666666666667,
+      "sector": "Technology",
+      "price": 256.12,
+      "marketCapB": 264,
+      "eligible": true
+    },
+    {
+      "ticker": "F",
+      "rank": 500,
+      "score": 6.036666666666667,
+      "sector": "Consumer Cyclical",
+      "price": 12.5,
+      "marketCapB": 49.9,
+      "eligible": true
+    },
+    {
+      "ticker": "DTE",
+      "rank": 501,
+      "score": 6.030952380952382,
+      "sector": "Utilities",
+      "price": 133.11,
+      "marketCapB": 27.7,
+      "eligible": true
+    },
+    {
+      "ticker": "PHM",
+      "rank": 502,
+      "score": 6.017142857142858,
+      "sector": "Consumer Cyclical",
+      "price": 112,
+      "marketCapB": 20.6,
+      "eligible": true
+    },
+    {
+      "ticker": "ES",
+      "rank": 503,
+      "score": 6.013333333333334,
+      "sector": "Utilities",
+      "price": 68.85,
+      "marketCapB": 25.9,
+      "eligible": true
+    },
+    {
+      "ticker": "GIS",
+      "rank": 504,
+      "score": 6.010000000000001,
+      "sector": "Consumer Defensive",
+      "price": 30.07,
+      "marketCapB": 16.1,
+      "eligible": true
+    },
+    {
+      "ticker": "XYL",
+      "rank": 505,
+      "score": 6.007619047619047,
+      "sector": "Industrials",
+      "price": 96.11,
+      "marketCapB": 22,
+      "eligible": true
+    },
+    {
+      "ticker": "KMI",
+      "rank": 506,
+      "score": 6.001428571428572,
+      "sector": "Energy",
+      "price": 33.1,
+      "marketCapB": 73.7,
+      "eligible": true
+    },
+    {
+      "ticker": "BKR",
+      "rank": 507,
+      "score": 5.981904761904762,
+      "sector": "Energy",
+      "price": 48.08,
+      "marketCapB": 47.7,
+      "eligible": true
+    },
+    {
+      "ticker": "SW",
+      "rank": 508,
+      "score": 5.977619047619048,
+      "sector": "Consumer Cyclical",
+      "price": 38.12,
+      "marketCapB": 20,
+      "eligible": true
+    },
+    {
+      "ticker": "WRB",
+      "rank": 509,
+      "score": 5.975714285714286,
+      "sector": "Financial Services",
+      "price": 72.69,
+      "marketCapB": 27,
+      "eligible": true
+    },
+    {
+      "ticker": "MRVL",
+      "rank": 510,
+      "score": 5.965238095238095,
+      "sector": "Technology",
+      "price": 174.9,
+      "marketCapB": 157.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ZS",
+      "rank": 511,
+      "score": 5.953333333333333,
+      "sector": "Technology",
+      "price": 286.19,
+      "marketCapB": 47,
+      "eligible": true
+    },
+    {
+      "ticker": "GPN",
+      "rank": 512,
+      "score": 5.937142857142858,
+      "sector": "Technology",
+      "price": 87.85,
+      "marketCapB": 23.2,
+      "eligible": true
+    },
+    {
+      "ticker": "BAX",
+      "rank": 513,
+      "score": 5.930000000000001,
+      "sector": "Healthcare",
+      "price": 25.76,
+      "marketCapB": 13.3,
+      "eligible": true
+    },
+    {
+      "ticker": "LYB",
+      "rank": 514,
+      "score": 5.920000000000001,
+      "sector": "Basic Materials",
+      "price": 47.3,
+      "marketCapB": 15.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ASTS",
+      "rank": 515,
+      "score": 5.903333333333334,
+      "sector": "Technology",
+      "price": 32.83,
+      "marketCapB": 13.2,
+      "eligible": true
+    },
+    {
+      "ticker": "ITW",
+      "rank": 516,
+      "score": 5.901904761904762,
+      "sector": "Industrials",
+      "price": 274.73,
+      "marketCapB": 78.1,
+      "eligible": true
+    },
+    {
+      "ticker": "SNA",
+      "rank": 517,
+      "score": 5.8933333333333335,
+      "sector": "Industrials",
+      "price": 344.03,
+      "marketCapB": 17.7,
+      "eligible": true
+    },
+    {
+      "ticker": "RY",
+      "rank": 518,
+      "score": 5.886666666666667,
+      "sector": "Financial Services",
+      "price": 179.96,
+      "marketCapB": 247.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MAA",
+      "rank": 519,
+      "score": 5.885238095238096,
+      "sector": "Real Estate",
+      "price": 118.34,
+      "marketCapB": 14.1,
+      "eligible": true
+    },
+    {
+      "ticker": "ARM",
+      "rank": 520,
+      "score": 5.868571428571429,
+      "sector": "Technology",
+      "price": 197.2,
+      "marketCapB": 211,
+      "eligible": true
+    },
+    {
+      "ticker": "BF-B",
+      "rank": 521,
+      "score": 5.865238095238095,
+      "sector": "Consumer Defensive",
+      "price": 27.28,
+      "marketCapB": 12.5,
+      "eligible": true
+    },
+    {
+      "ticker": "AKAM",
+      "rank": 522,
+      "score": 5.841428571428571,
+      "sector": "Technology",
+      "price": 119.34,
+      "marketCapB": 17.2,
+      "eligible": true
+    },
+    {
+      "ticker": "AWK",
+      "rank": 523,
+      "score": 5.833333333333333,
+      "sector": "Utilities",
+      "price": 151.5,
+      "marketCapB": 30.2,
+      "eligible": true
+    },
+    {
+      "ticker": "ICLR",
+      "rank": 524,
+      "score": 5.828095238095238,
+      "sector": "Healthcare",
+      "price": 214.85,
+      "marketCapB": 16.1,
+      "eligible": true
+    },
+    {
+      "ticker": "GFS",
+      "rank": 525,
+      "score": 5.82,
+      "sector": "Technology",
+      "price": 39.5,
+      "marketCapB": 22,
+      "eligible": true
+    },
+    {
+      "ticker": "TPL",
+      "rank": 526,
+      "score": 5.812857142857143,
+      "sector": "Energy",
+      "price": 276.13,
+      "marketCapB": 19,
+      "eligible": true
+    },
+    {
+      "ticker": "ROL",
+      "rank": 527,
+      "score": 5.792380952380952,
+      "sector": "Consumer Cyclical",
+      "price": 37.8,
+      "marketCapB": 18.1,
+      "eligible": true
+    },
+    {
+      "ticker": "PINS",
+      "rank": 528,
+      "score": 5.786666666666666,
+      "sector": "Communication Services",
+      "price": 20.46,
+      "marketCapB": 11.7,
+      "eligible": true
+    },
+    {
+      "ticker": "TYL",
+      "rank": 529,
+      "score": 5.761428571428571,
+      "sector": "Technology",
+      "price": 404.27,
+      "marketCapB": 16.1,
+      "eligible": true
+    },
+    {
+      "ticker": "L",
+      "rank": 530,
+      "score": 5.76095238095238,
+      "sector": "Financial Services",
+      "price": 103.92,
+      "marketCapB": 21,
+      "eligible": true
+    },
+    {
+      "ticker": "BIDU",
+      "rank": 531,
+      "score": 5.753333333333333,
+      "sector": "Communication Services",
+      "price": 63.15,
+      "marketCapB": 21.5,
+      "eligible": true
+    },
+    {
+      "ticker": "CARR",
+      "rank": 532,
+      "score": 5.75,
+      "sector": "Industrials",
+      "price": 49.47,
+      "marketCapB": 40.5,
+      "eligible": true
+    },
+    {
+      "ticker": "TRMB",
+      "rank": 533,
+      "score": 5.746666666666666,
+      "sector": "Technology",
+      "price": 56.29,
+      "marketCapB": 12.9,
+      "eligible": true
+    },
+    {
+      "ticker": "NWS",
+      "rank": 534,
+      "score": 5.715238095238096,
+      "sector": "Communication Services",
+      "price": 29.88,
+      "marketCapB": 16,
+      "eligible": true
+    },
+    {
+      "ticker": "JNJ",
+      "rank": 535,
+      "score": 5.690476190476191,
+      "sector": "Healthcare",
+      "price": 254.43,
+      "marketCapB": 612.5,
+      "eligible": true
+    },
+    {
+      "ticker": "MSTR",
+      "rank": 536,
+      "score": 5.666666666666667,
+      "sector": "Technology",
+      "price": 57.98,
+      "marketCapB": 25.3,
+      "eligible": true
+    },
+    {
+      "ticker": "ANT",
+      "rank": 537,
+      "score": 5.666666666666666,
+      "sector": "Technology",
+      "price": 148.5,
+      "marketCapB": 1984.9,
+      "eligible": true
+    },
+    {
+      "ticker": "GPC",
+      "rank": 538,
+      "score": 5.640000000000001,
+      "sector": "Consumer Cyclical",
+      "price": 116.81,
+      "marketCapB": 16.1,
+      "eligible": true
+    },
+    {
+      "ticker": "IFF",
+      "rank": 539,
+      "score": 5.602857142857143,
+      "sector": "Basic Materials",
+      "price": 79.08,
+      "marketCapB": 19.8,
+      "eligible": true
+    },
+    {
+      "ticker": "PEG",
+      "rank": 540,
+      "score": 5.601904761904762,
+      "sector": "Utilities",
+      "price": 73.77,
+      "marketCapB": 36.8,
+      "eligible": true
+    },
+    {
+      "ticker": "ESS",
+      "rank": 541,
+      "score": 5.574285714285715,
+      "sector": "Real Estate",
+      "price": 271.48,
+      "marketCapB": 18.7,
+      "eligible": true
+    },
+    {
+      "ticker": "PRU",
+      "rank": 542,
+      "score": 5.561428571428572,
+      "sector": "Financial Services",
+      "price": 108.96,
+      "marketCapB": 37.4,
+      "eligible": true
+    },
+    {
+      "ticker": "SLB",
+      "rank": 543,
+      "score": 5.5,
+      "sector": "Energy",
+      "price": 45.76,
+      "marketCapB": 67.5,
+      "eligible": true
+    },
+    {
+      "ticker": "INTC",
+      "rank": 544,
+      "score": 5.49,
+      "sector": "Technology",
+      "price": 59.2,
+      "marketCapB": 314.6,
+      "eligible": true
+    },
+    {
+      "ticker": "NOW",
+      "rank": 545,
+      "score": 5.471904761904763,
+      "sector": "Technology",
+      "price": 78.59,
+      "marketCapB": 81.6,
+      "eligible": true
+    },
+    {
+      "ticker": "AXON",
+      "rank": 546,
+      "score": 5.376190476190477,
+      "sector": "Industrials",
+      "price": 445.76,
+      "marketCapB": 36.3,
+      "eligible": true
+    },
+    {
+      "ticker": "MOH",
+      "rank": 547,
+      "score": 5.37,
+      "sector": "Healthcare",
+      "price": 220.09,
+      "marketCapB": 11.5,
+      "eligible": true
+    },
+    {
+      "ticker": "KHC",
+      "rank": 548,
+      "score": 5.363333333333334,
+      "sector": "Consumer Defensive",
+      "price": 23.54,
+      "marketCapB": 27.9,
+      "eligible": true
+    },
+    {
+      "ticker": "H",
+      "rank": 549,
+      "score": 5.347619047619048,
+      "sector": "Consumer Cyclical",
+      "price": 180.69,
+      "marketCapB": 16.9,
+      "eligible": true
+    },
+    {
+      "ticker": "ARES",
+      "rank": 550,
+      "score": 5.276666666666666,
+      "sector": "Financial Services",
+      "price": 131.76,
+      "marketCapB": 43.7,
+      "eligible": true
+    },
+    {
+      "ticker": "WY",
+      "rank": 551,
+      "score": 5.2647619047619045,
+      "sector": "Real Estate",
+      "price": 18.72,
+      "marketCapB": 13.5,
+      "eligible": true
+    },
+    {
+      "ticker": "PEN",
+      "rank": 552,
+      "score": 5.262380952380953,
+      "sector": "Healthcare",
+      "price": 325.6,
+      "marketCapB": 12.8,
+      "eligible": true
+    },
+    {
+      "ticker": "COIN",
+      "rank": 553,
+      "score": 5.25,
+      "sector": "Financial Services",
+      "price": 96.83,
+      "marketCapB": 25.6,
+      "eligible": true
+    },
+    {
+      "ticker": "MDB",
+      "rank": 554,
+      "score": 5.236666666666666,
+      "sector": "Technology",
+      "price": 277.38,
+      "marketCapB": 22.3,
+      "eligible": true
+    },
+    {
+      "ticker": "DHI",
+      "rank": 555,
+      "score": 5.222380952380952,
+      "sector": "Consumer Cyclical",
+      "price": 128.23,
+      "marketCapB": 34.3,
+      "eligible": true
+    },
+    {
+      "ticker": "NKE",
+      "rank": 556,
+      "score": 5.175714285714286,
+      "sector": "Consumer Cyclical",
+      "price": 32.39,
+      "marketCapB": 48.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CMS",
+      "rank": 557,
+      "score": 5.1571428571428575,
+      "sector": "Utilities",
+      "price": 69.1,
+      "marketCapB": 21.7,
+      "eligible": true
+    },
+    {
+      "ticker": "DE",
+      "rank": 558,
+      "score": 5.150952380952381,
+      "sector": "Industrials",
+      "price": 627.04,
+      "marketCapB": 169.1,
+      "eligible": true
+    },
+    {
+      "ticker": "CG",
+      "rank": 559,
+      "score": 5.1466666666666665,
+      "sector": "Financial Services",
+      "price": 37.77,
+      "marketCapB": 13.4,
+      "eligible": true
+    },
+    {
+      "ticker": "NVR",
+      "rank": 560,
+      "score": 5.110000000000001,
+      "sector": "Consumer Cyclical",
+      "price": 4834.72,
+      "marketCapB": 12.8,
+      "eligible": true
+    },
+    {
+      "ticker": "AFL",
+      "rank": 561,
+      "score": 4.972380952380952,
+      "sector": "Financial Services",
+      "price": 113.91,
+      "marketCapB": 56.3,
+      "eligible": true
+    },
+    {
+      "ticker": "SWKS",
+      "rank": 562,
+      "score": 4.8999999999999995,
+      "sector": "Technology",
+      "price": 79.3,
+      "marketCapB": 18.6,
+      "eligible": true
+    },
+    {
+      "ticker": "SOLV",
+      "rank": 563,
+      "score": 4.754761904761905,
+      "sector": "Healthcare",
+      "price": 87.78,
+      "marketCapB": 14.9,
+      "eligible": true
+    },
+    {
+      "ticker": "TFC",
+      "rank": 564,
+      "score": 4.69,
+      "sector": "Financial Services",
+      "price": 41.87,
+      "marketCapB": 50.2,
+      "eligible": true
+    },
+    {
+      "ticker": "APO",
+      "rank": 565,
+      "score": 4.6899999999999995,
+      "sector": "Financial Services",
+      "price": 116.02,
+      "marketCapB": 68.5,
+      "eligible": true
+    },
+    {
+      "ticker": "TTWO",
+      "rank": 566,
+      "score": 4.586666666666667,
+      "sector": "Communication Services",
+      "price": 209.97,
+      "marketCapB": 39.3,
+      "eligible": true
+    },
+    {
+      "ticker": "BA",
+      "rank": 567,
+      "score": 4.45,
+      "sector": "Industrials",
+      "price": 161.18,
+      "marketCapB": 127.7,
+      "eligible": true
+    },
+    {
+      "ticker": "TSLA",
+      "rank": 568,
+      "score": 4.3185714285714285,
+      "sector": "Consumer Cyclical",
+      "price": 391.54,
+      "marketCapB": 1547.7,
+      "eligible": true
+    },
+    {
+      "ticker": "LEN",
+      "rank": 569,
+      "score": 3.5657142857142863,
+      "sector": "Consumer Cyclical",
+      "price": 62.88,
+      "marketCapB": 15,
+      "eligible": true
+    },
+    {
+      "ticker": "CCJ",
+      "rank": 570,
+      "score": 3.525714285714286,
+      "sector": "Energy",
+      "price": 67.38,
+      "marketCapB": 29.3,
+      "eligible": true
+    }
+  ]
+}

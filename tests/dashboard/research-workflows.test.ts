@@ -592,7 +592,7 @@ describe("Wave 2 bounded API adapters", () => {
       source: { v2AppCommit: string };
     };
     expect(body.ok).toBe(true);
-    expect(body.source.v2AppCommit).toBe("5b2db919fdeabe2a854a3ea4804c8a74538e4630");
+    expect(body.source.v2AppCommit).toBe("be255aad9c7b35d18fbb658fa8190a53c47a8c4b");
 
     const indexCandidates = await handleResearchReferenceApi(
       new Request("https://akribeia.test/api/v3/research-reference?dataset=index-add-candidates"),
@@ -618,7 +618,7 @@ describe("Wave 2 bounded API adapters", () => {
         {
           fetcher: async (input) => {
             expect(String(input)).toContain(
-              `5b2db919fdeabe2a854a3ea4804c8a74538e4630/public/data/${filename}`,
+              `be255aad9c7b35d18fbb658fa8190a53c47a8c4b/public/data/${filename}`,
             );
             return new Response(JSON.stringify({ generated_at: "2026-07-28" }));
           },

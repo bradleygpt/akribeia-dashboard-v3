@@ -1,10 +1,10 @@
 {
   "dictionarySchemaVersion": "1.0.0",
-  "modelVersion": "3.1.0",
+  "modelVersion": "3.2.0",
   "source": {
     "repositoryPath": "data/observations/current/meta.json",
-    "sourceCommit": "9c1917e",
-    "contentSha256": "5c70a16eb636ec65917953ca594a8425adcfd8b7d8fc76b6d2a860b6516efc15"
+    "sourceCommit": "0b87f3a",
+    "contentSha256": "8152254f939ad32bd0024022debaa77ff31753eaf14590ae549916b781ce9cfd"
   },
   "methodologyStatus": "component-list-preserved-transform-formulas-unavailable",
   "pillars": [
@@ -61,22 +61,22 @@
       "components": [
         {
           "key": "revenueGrowth",
-          "name": "Revenue Growth (QoQ)",
-          "direction": "higher-is-better"
-        },
-        {
-          "key": "earningsGrowth",
-          "name": "Earnings Growth (QoQ)",
-          "direction": "higher-is-better"
-        },
-        {
-          "key": "revenueQuarterlyGrowth",
           "name": "Revenue Growth (YoY)",
           "direction": "higher-is-better"
         },
         {
+          "key": "earningsGrowth",
+          "name": "EPS Growth (YoY)",
+          "direction": "higher-is-better"
+        },
+        {
+          "key": "revenueQuarterlyGrowth",
+          "name": "Revenue Growth (QoQ)",
+          "direction": "higher-is-better"
+        },
+        {
           "key": "earningsQuarterlyGrowth",
-          "name": "Earnings Growth (YoY)",
+          "name": "Net Income Growth (YoY)",
           "direction": "higher-is-better"
         }
       ]
