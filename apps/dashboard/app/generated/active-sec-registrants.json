@@ -1,7 +1,7 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
-  "modelVersion": "3.1.0",
+  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "modelVersion": "3.2.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
   "historicalIdentityEligible": false,
@@ -13,17 +13,17 @@
   },
   "coverage": {
     "activeSecurityCount": 628,
-    "matchedSecurityCount": 617,
-    "unmatchedSecurityCount": 11,
+    "matchedSecurityCount": 618,
+    "unmatchedSecurityCount": 10,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 573,
-    "companyCikMatchCount": 570,
-    "registeredFundCount": 55,
-    "fundClassMatchCount": 47,
-    "uniqueCikCount": 580,
-    "registrantCoverage": 0.982484076433121,
-    "companyCikCoverage": 0.9947643979057592,
-    "fundClassCoverage": 0.8545454545454545,
+    "operatingCompanyCount": 571,
+    "companyCikMatchCount": 569,
+    "registeredFundCount": 57,
+    "fundClassMatchCount": 49,
+    "uniqueCikCount": 581,
+    "registrantCoverage": 0.9840764331210191,
+    "companyCikCoverage": 0.9964973730297724,
+    "fundClassCoverage": 0.8596491228070176,
     "operatingCompanyListingIdentityCoverage": 0
   },
   "matches": [
@@ -177,17 +177,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000004904",
       "secTitle": "AMERICAN ELECTRIC POWER CO INC",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "AES",
-      "provisionalSecurityId": "AKR-TICKER:AES",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000874761",
-      "secTitle": "AES CORP",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -589,17 +578,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "AVB",
-      "provisionalSecurityId": "AKR-TICKER:AVB",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000915912",
-      "secTitle": "AVALONBAY COMMUNITIES INC",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "AVGO",
       "provisionalSecurityId": "AKR-TICKER:AVGO",
       "sourceType": "company-ticker",
@@ -906,6 +884,17 @@
       "seriesId": "S000002564",
       "classId": "C000046844",
       "identityScope": "registered-fund-class"
+    },
+    {
+      "ticker": "BNY",
+      "provisionalSecurityId": "AKR-TICKER:BNY",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001390777",
+      "secTitle": "Bank of New York Mellon Corp",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
     },
     {
       "ticker": "BR",
@@ -1711,6 +1700,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "DECK",
+      "provisionalSecurityId": "AKR-TICKER:DECK",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000910521",
+      "secTitle": "DECKERS OUTDOOR CORP",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "DG",
       "provisionalSecurityId": "AKR-TICKER:DG",
       "sourceType": "company-ticker",
@@ -1931,17 +1931,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "EA",
-      "provisionalSecurityId": "AKR-TICKER:EA",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000712515",
-      "secTitle": "ELECTRONIC ARTS INC.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "EBAY",
       "provisionalSecurityId": "AKR-TICKER:EBAY",
       "sourceType": "company-ticker",
@@ -2080,17 +2069,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001101239",
       "secTitle": "EQUINIX INC",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "EQR",
-      "provisionalSecurityId": "AKR-TICKER:EQR",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000906107",
-      "secTitle": "EQUITY RESIDENTIAL",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -2366,17 +2344,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000035527",
       "secTitle": "FIFTH THIRD BANCORP",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "FIVE",
-      "provisionalSecurityId": "AKR-TICKER:FIVE",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001177609",
-      "secTitle": "FIVE BELOW, INC",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3383,6 +3350,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "KNTK",
+      "provisionalSecurityId": "AKR-TICKER:KNTK",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001692787",
+      "secTitle": "Kinetik Holdings Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "KO",
       "provisionalSecurityId": "AKR-TICKER:KO",
       "sourceType": "company-ticker",
@@ -3411,17 +3389,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001711279",
       "secTitle": "Krystal Biotech, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "KVUE",
-      "provisionalSecurityId": "AKR-TICKER:KVUE",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001944048",
-      "secTitle": "Kenvue Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3466,6 +3433,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000920760",
       "secTitle": "LENNAR CORP /NEW/",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "LFUS",
+      "provisionalSecurityId": "AKR-TICKER:LFUS",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000889331",
+      "secTitle": "LITTELFUSE INC /DE",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3944,6 +3922,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "MRSH",
+      "provisionalSecurityId": "AKR-TICKER:MRSH",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000062709",
+      "secTitle": "MARSH & MCLENNAN COMPANIES, INC.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "MRVL",
       "provisionalSecurityId": "AKR-TICKER:MRVL",
       "sourceType": "company-ticker",
@@ -4016,6 +4005,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000036270",
       "secTitle": "M&T BANK CORP",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "MTCH",
+      "provisionalSecurityId": "AKR-TICKER:MTCH",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000891103",
+      "secTitle": "Match Group, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -4450,6 +4450,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "P",
+      "provisionalSecurityId": "AKR-TICKER:P",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001474432",
+      "secTitle": "Everpure, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "PANW",
       "provisionalSecurityId": "AKR-TICKER:PANW",
       "sourceType": "company-ticker",
@@ -4835,17 +4846,6 @@
       "identityScope": "registered-fund-class"
     },
     {
-      "ticker": "QRVO",
-      "provisionalSecurityId": "AKR-TICKER:QRVO",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001604778",
-      "secTitle": "Qorvo, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "RBA",
       "provisionalSecurityId": "AKR-TICKER:RBA",
       "sourceType": "company-ticker",
@@ -5044,17 +5044,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "ROKU",
-      "provisionalSecurityId": "AKR-TICKER:ROKU",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001428439",
-      "secTitle": "ROKU, INC",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "ROL",
       "provisionalSecurityId": "AKR-TICKER:ROL",
       "sourceType": "company-ticker",
@@ -5242,6 +5231,17 @@
       "identityScope": "registered-fund-class"
     },
     {
+      "ticker": "SCI",
+      "provisionalSecurityId": "AKR-TICKER:SCI",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000089089",
+      "secTitle": "SERVICE CORP INTERNATIONAL",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "SE",
       "provisionalSecurityId": "AKR-TICKER:SE",
       "sourceType": "company-ticker",
@@ -5341,6 +5341,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "SNAP",
+      "provisionalSecurityId": "AKR-TICKER:SNAP",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001564408",
+      "secTitle": "Snap Inc",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "SNDK",
       "provisionalSecurityId": "AKR-TICKER:SNDK",
       "sourceType": "company-ticker",
@@ -5402,6 +5413,28 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001964738",
       "secTitle": "Solventum Corp",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "SOXL",
+      "provisionalSecurityId": "AKR-TICKER:SOXL",
+      "sourceType": "mutual-fund-class",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001424958",
+      "secTitle": null,
+      "seriesId": "S000027920",
+      "classId": "C000084845",
+      "identityScope": "registered-fund-class"
+    },
+    {
+      "ticker": "SPCX",
+      "provisionalSecurityId": "AKR-TICKER:SPCX",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001181412",
+      "secTitle": "SPACE EXPLORATION TECHNOLOGIES CORP",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -5671,17 +5704,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "TECH",
-      "provisionalSecurityId": "AKR-TICKER:TECH",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000842023",
-      "secTitle": "BIO-TECHNE Corp",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "TEL",
       "provisionalSecurityId": "AKR-TICKER:TEL",
       "sourceType": "company-ticker",
@@ -5801,6 +5823,17 @@
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "TQQQ",
+      "provisionalSecurityId": "AKR-TICKER:TQQQ",
+      "sourceType": "mutual-fund-class",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001174610",
+      "secTitle": null,
+      "seriesId": "S000024908",
+      "classId": "C000074098",
+      "identityScope": "registered-fund-class"
     },
     {
       "ticker": "TRGP",
@@ -6441,28 +6474,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "WBD",
-      "provisionalSecurityId": "AKR-TICKER:WBD",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001437107",
-      "secTitle": "Warner Bros. Discovery, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "WBS",
-      "provisionalSecurityId": "AKR-TICKER:WBS",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000801337",
-      "secTitle": "WEBSTER FINANCIAL CORP",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "WCC",
       "provisionalSecurityId": "AKR-TICKER:WCC",
       "sourceType": "company-ticker",
@@ -6817,21 +6828,15 @@
   ],
   "unmatched": [
     {
+      "ticker": "ANT",
+      "provisionalSecurityId": "AKR-TICKER:ANT",
+      "expectedSource": "company-tickers",
+      "reason": "no-exact-current-ticker-match"
+    },
+    {
       "ticker": "BAI",
       "provisionalSecurityId": "AKR-TICKER:BAI",
       "expectedSource": "mutual-fund-tickers",
-      "reason": "no-exact-current-ticker-match"
-    },
-    {
-      "ticker": "BK",
-      "provisionalSecurityId": "AKR-TICKER:BK",
-      "expectedSource": "company-tickers",
-      "reason": "no-exact-current-ticker-match"
-    },
-    {
-      "ticker": "CTRA",
-      "provisionalSecurityId": "AKR-TICKER:CTRA",
-      "expectedSource": "company-tickers",
       "reason": "no-exact-current-ticker-match"
     },
     {
@@ -6865,12 +6870,6 @@
       "reason": "no-exact-current-ticker-match"
     },
     {
-      "ticker": "PSTG",
-      "provisionalSecurityId": "AKR-TICKER:PSTG",
-      "expectedSource": "company-tickers",
-      "reason": "no-exact-current-ticker-match"
-    },
-    {
       "ticker": "SPLG",
       "provisionalSecurityId": "AKR-TICKER:SPLG",
       "expectedSource": "mutual-fund-tickers",
@@ -6880,6 +6879,12 @@
       "ticker": "SPY",
       "provisionalSecurityId": "AKR-TICKER:SPY",
       "expectedSource": "mutual-fund-tickers",
+      "reason": "no-exact-current-ticker-match"
+    },
+    {
+      "ticker": "VMRK",
+      "provisionalSecurityId": "AKR-TICKER:VMRK",
+      "expectedSource": "company-tickers",
       "reason": "no-exact-current-ticker-match"
     }
   ],

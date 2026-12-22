@@ -1,8 +1,8 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261219-pipeline-v6-677c1c2f07cb",
-  "modelVersion": "3.1.0",
-  "assessedAt": "2026-12-19T10:59:35Z",
+  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "modelVersion": "3.2.0",
+  "assessedAt": "2026-12-22T06:11:00Z",
   "status": "blocked-no-eligible-folds",
   "walkForwardEligible": false,
   "outOfSampleEligible": false,
