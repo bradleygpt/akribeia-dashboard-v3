@@ -1,0 +1,22 @@
+{
+  "recordSchemaVersion": "1.0.0",
+  "observationDate": "2026-12-23",
+  "recordedAt": "2026-12-23T12:41:09.572Z",
+  "disposition": "no-new-upstream-data",
+  "countsTowardProspectiveHistory": false,
+  "v2Commit": "421d69ab65b081f746ea40ab9536ed7379d6d27e",
+  "v2SourceCommit": "293ba82",
+  "v2GeneratedAt": "2026-12-23T11:46:07Z",
+  "bulkDataCommit": "31b46d995d2fa1709ef5930182bb203cd0ceb49e",
+  "dataAsOf": "2026-12-22T00:00:00Z",
+  "universeSha256": {
+    "universe_floor0.json": "49f7250eb4ef1d1107cf88508d9ba8c7136787448c3e46e6bdfaa2246c4977ed",
+    "universe_floor1.json": "e267d9d6f1271d684436663c4a70c054f889e71200c3f7e3a8c5241fddbea849",
+    "universe_floor10.json": "c4026945d717c864cf3004fad177657994ab630959ce7d1c7a62f8208fb76ec9"
+  },
+  "unchangedSince": {
+    "observationDate": "2026-12-22",
+    "buildId": "preview-20261222-pipeline-v7-c4026945d717"
+  },
+  "reason": "Every V2 universe partition and mlpred.json is byte-identical to the 2026-12-22 observation's. This date adds nothing to the prospective count or the maturity gates."
+}
