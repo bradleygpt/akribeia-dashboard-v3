@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
   "modelVersion": "3.2.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -12,17 +12,17 @@
     "retrievedAt": "2026-07-30T06:49:38.889Z"
   },
   "coverage": {
-    "activeSecurityCount": 628,
-    "matchedSecurityCount": 618,
+    "activeSecurityCount": 629,
+    "matchedSecurityCount": 619,
     "unmatchedSecurityCount": 10,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 571,
-    "companyCikMatchCount": 569,
+    "operatingCompanyCount": 572,
+    "companyCikMatchCount": 570,
     "registeredFundCount": 57,
     "fundClassMatchCount": 49,
-    "uniqueCikCount": 581,
-    "registrantCoverage": 0.9840764331210191,
-    "companyCikCoverage": 0.9964973730297724,
+    "uniqueCikCount": 582,
+    "registrantCoverage": 0.9841017488076311,
+    "companyCikCoverage": 0.9965034965034965,
     "fundClassCoverage": 0.8596491228070176,
     "operatingCompanyListingIdentityCoverage": 0
   },
@@ -958,6 +958,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001579298",
       "secTitle": "Burlington Stores, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "BWA",
+      "provisionalSecurityId": "AKR-TICKER:BWA",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000908255",
+      "secTitle": "BORGWARNER INC",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3438,17 +3449,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "LFUS",
-      "provisionalSecurityId": "AKR-TICKER:LFUS",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000889331",
-      "secTitle": "LITTELFUSE INC /DE",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "LH",
       "provisionalSecurityId": "AKR-TICKER:LH",
       "sourceType": "company-ticker",
@@ -3576,6 +3576,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0001869198",
       "secTitle": "Life Time Group Holdings, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "LULU",
+      "provisionalSecurityId": "AKR-TICKER:LULU",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0001397187",
+      "secTitle": "lululemon athletica inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -4005,17 +4016,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000036270",
       "secTitle": "M&T BANK CORP",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "MTCH",
-      "provisionalSecurityId": "AKR-TICKER:MTCH",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000891103",
-      "secTitle": "Match Group, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -6029,6 +6029,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000074208",
       "secTitle": "UDR, Inc.",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "UHAL",
+      "provisionalSecurityId": "AKR-TICKER:UHAL",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000004457",
+      "secTitle": "U-Haul Holding Co /NV/",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"

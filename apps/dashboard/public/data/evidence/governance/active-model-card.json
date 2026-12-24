@@ -4,8 +4,8 @@
   "title": "Akribeia V3 equal-weight five-pillar research model",
   "maturity": "research-preview",
   "releaseEligible": false,
-  "activeBuildId": "preview-20261222-pipeline-v7-c4026945d717",
-  "recordedAt": "2026-12-22T06:11:00Z",
+  "activeBuildId": "preview-20261224-pipeline-v7-299784751d0f",
+  "recordedAt": "2026-12-24T06:39:37Z",
   "purpose": "Rank a preserved large-cap research universe with transparent factor coverage and feed a deterministic constrained model portfolio.",
   "intendedUses": [
     "Inspect cross-sectional research scores and their factor contributions.",
@@ -59,9 +59,9 @@
     {
       "gate": "coverage",
       "status": "pass",
-      "summary": "570 securities satisfy the explicit 60% coverage gate. A pillar with no observed inputs is unavailable and the remaining weights are renormalized explicitly.",
+      "summary": "571 securities satisfy the explicit 60% coverage gate. A pillar with no observed inputs is unavailable and the remaining weights are renormalized explicitly.",
       "evidence": [
-        "daily/2026-12-22/preview-20261222-pipeline-v7-c4026945d717/evidence.json"
+        "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/evidence.json"
       ]
     },
     {
@@ -69,7 +69,7 @@
       "status": "pass",
       "summary": "The active portfolio reconciles exactly to one billion weight units under position and sector caps.",
       "evidence": [
-        "daily/2026-12-22/preview-20261222-pipeline-v7-c4026945d717/evidence.json"
+        "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/evidence.json"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "status": "not-started",
       "summary": "No point-in-time benchmark input is present in the repository; no benchmark return was computed.",
       "evidence": [
-        "daily/2026-12-22/preview-20261222-pipeline-v7-c4026945d717/evidence.json"
+        "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/evidence.json"
       ]
     },
     {
@@ -93,7 +93,7 @@
       "status": "insufficient-evidence",
       "summary": "One immutable research snapshot exists; the 30 consecutive healthy daily builds required for cutover do not.",
       "evidence": [
-        "daily/2026-12-22/preview-20261222-pipeline-v7-c4026945d717/evidence.json",
+        "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/evidence.json",
         "MIGRATION.md"
       ]
     }
@@ -108,8 +108,8 @@
   "changePolicy": "Any weight, pillar, missing-data, normalization, or component-definition change requires a new model version and regenerated validation evidence.",
   "source": {
     "repositoryPath": "data/observations/current/meta.json",
-    "sourceCommit": "0b87f3a",
-    "contentSha256": "8152254f939ad32bd0024022debaa77ff31753eaf14590ae549916b781ce9cfd"
+    "sourceCommit": "09c29b3",
+    "contentSha256": "bea117f8e44c65d844a20114e5ececbb7fabdc77ceb47e93e0aa5c7c6dab02dd"
   },
   "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
 }

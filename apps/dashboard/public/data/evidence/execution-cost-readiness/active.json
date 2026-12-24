@@ -1,9 +1,9 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-22T06:11:00Z",
-  "decisionObservedAt": "2026-12-22T06:04:04Z",
+  "generatedAt": "2026-12-24T06:39:37Z",
+  "decisionObservedAt": "2026-12-24T06:34:25Z",
   "status": "blocked-no-execution-economics",
   "executionRecorded": false,
   "netPerformanceEligible": false,
@@ -28,7 +28,7 @@
       "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 800,
+      "researchSnapshotPrice": 768.75,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -39,7 +39,7 @@
       "sector": "Utilities",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 148.9,
+      "researchSnapshotPrice": 148.92,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -50,7 +50,7 @@
       "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 91.85,
+      "researchSnapshotPrice": 86.38,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -61,7 +61,7 @@
       "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 105.07,
+      "researchSnapshotPrice": 106.32,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -72,7 +72,7 @@
       "sector": "Healthcare",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 1029.86,
+      "researchSnapshotPrice": 1041.49,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -83,7 +83,7 @@
       "sector": "Healthcare",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 162.92,
+      "researchSnapshotPrice": 165.28,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -94,29 +94,29 @@
       "sector": "Basic Materials",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 106.69,
+      "researchSnapshotPrice": 107.21,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 8,
-      "ticker": "NUE",
-      "sector": "Basic Materials",
+      "ticker": "PDD",
+      "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 265.7,
+      "researchSnapshotPrice": 90,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 9,
-      "ticker": "APP",
-      "sector": "Communication Services",
+      "ticker": "WDC",
+      "sector": "Technology",
       "targetWeight": 0.04,
       "targetWeightUnits": 40000000,
-      "researchSnapshotPrice": 496.16,
+      "researchSnapshotPrice": 359.6,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null

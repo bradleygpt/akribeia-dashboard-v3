@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-22T06:11:57.621Z",
-  "decisionCutoffAt": "2026-12-22T06:04:04Z",
+  "generatedAt": "2026-12-24T06:40:17.975Z",
+  "decisionCutoffAt": "2026-12-24T06:34:25Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-22/receipt.json",
-    "sha256": "5c5afe780689caf1e646ded5efd49fb744b1f803261790d256308468f7c50e55",
-    "snapshotId": "2026-12-22",
-    "retrievedAt": "2026-12-22T06:11:57.621Z"
+    "path": "data/reference/sec/filing-submissions/2026-12-24/receipt.json",
+    "sha256": "e0a5536205a4da69e3af63d226cc6b8aa60c8b95d9b880709f2015ce57b06271",
+    "snapshotId": "2026-12-24",
+    "retrievedAt": "2026-12-24T06:40:17.975Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -21,34 +21,6 @@
     "unmatchedTickerCount": 0
   },
   "entries": [
-    {
-      "ticker": "ABNB",
-      "provisionalSecurityId": "AKR-TICKER:ABNB",
-      "cik": "0001559720",
-      "secName": "Airbnb, Inc.",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001559720-26-000032",
-        "form": "10-Q",
-        "filingDate": "2026-11-05",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-11-05T21:09:09.000Z",
-        "primaryDocument": "abnb-20260930.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001193125-26-449727",
-        "form": "8-K",
-        "filingDate": "2026-11-05",
-        "reportDate": "2026-11-05",
-        "acceptedAt": "2026-11-05T21:02:09.000Z",
-        "primaryDocument": "d437988d8k.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
     {
       "ticker": "APP",
       "provisionalSecurityId": "AKR-TICKER:APP",
@@ -72,6 +44,34 @@
         "reportDate": "2026-12-18",
         "acceptedAt": "2026-12-18T21:06:37.000Z",
         "primaryDocument": "app-20261218.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "BAM",
+      "provisionalSecurityId": "AKR-TICKER:BAM",
+      "cik": "0001937926",
+      "secName": "Brookfield Asset Management Ltd.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001628280-26-071827",
+        "form": "10-Q",
+        "filingDate": "2026-11-09",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-06T23:45:52.000Z",
+        "primaryDocument": "bam-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001171843-26-008231",
+        "form": "8-K",
+        "filingDate": "2026-12-22",
+        "reportDate": "2026-12-22",
+        "acceptedAt": "2026-12-22T22:00:17.000Z",
+        "primaryDocument": "f8k_122226.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
@@ -190,34 +190,6 @@
       "filingsAfterCutoffExcluded": 0
     },
     {
-      "ticker": "NUE",
-      "provisionalSecurityId": "AKR-TICKER:NUE",
-      "cik": "0000073309",
-      "secName": "NUCOR CORP",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001193125-26-454565",
-        "form": "10-Q",
-        "filingDate": "2026-11-10",
-        "reportDate": "2026-10-03",
-        "acceptedAt": "2026-11-10T14:12:00.000Z",
-        "primaryDocument": "nue-20261003.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001193125-26-496745",
-        "form": "8-K",
-        "filingDate": "2026-12-15",
-        "reportDate": "2026-12-14",
-        "acceptedAt": "2026-12-15T13:13:07.000Z",
-        "primaryDocument": "d155636d8k.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
-    {
       "ticker": "PDD",
       "provisionalSecurityId": "AKR-TICKER:PDD",
       "cik": "0001737806",
@@ -284,6 +256,34 @@
       "filingsAfterCutoffExcluded": 0
     },
     {
+      "ticker": "URI",
+      "provisionalSecurityId": "AKR-TICKER:URI",
+      "cik": "0001067701",
+      "secName": "UNITED RENTALS, INC.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001067701-26-000034",
+        "form": "10-Q",
+        "filingDate": "2026-10-21",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-21T20:21:14.000Z",
+        "primaryDocument": "uri-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001104659-26-120211",
+        "form": "8-K",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-10-23",
+        "acceptedAt": "2026-10-29T20:15:43.000Z",
+        "primaryDocument": "tm2628016d6_8k.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
       "ticker": "VST",
       "provisionalSecurityId": "AKR-TICKER:VST",
       "cik": "0001692819",
@@ -300,12 +300,12 @@
         "eligibleAtCutoff": true
       },
       "latestCurrent": {
-        "accessionNumber": "0001140361-26-048913",
+        "accessionNumber": "0001140361-26-049274",
         "form": "8-K",
-        "filingDate": "2026-12-21",
-        "reportDate": "2026-12-21",
-        "acceptedAt": "2026-12-21T11:01:38.000Z",
-        "primaryDocument": "ef20088225_8k.htm",
+        "filingDate": "2026-12-22",
+        "reportDate": "2026-12-22",
+        "acceptedAt": "2026-12-22T22:16:15.000Z",
+        "primaryDocument": "ef20088413_8k.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },

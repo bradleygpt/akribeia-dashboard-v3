@@ -1,8 +1,8 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
+  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
   "modelVersion": "3.2.0",
-  "assessedAt": "2026-12-22T06:11:00Z",
+  "assessedAt": "2026-12-24T06:39:37Z",
   "status": "blocked-insufficient-prospective-history",
   "prospectiveValidationEligible": false,
   "certificationEligible": false,
@@ -14,15 +14,15 @@
     "monthlyValidationReports": 1
   },
   "progress": {
-    "immutableDailyEvidenceRecordCount": 17,
-    "uniqueObservationDayCount": 16,
-    "remainingObservationDayCount": 14,
+    "immutableDailyEvidenceRecordCount": 18,
+    "uniqueObservationDayCount": 17,
+    "remainingObservationDayCount": 13,
     "executablePortfolioRecordCount": 0,
     "costedReturnObservationCount": 0,
     "approvedBenchmarkComparisonCount": 0,
     "monthlyValidationReportCount": 0,
     "earliestObservationDate": "2026-07-28",
-    "latestObservationDate": "2026-12-22"
+    "latestObservationDate": "2026-12-24"
   },
   "observations": [
     {
@@ -245,6 +245,19 @@
       "executionRecorded": false,
       "costedReturnComputed": false,
       "approvedBenchmarkCompared": false
+    },
+    {
+      "asOfDate": "2026-12-24",
+      "buildId": "preview-20261224-pipeline-v7-299784751d0f",
+      "modelVersion": "3.2.0",
+      "recordedAt": "2026-12-24T06:39:37Z",
+      "evidenceRecordPath": "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/evidence.json",
+      "evidenceRecordSha256": "329c7ad4c3db8a48f89a39c9060c278938ea193fb0eaa6e498c500e83f11e166",
+      "reproducibilityReportPath": "daily/2026-12-24/preview-20261224-pipeline-v7-299784751d0f/reproducibility.json",
+      "reproductionVerified": true,
+      "executionRecorded": false,
+      "costedReturnComputed": false,
+      "approvedBenchmarkCompared": false
     }
   ],
   "sourceReports": [
@@ -273,7 +286,7 @@
     {
       "key": "immutable-daily-ledger",
       "status": "partial",
-      "detail": "16 of 30 required independent daily observation dates are present in the immutable ledger."
+      "detail": "17 of 30 required independent daily observation dates are present in the immutable ledger."
     },
     {
       "key": "independent-observation-window",
@@ -315,7 +328,7 @@
     {
       "key": "thirty-immutable-observation-days",
       "requiredCount": 30,
-      "observedCount": 16,
+      "observedCount": 17,
       "satisfied": false,
       "detail": "Collect 30 distinct immutable daily evidence dates without backfilling or rewriting records."
     },
