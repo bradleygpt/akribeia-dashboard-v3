@@ -1,14 +1,14 @@
 {
-  "buildId": "preview-20261222-pipeline-v7-c4026945d717",
-  "evaluatedAt": "2026-12-22T06:11:00Z",
-  "observedAt": "2026-12-22T06:04:04Z",
+  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
+  "evaluatedAt": "2026-12-24T06:39:37Z",
+  "observedAt": "2026-12-24T06:34:25Z",
   "maxAgeSeconds": 604800,
   "sourcePath": "data/observations/current/universe_floor10.json",
   "metadataPath": "data/observations/current/meta.json",
   "outputRoot": "apps/dashboard/public/data",
   "projectionPath": "apps/dashboard/app/generated/active-dashboard.json",
-  "sourceCommit": "0b87f3a",
+  "sourceCommit": "09c29b3",
   "schemaVersion": "3.0.0",
   "modelVersion": "3.2.0",
-  "dataAsOf": "2026-12-22T00:00:00Z"
+  "dataAsOf": "2026-12-24T00:00:00Z"
 }
