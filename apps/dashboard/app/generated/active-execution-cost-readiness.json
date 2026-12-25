@@ -1,9 +1,9 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
+  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-24T06:39:37Z",
-  "decisionObservedAt": "2026-12-24T06:34:25Z",
+  "generatedAt": "2026-12-25T06:26:07Z",
+  "decisionObservedAt": "2026-12-25T06:20:13Z",
   "status": "blocked-no-execution-economics",
   "executionRecorded": false,
   "netPerformanceEligible": false,
@@ -28,7 +28,7 @@
       "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 768.75,
+      "researchSnapshotPrice": 760.19,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -39,7 +39,7 @@
       "sector": "Utilities",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 148.92,
+      "researchSnapshotPrice": 148.74,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -50,7 +50,7 @@
       "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 86.38,
+      "researchSnapshotPrice": 87.46,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -61,7 +61,7 @@
       "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 106.32,
+      "researchSnapshotPrice": 107.53,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -72,29 +72,29 @@
       "sector": "Healthcare",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 1041.49,
+      "researchSnapshotPrice": 1049.51,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 6,
-      "ticker": "NBIX",
-      "sector": "Healthcare",
+      "ticker": "NEM",
+      "sector": "Basic Materials",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 165.28,
+      "researchSnapshotPrice": 108.69,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 7,
-      "ticker": "NEM",
-      "sector": "Basic Materials",
+      "ticker": "NBIX",
+      "sector": "Healthcare",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 107.21,
+      "researchSnapshotPrice": 164.42,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -105,7 +105,7 @@
       "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 90,
+      "researchSnapshotPrice": 90.13,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -116,7 +116,7 @@
       "sector": "Technology",
       "targetWeight": 0.04,
       "targetWeightUnits": 40000000,
-      "researchSnapshotPrice": 359.6,
+      "researchSnapshotPrice": 359.77,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null

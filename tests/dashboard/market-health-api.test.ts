@@ -54,7 +54,7 @@ const pgiBakedPayload = {
   as_of: "2026-07-01",
 };
 const expectedMarketStaticPath =
-  "/bradleygpt/quant-dashboard-pro-v2/7fc84bcdc4474db4ceb825ff1f52969e4f1b9876/public/data/market_static.json";
+  "/bradleygpt/quant-dashboard-pro-v2/35413f84c72b17a3c5513e7648d822d31aa210d7/public/data/market_static.json";
 
 function isExpectedMarketStaticUrl(input: string | URL | Request): boolean {
   try {
@@ -121,7 +121,7 @@ describe("V3 Market Health server adapter", () => {
         pgi: { ok: true, fredKeyless: true, source: "live", stale: false },
       },
       source: {
-        v2AppCommit: "7fc84bcdc4474db4ceb825ff1f52969e4f1b9876",
+        v2AppCommit: "35413f84c72b17a3c5513e7648d822d31aa210d7",
         staticAsOf: "2026-07-29",
       },
     });

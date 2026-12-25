@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
+  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-24T06:40:17.975Z",
-  "decisionCutoffAt": "2026-12-24T06:34:25Z",
+  "generatedAt": "2026-12-25T06:27:11.102Z",
+  "decisionCutoffAt": "2026-12-25T06:20:13Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-24/receipt.json",
-    "sha256": "e0a5536205a4da69e3af63d226cc6b8aa60c8b95d9b880709f2015ce57b06271",
-    "snapshotId": "2026-12-24",
-    "retrievedAt": "2026-12-24T06:40:17.975Z"
+    "path": "data/reference/sec/filing-submissions/2026-12-25/receipt.json",
+    "sha256": "6b30c8b576f72db1072f094392ba90f9cc5d8e47a75e11376462477807e1bcd1",
+    "snapshotId": "2026-12-25",
+    "retrievedAt": "2026-12-25T06:27:11.102Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -22,28 +22,28 @@
   },
   "entries": [
     {
-      "ticker": "APP",
-      "provisionalSecurityId": "AKR-TICKER:APP",
-      "cik": "0001751008",
-      "secName": "AppLovin Corp",
+      "ticker": "AVGO",
+      "provisionalSecurityId": "AKR-TICKER:AVGO",
+      "cik": "0001730168",
+      "secName": "Broadcom Inc.",
       "tickerPresentInSubmission": true,
       "latestPeriodic": {
-        "accessionNumber": "0001751008-26-000069",
-        "form": "10-Q",
-        "filingDate": "2026-11-04",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-11-04T22:05:43.000Z",
-        "primaryDocument": "app-20260930.htm",
+        "accessionNumber": "0001730168-26-000094",
+        "form": "10-K",
+        "filingDate": "2026-12-16",
+        "reportDate": "2026-11-01",
+        "acceptedAt": "2026-12-16T21:55:54.000Z",
+        "primaryDocument": "avgo-20261101.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
       "latestCurrent": {
-        "accessionNumber": "0001751008-26-000082",
+        "accessionNumber": "0001730168-26-000089",
         "form": "8-K",
-        "filingDate": "2026-12-18",
-        "reportDate": "2026-12-18",
-        "acceptedAt": "2026-12-18T21:06:37.000Z",
-        "primaryDocument": "app-20261218.htm",
+        "filingDate": "2026-12-09",
+        "reportDate": "2026-12-09",
+        "acceptedAt": "2026-12-09T21:17:56.000Z",
+        "primaryDocument": "avgo-20261209.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },

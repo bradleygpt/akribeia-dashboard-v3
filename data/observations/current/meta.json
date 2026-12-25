@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T06:34:25Z",
-  "source_commit": "09c29b3",
+  "generated_at": "2026-12-25T06:20:13Z",
+  "source_commit": "cf16179",
   "default_preset": "equal",
   "default_floor": 0,
   "floors": [
@@ -449,8 +449,8 @@
     },
     "1": {
       "floor": 1,
-      "n_total": 1234,
-      "n_stocks": 1166,
+      "n_total": 1233,
+      "n_stocks": 1165,
       "n_etf": 68,
       "sectors": [
         "Basic Materials",
@@ -469,8 +469,8 @@
     },
     "10": {
       "floor": 10,
-      "n_total": 629,
-      "n_stocks": 572,
+      "n_total": 630,
+      "n_stocks": 573,
       "n_etf": 57,
       "sectors": [
         "Basic Materials",

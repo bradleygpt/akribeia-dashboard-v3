@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
+  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
   "modelVersion": "3.2.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -12,17 +12,17 @@
     "retrievedAt": "2026-07-30T06:49:38.889Z"
   },
   "coverage": {
-    "activeSecurityCount": 629,
-    "matchedSecurityCount": 619,
+    "activeSecurityCount": 630,
+    "matchedSecurityCount": 620,
     "unmatchedSecurityCount": 10,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 572,
-    "companyCikMatchCount": 570,
+    "operatingCompanyCount": 573,
+    "companyCikMatchCount": 571,
     "registeredFundCount": 57,
     "fundClassMatchCount": 49,
-    "uniqueCikCount": 582,
-    "registrantCoverage": 0.9841017488076311,
-    "companyCikCoverage": 0.9965034965034965,
+    "uniqueCikCount": 583,
+    "registrantCoverage": 0.9841269841269841,
+    "companyCikCoverage": 0.9965095986038395,
     "fundClassCoverage": 0.8596491228070176,
     "operatingCompanyListingIdentityCoverage": 0
   },
@@ -1486,6 +1486,17 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000900075",
       "secTitle": "COPART INC",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
+      "ticker": "CPT",
+      "provisionalSecurityId": "AKR-TICKER:CPT",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000906345",
+      "secTitle": "CAMDEN PROPERTY TRUST",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
