@@ -1,19 +1,19 @@
 {
-  "buildId": "preview-20261224-pipeline-v7-299784751d0f",
-  "generatedAt": "2026-12-24T06:39:37Z",
+  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
+  "generatedAt": "2026-12-25T06:26:07Z",
   "schemaVersion": "3.0.0",
   "modelVersion": "3.2.0",
   "status": "healthy",
   "source": {
     "dataset": "V2 production baseline — $10B+ universe",
     "repositoryPath": "data/observations/current/universe_floor10.json",
-    "sourceCommit": "09c29b3",
-    "contentSha256": "299784751d0fd2b01b98654baf89ce25c058f99bd55269c1a2b0294884cd85cd",
-    "observedAt": "2026-12-24T06:34:25Z",
-    "dataAsOf": "2026-12-24T00:00:00Z",
-    "rowCount": 629,
+    "sourceCommit": "cf16179",
+    "contentSha256": "9f99a25a23823d4e1a7dbb52b24483644c78c74b5b0d6c844835bed6a86efffd",
+    "observedAt": "2026-12-25T06:20:13Z",
+    "dataAsOf": "2026-12-25T00:00:00Z",
+    "rowCount": 630,
     "freshnessStatus": "current",
-    "ageSeconds": 23977,
+    "ageSeconds": 23167,
     "maxAgeSeconds": 604800
   },
   "scoring": {
@@ -28,48 +28,48 @@
     "missingDataPolicy": "renormalize-explicitly",
     "minimumCoverage": 0.6,
     "eligibleNormalization": "available-weight",
-    "eligibleSecurities": 571,
+    "eligibleSecurities": 572,
     "excludedSecurities": 58,
     "notApplicableSecurities": 57,
-    "averageCoverage": 0.9982517482517482,
+    "averageCoverage": 0.9982547993019197,
     "factorCoverage": [
       {
         "pillar": "valuation",
         "sourceField": "pillars.Valuation",
         "weight": 0.2,
-        "availableSecurities": 571,
+        "availableSecurities": 572,
         "missingSecurities": 1,
-        "coverage": 0.9982517482517482
+        "coverage": 0.9982547993019197
       },
       {
         "pillar": "growth",
         "sourceField": "pillars.Growth",
         "weight": 0.2,
-        "availableSecurities": 570,
+        "availableSecurities": 571,
         "missingSecurities": 2,
-        "coverage": 0.9965034965034965
+        "coverage": 0.9965095986038395
       },
       {
         "pillar": "profitability",
         "sourceField": "pillars.Profitability",
         "weight": 0.2,
-        "availableSecurities": 571,
+        "availableSecurities": 572,
         "missingSecurities": 1,
-        "coverage": 0.9982517482517482
+        "coverage": 0.9982547993019197
       },
       {
         "pillar": "momentum",
         "sourceField": "pillars.Momentum",
         "weight": 0.2,
-        "availableSecurities": 571,
+        "availableSecurities": 572,
         "missingSecurities": 1,
-        "coverage": 0.9982517482517482
+        "coverage": 0.9982547993019197
       },
       {
         "pillar": "revisions",
         "sourceField": "pillars.EPS Revisions",
         "weight": 0.2,
-        "availableSecurities": 572,
+        "availableSecurities": 573,
         "missingSecurities": 0,
         "coverage": 1
       }
@@ -88,11 +88,11 @@
         "name": "Micron Technology, Inc.",
         "sector": "Technology",
         "industry": "Semiconductors",
-        "score": 10.015238095238097,
+        "score": 9.977142857142859,
         "coverage": 1,
         "missingPillars": [],
-        "price": 768.75,
-        "marketCapB": 871.9,
+        "price": 760.19,
+        "marketCapB": 859.5,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -103,11 +103,11 @@
         "name": "Vistra Corp.",
         "sector": "Utilities",
         "industry": "Utilities - Independent Power Producers",
-        "score": 9.361428571428572,
+        "score": 9.323333333333334,
         "coverage": 1,
         "missingPillars": [],
-        "price": 148.92,
-        "marketCapB": 50.7,
+        "price": 148.74,
+        "marketCapB": 50.5,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -118,11 +118,11 @@
         "name": "Sandisk Corporation",
         "sector": "Technology",
         "industry": "Computer Hardware",
-        "score": 9.286666666666665,
+        "score": 9.32,
         "coverage": 1,
         "missingPillars": [],
-        "price": 86.38,
-        "marketCapB": 99,
+        "price": 87.46,
+        "marketCapB": 99.6,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -136,8 +136,8 @@
         "score": 9.147142857142857,
         "coverage": 1,
         "missingPillars": [],
-        "price": 106.32,
-        "marketCapB": 14.8,
+        "price": 107.53,
+        "marketCapB": 15,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -151,23 +151,8 @@
         "score": 8.908095238095239,
         "coverage": 1,
         "missingPillars": [],
-        "price": 1041.49,
-        "marketCapB": 107.7,
-        "weight": 0.12,
-        "weightUnits": 120000000,
-        "maxWeight": 0.12,
-        "maxWeightUnits": 120000000
-      },
-      {
-        "ticker": "NBIX",
-        "name": "Neurocrine Biosciences, Inc.",
-        "sector": "Healthcare",
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "score": 8.846190476190477,
-        "coverage": 1,
-        "missingPillars": [],
-        "price": 165.28,
-        "marketCapB": 16.7,
+        "price": 1049.51,
+        "marketCapB": 108.6,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -178,11 +163,26 @@
         "name": "Newmont Corporation",
         "sector": "Basic Materials",
         "industry": "Gold",
-        "score": 8.837619047619048,
+        "score": 8.842380952380953,
         "coverage": 1,
         "missingPillars": [],
-        "price": 107.21,
-        "marketCapB": 111.4,
+        "price": 108.69,
+        "marketCapB": 112.9,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "NBIX",
+        "name": "Neurocrine Biosciences, Inc.",
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "score": 8.746190476190478,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 164.42,
+        "marketCapB": 16.6,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -193,11 +193,11 @@
         "name": "PDD Holdings Inc.",
         "sector": "Consumer Cyclical",
         "industry": "Internet Retail",
-        "score": 8.836666666666668,
+        "score": 8.736666666666666,
         "coverage": 1,
         "missingPillars": [],
-        "price": 90,
-        "marketCapB": 127.9,
+        "price": 90.13,
+        "marketCapB": 128.3,
         "weight": 0.12,
         "weightUnits": 120000000,
         "maxWeight": 0.12,
@@ -211,8 +211,8 @@
         "score": 8.734761904761905,
         "coverage": 1,
         "missingPillars": [],
-        "price": 359.6,
-        "marketCapB": 135.3,
+        "price": 359.77,
+        "marketCapB": 134.7,
         "weight": 0.04,
         "weightUnits": 40000000,
         "maxWeight": 0.12,
@@ -236,7 +236,7 @@
     "construction": {
       "method": "ranked-greedy-integer-units-v1",
       "weightScale": 1000000000,
-      "candidateCount": 571,
+      "candidateCount": 572,
       "sectorCount": 11,
       "maximumFeasibleWeight": 3.3,
       "maximumFeasibleWeightUnits": 3300000000,
@@ -299,8 +299,8 @@
         },
         {
           "sector": "Real Estate",
-          "candidateCapacity": 3.6,
-          "candidateCapacityUnits": 3600000000,
+          "candidateCapacity": 3.72,
+          "candidateCapacityUnits": 3720000000,
           "cappedCapacity": 0.3,
           "cappedCapacityUnits": 300000000
         },
@@ -325,8 +325,8 @@
         "SNDK",
         "HAS",
         "REGN",
-        "NBIX",
         "NEM",
+        "NBIX",
         "PDD"
       ],
       "bindingSectors": []
@@ -351,33 +351,33 @@
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "score": 10.015238095238097,
+      "score": 9.977142857142859,
       "coverage": 1,
       "missingPillars": [],
-      "price": 768.75,
-      "marketCapB": 871.9
+      "price": 760.19,
+      "marketCapB": 859.5
     },
     {
       "ticker": "VST",
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
-      "score": 9.361428571428572,
+      "score": 9.323333333333334,
       "coverage": 1,
       "missingPillars": [],
-      "price": 148.92,
-      "marketCapB": 50.7
+      "price": 148.74,
+      "marketCapB": 50.5
     },
     {
       "ticker": "SNDK",
       "name": "Sandisk Corporation",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "score": 9.286666666666665,
+      "score": 9.32,
       "coverage": 1,
       "missingPillars": [],
-      "price": 86.38,
-      "marketCapB": 99
+      "price": 87.46,
+      "marketCapB": 99.6
     },
     {
       "ticker": "HAS",
@@ -387,8 +387,8 @@
       "score": 9.147142857142857,
       "coverage": 1,
       "missingPillars": [],
-      "price": 106.32,
-      "marketCapB": 14.8
+      "price": 107.53,
+      "marketCapB": 15
     },
     {
       "ticker": "REGN",
@@ -398,41 +398,41 @@
       "score": 8.908095238095239,
       "coverage": 1,
       "missingPillars": [],
-      "price": 1041.49,
-      "marketCapB": 107.7
-    },
-    {
-      "ticker": "NBIX",
-      "name": "Neurocrine Biosciences, Inc.",
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - Specialty & Generic",
-      "score": 8.846190476190477,
-      "coverage": 1,
-      "missingPillars": [],
-      "price": 165.28,
-      "marketCapB": 16.7
+      "price": 1049.51,
+      "marketCapB": 108.6
     },
     {
       "ticker": "NEM",
       "name": "Newmont Corporation",
       "sector": "Basic Materials",
       "industry": "Gold",
-      "score": 8.837619047619048,
+      "score": 8.842380952380953,
       "coverage": 1,
       "missingPillars": [],
-      "price": 107.21,
-      "marketCapB": 111.4
+      "price": 108.69,
+      "marketCapB": 112.9
+    },
+    {
+      "ticker": "NBIX",
+      "name": "Neurocrine Biosciences, Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "score": 8.746190476190478,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 164.42,
+      "marketCapB": 16.6
     },
     {
       "ticker": "PDD",
       "name": "PDD Holdings Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "score": 8.836666666666668,
+      "score": 8.736666666666666,
       "coverage": 1,
       "missingPillars": [],
-      "price": 90,
-      "marketCapB": 127.9
+      "price": 90.13,
+      "marketCapB": 128.3
     },
     {
       "ticker": "WDC",
@@ -442,8 +442,8 @@
       "score": 8.734761904761905,
       "coverage": 1,
       "missingPillars": [],
-      "price": 359.6,
-      "marketCapB": 135.3
+      "price": 359.77,
+      "marketCapB": 134.7
     },
     {
       "ticker": "URI",
@@ -453,30 +453,30 @@
       "score": 8.720476190476191,
       "coverage": 1,
       "missingPillars": [],
-      "price": 1121.82,
-      "marketCapB": 69.5
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corporation",
-      "sector": "Communication Services",
-      "industry": "Advertising Agencies",
-      "score": 8.685714285714287,
-      "coverage": 1,
-      "missingPillars": [],
-      "price": 496.3,
-      "marketCapB": 164.3
+      "price": 1139.31,
+      "marketCapB": 70.5
     },
     {
       "ticker": "BAM",
       "name": "Brookfield Asset Management Inc",
       "sector": "Financial Services",
       "industry": "Asset Management",
-      "score": 8.685238095238095,
+      "score": 8.701904761904762,
       "coverage": 1,
       "missingPillars": [],
-      "price": 51.52,
-      "marketCapB": 82.3
+      "price": 52.35,
+      "marketCapB": 83.6
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "score": 8.684285714285714,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 398.38,
+      "marketCapB": 1905.8
     }
   ],
   "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."

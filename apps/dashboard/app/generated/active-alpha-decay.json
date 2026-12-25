@@ -1,6 +1,6 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T06:41:05.443Z",
+  "generatedAt": "2026-12-25T06:28:26.787Z",
   "signalId": "akribeia-composite-v3",
   "methodology": "spearman-rank-ic-prospective-only: statistics use contemporaneously captured immutable vintages and receipted forward prices; no hindsight reconstruction",
   "policy": {
@@ -17,9 +17,9 @@
     ]
   },
   "ledger": {
-    "vintageCount": 16,
+    "vintageCount": 17,
     "firstObservationDate": "2026-07-28",
-    "latestObservationDate": "2026-12-24",
+    "latestObservationDate": "2026-12-25",
     "observationDates": [
       "2026-07-28",
       "2026-08-26",
@@ -36,7 +36,8 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-22",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ]
   },
   "overallState": "insufficient-history",
@@ -49,7 +50,7 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 16
+      "excludedForMissingForwardWindow": 17
     },
     {
       "horizonTradingDays": 10,
@@ -59,7 +60,7 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 13
+      "excludedForMissingForwardWindow": 14
     },
     {
       "horizonTradingDays": 21,
@@ -69,7 +70,7 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 16
+      "excludedForMissingForwardWindow": 17
     },
     {
       "horizonTradingDays": 42,
@@ -79,7 +80,7 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 14
+      "excludedForMissingForwardWindow": 15
     },
     {
       "horizonTradingDays": 63,
@@ -89,7 +90,7 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 16
+      "excludedForMissingForwardWindow": 17
     },
     {
       "horizonTradingDays": 126,
@@ -99,14 +100,14 @@
       "meanRankIc": null,
       "hitRate": null,
       "topMinusBottomQuintileSpread": null,
-      "excludedForMissingForwardWindow": 16
+      "excludedForMissingForwardWindow": 17
     }
   ],
   "rankPersistence": {
     "state": "computed",
-    "vintagePairsUsed": 12,
+    "vintagePairsUsed": 13,
     "vintagePairsRequired": 12,
-    "meanRankAutocorrelation": 0.9605304685749959
+    "meanRankAutocorrelation": 0.9632132941718434
   },
   "halfLife": {
     "state": "insufficient-history",

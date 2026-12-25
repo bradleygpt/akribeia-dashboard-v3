@@ -6,7 +6,7 @@ import type {
 } from "../app/market-health-api-types";
 
 const MARKET_HEALTH_PATH = "/api/v3/market-health";
-const V2_APP_COMMIT = "7fc84bcdc4474db4ceb825ff1f52969e4f1b9876";
+const V2_APP_COMMIT = "35413f84c72b17a3c5513e7648d822d31aa210d7";
 const V2_SOURCE_COMMIT = "1858840c581f406492dec2e809830d05764ad3d9";
 const MARKET_STATIC_URL = `https://raw.githubusercontent.com/bradleygpt/quant-dashboard-pro-v2/${V2_APP_COMMIT}/public/data/market_static.json`;
 const PGI_BAKED_URL = `https://raw.githubusercontent.com/bradleygpt/quant-dashboard-pro-v2/${V2_APP_COMMIT}/public/data/pgi_money_market.json`;

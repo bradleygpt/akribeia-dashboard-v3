@@ -1,59 +1,59 @@
 {
   "kind": "v2-point-in-time-observation",
-  "retrieved_at": "2026-12-24T06:39:37.865Z",
-  "observed_at": "2026-12-24T06:34:25.000Z",
+  "retrieved_at": "2026-12-25T06:26:07.946Z",
+  "observed_at": "2026-12-25T06:20:13.000Z",
   "bulk_data_repository": "bradleygpt/akribeia-data",
-  "bulk_data_commit": "0d67ce90a0ace554b1fb21f28409e6768e6bcdd9",
+  "bulk_data_commit": "bba574282a0a015df3ffa6de4b442d86f00c68fa",
   "delivery": "commit-pinned jsDelivr",
-  "meta_url": "https://raw.githubusercontent.com/bradleygpt/quant-dashboard-pro-v2/7fc84bcdc4474db4ceb825ff1f52969e4f1b9876/public/data/meta.json",
-  "v2_source_commit": "09c29b3",
-  "data_as_of": "2026-12-24T00:00:00Z",
+  "meta_url": "https://raw.githubusercontent.com/bradleygpt/quant-dashboard-pro-v2/35413f84c72b17a3c5513e7648d822d31aa210d7/public/data/meta.json",
+  "v2_source_commit": "cf16179",
+  "data_as_of": "2026-12-25T00:00:00Z",
   "v2_repository": "bradleygpt/quant-dashboard-pro-v2",
-  "v2_commit": "7fc84bcdc4474db4ceb825ff1f52969e4f1b9876",
-  "v2_blob_version": "20261224T063856Z",
-  "v2_blob_published_at": "2026-12-24T06:38:57+00:00",
+  "v2_commit": "35413f84c72b17a3c5513e7648d822d31aa210d7",
+  "v2_blob_version": "20261225T062512Z",
+  "v2_blob_published_at": "2026-12-25T06:25:14+00:00",
   "files": {
     "universe_floor0.json": {
-      "sha256": "ad62b1d0a7d080e0b84e187bd02193ecfb0ef1c81a73f936b5b95aac462eadf5",
-      "bytes": 1856516,
+      "sha256": "6c2034e18d094c23a8b8087b46c8ba1de4876b3c9e4b7631075a7cd9e2ecb060",
+      "bytes": 1857656,
       "rows": 1324,
       "stocks": 1251,
       "etfs": 73,
-      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@0d67ce90a0ace554b1fb21f28409e6768e6bcdd9/data/universe_floor0.json",
-      "as_of": "2026-12-24"
+      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@bba574282a0a015df3ffa6de4b442d86f00c68fa/data/universe_floor0.json",
+      "as_of": "2026-12-25"
     },
     "universe_floor1.json": {
-      "sha256": "eccb389609e320c23cbb941c045c585baac1b580e32d1ba3a718ba7b647578f7",
-      "bytes": 1726604,
-      "rows": 1234,
-      "stocks": 1166,
+      "sha256": "3905a84ed7aedd45b195891b366820db15bb01ec5fb0e06858b13e430fca1b84",
+      "bytes": 1726605,
+      "rows": 1233,
+      "stocks": 1165,
       "etfs": 68,
-      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@0d67ce90a0ace554b1fb21f28409e6768e6bcdd9/data/universe_floor1.json",
-      "as_of": "2026-12-24"
+      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@bba574282a0a015df3ffa6de4b442d86f00c68fa/data/universe_floor1.json",
+      "as_of": "2026-12-25"
     },
     "universe_floor10.json": {
-      "sha256": "299784751d0fd2b01b98654baf89ce25c058f99bd55269c1a2b0294884cd85cd",
-      "bytes": 871520,
-      "rows": 629,
-      "stocks": 572,
+      "sha256": "9f99a25a23823d4e1a7dbb52b24483644c78c74b5b0d6c844835bed6a86efffd",
+      "bytes": 873176,
+      "rows": 630,
+      "stocks": 573,
       "etfs": 57,
-      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@0d67ce90a0ace554b1fb21f28409e6768e6bcdd9/data/universe_floor10.json",
-      "as_of": "2026-12-24"
+      "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@bba574282a0a015df3ffa6de4b442d86f00c68fa/data/universe_floor10.json",
+      "as_of": "2026-12-25"
     }
   },
   "meta": {
-    "sha256": "bea117f8e44c65d844a20114e5ececbb7fabdc77ceb47e93e0aa5c7c6dab02dd",
+    "sha256": "a150bae2eaded190ab78723bb6517325f35cf1ae80f4e52f52ab160341c2c0f9",
     "bytes": 19503
   },
   "mlpred": {
     "path": "apps/dashboard/public/data/mlpred.json",
-    "sha256": "4832566560f263c72292ad6d332c08aac07d09bd88567bb08327083f6f6682e9",
-    "bytes": 1333230,
+    "sha256": "2f382cfbf2b9f3c1291a8add03f84e9248fdaaf3650f9e6acf5b7ec59dde1294",
+    "bytes": 1331390,
     "rows": 1116,
     "effective_date": "2026-11-30",
     "c78q_as_of": "2026-11-30",
     "c78q_rows": 1116,
-    "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@0d67ce90a0ace554b1fb21f28409e6768e6bcdd9/data/mlpred.json",
-    "as_of": "2026-12-24"
+    "url": "https://cdn.jsdelivr.net/gh/bradleygpt/akribeia-data@bba574282a0a015df3ffa6de4b442d86f00c68fa/data/mlpred.json",
+    "as_of": "2026-12-25"
   }
 }
