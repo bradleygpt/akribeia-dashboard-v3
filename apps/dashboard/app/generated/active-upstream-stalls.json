@@ -1,6 +1,6 @@
 {
   "ledgerSchemaVersion": "1.0.0",
-  "stallDayCount": 31,
+  "stallDayCount": 32,
   "stalls": [
     {
       "recordSchemaVersion": "1.0.0",
@@ -683,6 +683,28 @@
         "buildId": "preview-20261222-pipeline-v7-c4026945d717"
       },
       "reason": "Every V2 universe partition and mlpred.json is byte-identical to the 2026-12-22 observation's. This date adds nothing to the prospective count or the maturity gates."
+    },
+    {
+      "recordSchemaVersion": "1.0.0",
+      "observationDate": "2026-12-26",
+      "recordedAt": "2026-12-26T11:56:00.757Z",
+      "disposition": "no-new-upstream-data",
+      "countsTowardProspectiveHistory": false,
+      "v2Commit": "6632a3823accb0c427f3951ead803eba07425928",
+      "v2SourceCommit": "9a6d14e",
+      "v2GeneratedAt": "2026-12-26T11:14:09Z",
+      "bulkDataCommit": "bba574282a0a015df3ffa6de4b442d86f00c68fa",
+      "dataAsOf": "2026-12-25T00:00:00Z",
+      "universeSha256": {
+        "universe_floor0.json": "6c2034e18d094c23a8b8087b46c8ba1de4876b3c9e4b7631075a7cd9e2ecb060",
+        "universe_floor1.json": "3905a84ed7aedd45b195891b366820db15bb01ec5fb0e06858b13e430fca1b84",
+        "universe_floor10.json": "9f99a25a23823d4e1a7dbb52b24483644c78c74b5b0d6c844835bed6a86efffd"
+      },
+      "unchangedSince": {
+        "observationDate": "2026-12-25",
+        "buildId": "preview-20261225-pipeline-v7-9f99a25a2382"
+      },
+      "reason": "Every V2 universe partition and mlpred.json is byte-identical to the 2026-12-25 observation's. This date adds nothing to the prospective count or the maturity gates."
     }
   ]
 }
