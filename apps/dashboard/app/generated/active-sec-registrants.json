@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
+  "buildId": "preview-20261229-pipeline-v7-05a768e88eae",
   "modelVersion": "3.2.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -3460,6 +3460,17 @@
       "identityScope": "registrant-only"
     },
     {
+      "ticker": "LFUS",
+      "provisionalSecurityId": "AKR-TICKER:LFUS",
+      "sourceType": "company-ticker",
+      "matchMethod": "exact-current-ticker",
+      "cik": "0000889331",
+      "secTitle": "LITTELFUSE INC /DE",
+      "seriesId": null,
+      "classId": null,
+      "identityScope": "registrant-only"
+    },
+    {
       "ticker": "LH",
       "provisionalSecurityId": "AKR-TICKER:LH",
       "sourceType": "company-ticker",
@@ -5347,17 +5358,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000091440",
       "secTitle": "Snap-on Inc",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "SNAP",
-      "provisionalSecurityId": "AKR-TICKER:SNAP",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001564408",
-      "secTitle": "Snap Inc",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"

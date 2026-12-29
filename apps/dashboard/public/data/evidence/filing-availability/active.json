@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
+  "buildId": "preview-20261229-pipeline-v7-05a768e88eae",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-25T06:27:11.102Z",
-  "decisionCutoffAt": "2026-12-25T06:20:13Z",
+  "generatedAt": "2026-12-29T06:48:50.653Z",
+  "decisionCutoffAt": "2026-12-29T06:42:38Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-25/receipt.json",
-    "sha256": "6b30c8b576f72db1072f094392ba90f9cc5d8e47a75e11376462477807e1bcd1",
-    "snapshotId": "2026-12-25",
-    "retrievedAt": "2026-12-25T06:27:11.102Z"
+    "path": "data/reference/sec/filing-submissions/2026-12-29/receipt.json",
+    "sha256": "fa20994f27bf30a88241d83d4bab4983a46e6ab774c80d275afded665cdb5f25",
+    "snapshotId": "2026-12-29",
+    "retrievedAt": "2026-12-29T06:48:50.653Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -22,56 +22,28 @@
   },
   "entries": [
     {
-      "ticker": "AVGO",
-      "provisionalSecurityId": "AKR-TICKER:AVGO",
-      "cik": "0001730168",
-      "secName": "Broadcom Inc.",
+      "ticker": "APA",
+      "provisionalSecurityId": "AKR-TICKER:APA",
+      "cik": "0001841666",
+      "secName": "APA Corp",
       "tickerPresentInSubmission": true,
       "latestPeriodic": {
-        "accessionNumber": "0001730168-26-000094",
-        "form": "10-K",
-        "filingDate": "2026-12-16",
-        "reportDate": "2026-11-01",
-        "acceptedAt": "2026-12-16T21:55:54.000Z",
-        "primaryDocument": "avgo-20261101.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001730168-26-000089",
-        "form": "8-K",
-        "filingDate": "2026-12-09",
-        "reportDate": "2026-12-09",
-        "acceptedAt": "2026-12-09T21:17:56.000Z",
-        "primaryDocument": "avgo-20261209.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
-    {
-      "ticker": "BAM",
-      "provisionalSecurityId": "AKR-TICKER:BAM",
-      "cik": "0001937926",
-      "secName": "Brookfield Asset Management Ltd.",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001628280-26-071827",
+        "accessionNumber": "0001841666-26-000071",
         "form": "10-Q",
-        "filingDate": "2026-11-09",
+        "filingDate": "2026-11-05",
         "reportDate": "2026-09-30",
-        "acceptedAt": "2026-11-06T23:45:52.000Z",
-        "primaryDocument": "bam-20260930.htm",
+        "acceptedAt": "2026-11-05T19:34:43.000Z",
+        "primaryDocument": "apa-20260930.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
       "latestCurrent": {
-        "accessionNumber": "0001171843-26-008231",
+        "accessionNumber": "0001841666-26-000063",
         "form": "8-K",
-        "filingDate": "2026-12-22",
-        "reportDate": "2026-12-22",
-        "acceptedAt": "2026-12-22T22:00:17.000Z",
-        "primaryDocument": "f8k_122226.htm",
+        "filingDate": "2026-11-04",
+        "reportDate": "2026-11-04",
+        "acceptedAt": "2026-11-04T21:34:43.000Z",
+        "primaryDocument": "apa8k-20261104.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
@@ -100,6 +72,34 @@
         "reportDate": "2026-10-27",
         "acceptedAt": "2026-10-27T20:04:22.000Z",
         "primaryDocument": "has-20261027.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "META",
+      "provisionalSecurityId": "AKR-TICKER:META",
+      "cik": "0001326801",
+      "secName": "Meta Platforms, Inc.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001628280-26-066773",
+        "form": "10-Q",
+        "filingDate": "2026-10-22",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-22T00:00:08.000Z",
+        "primaryDocument": "meta-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001628280-26-077948",
+        "form": "8-K",
+        "filingDate": "2026-12-08",
+        "reportDate": "2026-12-03",
+        "acceptedAt": "2026-12-08T21:38:52.000Z",
+        "primaryDocument": "meta-20261203.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
