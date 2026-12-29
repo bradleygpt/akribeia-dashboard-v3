@@ -1,0 +1,96 @@
+{
+  "buildId": "preview-20261229-pipeline-v7-05a768e88eae",
+  "schemaVersion": "3.0.0",
+  "modelVersion": "3.2.0",
+  "generatedAt": "2026-12-29T06:47:44Z",
+  "publishedAt": "2026-12-29T06:47:44Z",
+  "status": "healthy",
+  "publication": {
+    "decision": "publish",
+    "evaluatedAt": "2026-12-29T06:47:44Z",
+    "reasons": []
+  },
+  "files": {
+    "dashboard": {
+      "path": "dashboard.json",
+      "sha256": "27893e1298f08dd59f5a5607e7c2399fb805859cad5a26c796174e5c455e1eb8",
+      "byteSize": 13390,
+      "rowCount": 1,
+      "status": "current",
+      "freshness": {
+        "status": "current",
+        "observedAt": "2026-12-29T06:42:38Z",
+        "dataAsOf": "2026-12-29T00:00:00Z",
+        "retrievedAt": "2026-12-29T06:42:38Z",
+        "evaluatedAt": "2026-12-29T06:47:44Z",
+        "ageSeconds": 24464,
+        "maxAgeSeconds": 604800,
+        "reason": null
+      },
+      "provenance": [
+        {
+          "sourceId": "v2-baseline-universe-floor10",
+          "sourceType": "first-party",
+          "retrievedAt": "2026-12-29T06:42:38Z",
+          "sourceVersion": "93c1b9d",
+          "sourceUri": "data/observations/current/universe_floor10.json",
+          "contentSha256": "05a768e88eae3415645517119cca8c7e4f9132bda9da7f299b25aa8327fe718f"
+        }
+      ]
+    },
+    "portfolio": {
+      "path": "portfolio.json",
+      "sha256": "93bcaf64c91530352a5f1be0b7d61f4ce36c4f6f76111bb0c5efaad94567389c",
+      "byteSize": 9467,
+      "rowCount": 9,
+      "status": "current",
+      "freshness": {
+        "status": "current",
+        "observedAt": "2026-12-29T06:42:38Z",
+        "dataAsOf": "2026-12-29T00:00:00Z",
+        "retrievedAt": "2026-12-29T06:42:38Z",
+        "evaluatedAt": "2026-12-29T06:47:44Z",
+        "ageSeconds": 24464,
+        "maxAgeSeconds": 604800,
+        "reason": null
+      },
+      "provenance": [
+        {
+          "sourceId": "v2-baseline-universe-floor10",
+          "sourceType": "first-party",
+          "retrievedAt": "2026-12-29T06:42:38Z",
+          "sourceVersion": "93c1b9d",
+          "sourceUri": "data/observations/current/universe_floor10.json",
+          "contentSha256": "05a768e88eae3415645517119cca8c7e4f9132bda9da7f299b25aa8327fe718f"
+        }
+      ]
+    },
+    "scores": {
+      "path": "scores.json",
+      "sha256": "84cfb20653b69873d40e404b4395fdd43bcb6a2910d71e177bb4cf21cbf77873",
+      "byteSize": 863455,
+      "rowCount": 630,
+      "status": "current",
+      "freshness": {
+        "status": "current",
+        "observedAt": "2026-12-29T06:42:38Z",
+        "dataAsOf": "2026-12-29T00:00:00Z",
+        "retrievedAt": "2026-12-29T06:42:38Z",
+        "evaluatedAt": "2026-12-29T06:47:44Z",
+        "ageSeconds": 24464,
+        "maxAgeSeconds": 604800,
+        "reason": null
+      },
+      "provenance": [
+        {
+          "sourceId": "v2-baseline-universe-floor10",
+          "sourceType": "first-party",
+          "retrievedAt": "2026-12-29T06:42:38Z",
+          "sourceVersion": "93c1b9d",
+          "sourceUri": "data/observations/current/universe_floor10.json",
+          "contentSha256": "05a768e88eae3415645517119cca8c7e4f9132bda9da7f299b25aa8327fe718f"
+        }
+      ]
+    }
+  }
+}

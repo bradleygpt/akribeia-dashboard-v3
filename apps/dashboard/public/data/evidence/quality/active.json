@@ -1,8 +1,8 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261225-pipeline-v7-9f99a25a2382",
+  "buildId": "preview-20261229-pipeline-v7-05a768e88eae",
   "modelVersion": "3.2.0",
-  "recordedAt": "2026-12-25T06:26:07Z",
+  "recordedAt": "2026-12-29T06:47:44Z",
   "quality": {
     "status": "pass",
     "rowCount": 630,
@@ -56,10 +56,10 @@
     ],
     "scoreDistribution": {
       "count": 572,
-      "minimum": 3.4423809523809528,
-      "maximum": 9.977142857142859,
-      "mean": 6.954567932067925,
-      "median": 6.961666666666668
+      "minimum": 3.392380952380953,
+      "maximum": 10.005714285714287,
+      "mean": 6.952574092574089,
+      "median": 6.975714285714286
     },
     "portfolio": {
       "positionCount": 9,
