@@ -3,8 +3,8 @@
   "modelVersion": "3.2.0",
   "source": {
     "repositoryPath": "data/observations/current/meta.json",
-    "sourceCommit": "93c1b9d",
-    "contentSha256": "2885001e9aea8cbed838171721efca2af7f02f29e67ae821ec81e9479da9e1d8"
+    "sourceCommit": "ae8ca78",
+    "contentSha256": "972a49ebbdf1c77691dbf4c0137771d837866f2369990903970386772761d09e"
   },
   "methodologyStatus": "component-list-preserved-transform-formulas-unavailable",
   "pillars": [
