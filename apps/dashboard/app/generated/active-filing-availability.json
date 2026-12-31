@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261230-pipeline-v7-878092816e35",
+  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-30T06:58:43.109Z",
-  "decisionCutoffAt": "2026-12-30T06:52:19Z",
+  "generatedAt": "2026-12-31T06:59:03.950Z",
+  "decisionCutoffAt": "2026-12-31T06:52:22Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-30/receipt.json",
-    "sha256": "e8cf306317a6a24f93bff923558d23294374198b0a29b27ed49bda0573bff2ef",
-    "snapshotId": "2026-12-30",
-    "retrievedAt": "2026-12-30T06:58:43.109Z"
+    "path": "data/reference/sec/filing-submissions/2026-12-31/receipt.json",
+    "sha256": "db6f556a3b6ac9962694c14f537b5325b05e53afa233e9285896e0d34493207e",
+    "snapshotId": "2026-12-31",
+    "retrievedAt": "2026-12-31T06:59:03.950Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -44,6 +44,34 @@
         "reportDate": "2026-11-04",
         "acceptedAt": "2026-11-04T21:34:43.000Z",
         "primaryDocument": "apa8k-20261104.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "APP",
+      "provisionalSecurityId": "AKR-TICKER:APP",
+      "cik": "0001751008",
+      "secName": "AppLovin Corp",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001751008-26-000069",
+        "form": "10-Q",
+        "filingDate": "2026-11-04",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-11-04T22:05:43.000Z",
+        "primaryDocument": "app-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001751008-26-000082",
+        "form": "8-K",
+        "filingDate": "2026-12-18",
+        "reportDate": "2026-12-18",
+        "acceptedAt": "2026-12-18T21:06:37.000Z",
+        "primaryDocument": "app-20261218.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
@@ -100,34 +128,6 @@
         "reportDate": "2026-10-27",
         "acceptedAt": "2026-10-27T20:04:22.000Z",
         "primaryDocument": "has-20261027.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
-    {
-      "ticker": "META",
-      "provisionalSecurityId": "AKR-TICKER:META",
-      "cik": "0001326801",
-      "secName": "Meta Platforms, Inc.",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001628280-26-066773",
-        "form": "10-Q",
-        "filingDate": "2026-10-22",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-10-22T00:00:08.000Z",
-        "primaryDocument": "meta-20260930.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001628280-26-077948",
-        "form": "8-K",
-        "filingDate": "2026-12-08",
-        "reportDate": "2026-12-03",
-        "acceptedAt": "2026-12-08T21:38:52.000Z",
-        "primaryDocument": "meta-20261203.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },

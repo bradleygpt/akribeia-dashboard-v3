@@ -1,0 +1,20 @@
+{
+  "reportSchemaVersion": "1.0.0",
+  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "asOfDate": "2026-12-31",
+  "verifiedAt": "2026-12-31T06:58:11Z",
+  "evidenceRecordPath": "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json",
+  "evidenceRecordSha256": "9dcdb8ad3627e51e24a87ea98437927bfa9481533ffba7460fe36c4f1bb76e97",
+  "reproductionCommand": "npm run evidence:generate",
+  "checks": {
+    "activePointer": true,
+    "manifestSchema": true,
+    "publicationHealthy": true,
+    "artifactDigests": true,
+    "artifactSchemas": true,
+    "lineage": true,
+    "exactPortfolioWeights": true,
+    "evidenceSchema": true
+  },
+  "result": "verified"
+}

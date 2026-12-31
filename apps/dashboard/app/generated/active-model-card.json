@@ -4,8 +4,8 @@
   "title": "Akribeia V3 equal-weight five-pillar research model",
   "maturity": "research-preview",
   "releaseEligible": false,
-  "activeBuildId": "preview-20261230-pipeline-v7-878092816e35",
-  "recordedAt": "2026-12-30T06:57:52Z",
+  "activeBuildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "recordedAt": "2026-12-31T06:58:11Z",
   "purpose": "Rank a preserved large-cap research universe with transparent factor coverage and feed a deterministic constrained model portfolio.",
   "intendedUses": [
     "Inspect cross-sectional research scores and their factor contributions.",
@@ -61,7 +61,7 @@
       "status": "pass",
       "summary": "569 securities satisfy the explicit 60% coverage gate. A pillar with no observed inputs is unavailable and the remaining weights are renormalized explicitly.",
       "evidence": [
-        "daily/2026-12-30/preview-20261230-pipeline-v7-878092816e35/evidence.json"
+        "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json"
       ]
     },
     {
@@ -69,7 +69,7 @@
       "status": "pass",
       "summary": "The active portfolio reconciles exactly to one billion weight units under position and sector caps.",
       "evidence": [
-        "daily/2026-12-30/preview-20261230-pipeline-v7-878092816e35/evidence.json"
+        "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "status": "not-started",
       "summary": "No point-in-time benchmark input is present in the repository; no benchmark return was computed.",
       "evidence": [
-        "daily/2026-12-30/preview-20261230-pipeline-v7-878092816e35/evidence.json"
+        "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json"
       ]
     },
     {
@@ -93,7 +93,7 @@
       "status": "insufficient-evidence",
       "summary": "One immutable research snapshot exists; the 30 consecutive healthy daily builds required for cutover do not.",
       "evidence": [
-        "daily/2026-12-30/preview-20261230-pipeline-v7-878092816e35/evidence.json",
+        "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json",
         "MIGRATION.md"
       ]
     }
@@ -108,8 +108,8 @@
   "changePolicy": "Any weight, pillar, missing-data, normalization, or component-definition change requires a new model version and regenerated validation evidence.",
   "source": {
     "repositoryPath": "data/observations/current/meta.json",
-    "sourceCommit": "ae8ca78",
-    "contentSha256": "972a49ebbdf1c77691dbf4c0137771d837866f2369990903970386772761d09e"
+    "sourceCommit": "f18934f",
+    "contentSha256": "ddfef4b18c0019c04572f1104b87453e32fe7c46fe91eefd8ce31349d19a4057"
   },
   "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
 }
