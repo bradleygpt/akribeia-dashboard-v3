@@ -1,9 +1,9 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261230-pipeline-v7-878092816e35",
+  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-30T06:57:52Z",
-  "decisionObservedAt": "2026-12-30T06:52:19Z",
+  "generatedAt": "2026-12-31T06:58:11Z",
+  "decisionObservedAt": "2026-12-31T06:52:22Z",
   "status": "blocked-no-execution-economics",
   "executionRecorded": false,
   "netPerformanceEligible": false,
@@ -28,29 +28,29 @@
       "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 712.35,
+      "researchSnapshotPrice": 699.03,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 2,
-      "ticker": "VST",
-      "sector": "Utilities",
+      "ticker": "SNDK",
+      "sector": "Technology",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 146.82,
+      "researchSnapshotPrice": 85.81,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
     },
     {
       "rank": 3,
-      "ticker": "SNDK",
-      "sector": "Technology",
+      "ticker": "VST",
+      "sector": "Utilities",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 86.52,
+      "researchSnapshotPrice": 142.81,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -61,7 +61,7 @@
       "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 106.37,
+      "researchSnapshotPrice": 103.58,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -72,7 +72,7 @@
       "sector": "Healthcare",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 1048.05,
+      "researchSnapshotPrice": 1037.22,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -83,7 +83,7 @@
       "sector": "Energy",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 43.11,
+      "researchSnapshotPrice": 42.92,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -94,7 +94,7 @@
       "sector": "Basic Materials",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 106.36,
+      "researchSnapshotPrice": 104.85,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -105,7 +105,7 @@
       "sector": "Consumer Cyclical",
       "targetWeight": 0.12,
       "targetWeightUnits": 120000000,
-      "researchSnapshotPrice": 133.82,
+      "researchSnapshotPrice": 132.35,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null
@@ -116,7 +116,7 @@
       "sector": "Technology",
       "targetWeight": 0.04,
       "targetWeightUnits": 40000000,
-      "researchSnapshotPrice": 350.88,
+      "researchSnapshotPrice": 352.19,
       "executionPrice": null,
       "tradeQuantity": null,
       "estimatedCost": null

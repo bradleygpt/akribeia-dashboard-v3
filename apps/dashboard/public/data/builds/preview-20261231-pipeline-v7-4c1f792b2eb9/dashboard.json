@@ -1,0 +1,485 @@
+{
+  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "generatedAt": "2026-12-31T06:58:11Z",
+  "schemaVersion": "3.0.0",
+  "modelVersion": "3.2.0",
+  "status": "healthy",
+  "source": {
+    "dataset": "V2 production baseline — $10B+ universe",
+    "repositoryPath": "data/observations/current/universe_floor10.json",
+    "sourceCommit": "f18934f",
+    "contentSha256": "4c1f792b2eb9f0c3899eb2f5191c643b6d673ddbb68948012b75a7b9dbb80b20",
+    "observedAt": "2026-12-31T06:52:22Z",
+    "dataAsOf": "2026-12-31T00:00:00Z",
+    "rowCount": 627,
+    "freshnessStatus": "current",
+    "ageSeconds": 25091,
+    "maxAgeSeconds": 604800
+  },
+  "scoring": {
+    "method": "weighted-five-pillar",
+    "weights": {
+      "valuation": 0.2,
+      "growth": 0.2,
+      "profitability": 0.2,
+      "momentum": 0.2,
+      "revisions": 0.2
+    },
+    "missingDataPolicy": "renormalize-explicitly",
+    "minimumCoverage": 0.6,
+    "eligibleNormalization": "available-weight",
+    "eligibleSecurities": 569,
+    "excludedSecurities": 58,
+    "notApplicableSecurities": 57,
+    "averageCoverage": 0.9982456140350877,
+    "factorCoverage": [
+      {
+        "pillar": "valuation",
+        "sourceField": "pillars.Valuation",
+        "weight": 0.2,
+        "availableSecurities": 569,
+        "missingSecurities": 1,
+        "coverage": 0.9982456140350877
+      },
+      {
+        "pillar": "growth",
+        "sourceField": "pillars.Growth",
+        "weight": 0.2,
+        "availableSecurities": 568,
+        "missingSecurities": 2,
+        "coverage": 0.9964912280701754
+      },
+      {
+        "pillar": "profitability",
+        "sourceField": "pillars.Profitability",
+        "weight": 0.2,
+        "availableSecurities": 569,
+        "missingSecurities": 1,
+        "coverage": 0.9982456140350877
+      },
+      {
+        "pillar": "momentum",
+        "sourceField": "pillars.Momentum",
+        "weight": 0.2,
+        "availableSecurities": 569,
+        "missingSecurities": 1,
+        "coverage": 0.9982456140350877
+      },
+      {
+        "pillar": "revisions",
+        "sourceField": "pillars.EPS Revisions",
+        "weight": 0.2,
+        "availableSecurities": 570,
+        "missingSecurities": 0,
+        "coverage": 1
+      }
+    ]
+  },
+  "portfolio": {
+    "constraints": {
+      "maxPositionWeight": 0.12,
+      "maxSectorWeight": 0.3
+    },
+    "totalWeight": 1,
+    "totalWeightUnits": 1000000000,
+    "positions": [
+      {
+        "ticker": "MU",
+        "name": "Micron Technology, Inc.",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "score": 9.805714285714286,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 699.03,
+        "marketCapB": 791.9,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation",
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "score": 9.219999999999999,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 85.81,
+        "marketCapB": 97.4,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "VST",
+        "name": "Vistra Corp.",
+        "sector": "Utilities",
+        "industry": "Utilities - Independent Power Producers",
+        "score": 9.21857142857143,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 142.81,
+        "marketCapB": 48.4,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "HAS",
+        "name": "Hasbro, Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Leisure",
+        "score": 9.019047619047619,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 103.58,
+        "marketCapB": 14.5,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "REGN",
+        "name": "Regeneron Pharmaceuticals, Inc.",
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "score": 8.991428571428571,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 1037.22,
+        "marketCapB": 107.4,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "APA",
+        "name": "APA Corporation",
+        "sector": "Energy",
+        "industry": "Oil & Gas E&P",
+        "score": 8.85142857142857,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 42.92,
+        "marketCapB": 14.4,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "NEM",
+        "name": "Newmont Corporation",
+        "sector": "Basic Materials",
+        "industry": "Gold",
+        "score": 8.820952380952383,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 104.85,
+        "marketCapB": 108.9,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "TPR",
+        "name": "Tapestry, Inc.",
+        "sector": "Consumer Cyclical",
+        "industry": "Luxury Goods",
+        "score": 8.68047619047619,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 132.35,
+        "marketCapB": 26,
+        "weight": 0.12,
+        "weightUnits": 120000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      },
+      {
+        "ticker": "WDC",
+        "name": "Western Digital Corporation",
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "score": 8.668095238095239,
+        "coverage": 1,
+        "missingPillars": [],
+        "price": 352.19,
+        "marketCapB": 132.1,
+        "weight": 0.04,
+        "weightUnits": 40000000,
+        "maxWeight": 0.12,
+        "maxWeightUnits": 120000000
+      }
+    ],
+    "sectorWeights": {
+      "Basic Materials": 0.12,
+      "Consumer Cyclical": 0.24,
+      "Energy": 0.12,
+      "Healthcare": 0.12,
+      "Technology": 0.28,
+      "Utilities": 0.12
+    },
+    "sectorWeightUnits": {
+      "Basic Materials": 120000000,
+      "Consumer Cyclical": 240000000,
+      "Energy": 120000000,
+      "Healthcare": 120000000,
+      "Technology": 280000000,
+      "Utilities": 120000000
+    },
+    "construction": {
+      "method": "ranked-greedy-integer-units-v1",
+      "weightScale": 1000000000,
+      "candidateCount": 569,
+      "sectorCount": 11,
+      "maximumFeasibleWeight": 3.3,
+      "maximumFeasibleWeightUnits": 3300000000,
+      "sectorCapacities": [
+        {
+          "sector": "Basic Materials",
+          "candidateCapacity": 2.04,
+          "candidateCapacityUnits": 2040000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Communication Services",
+          "candidateCapacity": 2.88,
+          "candidateCapacityUnits": 2880000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "candidateCapacity": 7.08,
+          "candidateCapacityUnits": 7080000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Consumer Defensive",
+          "candidateCapacity": 3.96,
+          "candidateCapacityUnits": 3960000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Energy",
+          "candidateCapacity": 3.24,
+          "candidateCapacityUnits": 3240000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Financial Services",
+          "candidateCapacity": 10.44,
+          "candidateCapacityUnits": 10440000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Healthcare",
+          "candidateCapacity": 8.52,
+          "candidateCapacityUnits": 8520000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Industrials",
+          "candidateCapacity": 9.72,
+          "candidateCapacityUnits": 9720000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Real Estate",
+          "candidateCapacity": 3.6,
+          "candidateCapacityUnits": 3600000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Technology",
+          "candidateCapacity": 13.2,
+          "candidateCapacityUnits": 13200000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        },
+        {
+          "sector": "Utilities",
+          "candidateCapacity": 3.6,
+          "candidateCapacityUnits": 3600000000,
+          "cappedCapacity": 0.3,
+          "cappedCapacityUnits": 300000000
+        }
+      ],
+      "bindingPositionIds": [
+        "MU",
+        "SNDK",
+        "VST",
+        "HAS",
+        "REGN",
+        "APA",
+        "NEM",
+        "TPR"
+      ],
+      "bindingSectors": []
+    }
+  },
+  "pipeline": {
+    "requiredArtifacts": [
+      "dashboard",
+      "portfolio",
+      "scores"
+    ],
+    "freshnessGate": "fail-closed",
+    "publicationMode": "atomic-immutable-directory",
+    "integrityMode": "sha256-and-byte-size",
+    "retryMode": "verify-and-reuse",
+    "activationMode": "atomic-active-build-pointer",
+    "rollbackMode": "validated-pointer-and-projection"
+  },
+  "topScores": [
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "score": 9.805714285714286,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 699.03,
+      "marketCapB": 791.9
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "score": 9.219999999999999,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 85.81,
+      "marketCapB": 97.4
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "industry": "Utilities - Independent Power Producers",
+      "score": 9.21857142857143,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 142.81,
+      "marketCapB": 48.4
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "score": 9.019047619047619,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 103.58,
+      "marketCapB": 14.5
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "score": 8.991428571428571,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 1037.22,
+      "marketCapB": 107.4
+    },
+    {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "score": 8.85142857142857,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 42.92,
+      "marketCapB": 14.4
+    },
+    {
+      "ticker": "NEM",
+      "name": "Newmont Corporation",
+      "sector": "Basic Materials",
+      "industry": "Gold",
+      "score": 8.820952380952383,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 104.85,
+      "marketCapB": 108.9
+    },
+    {
+      "ticker": "TPR",
+      "name": "Tapestry, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Luxury Goods",
+      "score": 8.68047619047619,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 132.35,
+      "marketCapB": 26
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "score": 8.668095238095239,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 352.19,
+      "marketCapB": 132.1
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals, Inc.",
+      "sector": "Industrials",
+      "industry": "Rental & Leasing Services",
+      "score": 8.653809523809525,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 1117.61,
+      "marketCapB": 69.4
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "score": 8.652380952380954,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 494.98,
+      "marketCapB": 164
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "score": 8.650952380952381,
+      "coverage": 1,
+      "missingPillars": [],
+      "price": 393.01,
+      "marketCapB": 1883.4
+    }
+  ],
+  "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
+}
