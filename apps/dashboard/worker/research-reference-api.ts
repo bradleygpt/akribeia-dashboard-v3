@@ -1,6 +1,6 @@
 import { BULK_DATA_COMMIT } from "./bulk-data-pin";
 const REFERENCE_PATH = "/api/v3/research-reference";
-const V2_APP_COMMIT = "a43d1d43eedf96336f0deba2e2079a0ab2651333";
+const V2_APP_COMMIT = "c6527c1eb6e3a0ae4faa20bc470bf2b60abde98b";
 const RAW_BASE = `https://raw.githubusercontent.com/bradleygpt/quant-dashboard-pro-v2/${V2_APP_COMMIT}/public/data`;
 const USER_AGENT = "Mozilla/5.0 (compatible; Akribeia/3.0; +https://akribeia.com)";
 const TICKER_PATTERN = /^[A-Z][A-Z0-9.-]{0,9}$/;

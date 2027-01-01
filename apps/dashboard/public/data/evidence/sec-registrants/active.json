@@ -1,6 +1,6 @@
 {
   "crosswalkSchemaVersion": "1.0.0",
-  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "buildId": "preview-20270101-pipeline-v7-3cd6d6fc7cfd",
   "modelVersion": "3.2.0",
   "generatedAt": "2026-07-30T06:49:38.889Z",
   "status": "partial-current-snapshot",
@@ -12,17 +12,17 @@
     "retrievedAt": "2026-07-30T06:49:38.889Z"
   },
   "coverage": {
-    "activeSecurityCount": 627,
-    "matchedSecurityCount": 617,
+    "activeSecurityCount": 623,
+    "matchedSecurityCount": 613,
     "unmatchedSecurityCount": 10,
     "ambiguousSecurityCount": 0,
-    "operatingCompanyCount": 570,
-    "companyCikMatchCount": 568,
+    "operatingCompanyCount": 566,
+    "companyCikMatchCount": 564,
     "registeredFundCount": 57,
     "fundClassMatchCount": 49,
-    "uniqueCikCount": 580,
-    "registrantCoverage": 0.9840510366826156,
-    "companyCikCoverage": 0.9964912280701754,
+    "uniqueCikCount": 576,
+    "registrantCoverage": 0.9839486356340289,
+    "companyCikCoverage": 0.9964664310954063,
     "fundClassCoverage": 0.8596491228070176,
     "operatingCompanyListingIdentityCoverage": 0
   },
@@ -551,17 +551,6 @@
       "matchMethod": "exact-current-ticker",
       "cik": "0000937966",
       "secTitle": "ASML HOLDING NV",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "ASTS",
-      "provisionalSecurityId": "AKR-TICKER:ASTS",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001780312",
-      "secTitle": "AST SpaceMobile, Inc.",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"
@@ -3548,17 +3537,6 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "LTH",
-      "provisionalSecurityId": "AKR-TICKER:LTH",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001869198",
-      "secTitle": "Life Time Group Holdings, Inc.",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "LULU",
       "provisionalSecurityId": "AKR-TICKER:LULU",
       "sourceType": "company-ticker",
@@ -5297,34 +5275,12 @@
       "identityScope": "registrant-only"
     },
     {
-      "ticker": "SMTC",
-      "provisionalSecurityId": "AKR-TICKER:SMTC",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0000088941",
-      "secTitle": "SEMTECH CORP",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
       "ticker": "SNA",
       "provisionalSecurityId": "AKR-TICKER:SNA",
       "sourceType": "company-ticker",
       "matchMethod": "exact-current-ticker",
       "cik": "0000091440",
       "secTitle": "Snap-on Inc",
-      "seriesId": null,
-      "classId": null,
-      "identityScope": "registrant-only"
-    },
-    {
-      "ticker": "SNAP",
-      "provisionalSecurityId": "AKR-TICKER:SNAP",
-      "sourceType": "company-ticker",
-      "matchMethod": "exact-current-ticker",
-      "cik": "0001564408",
-      "secTitle": "Snap Inc",
       "seriesId": null,
       "classId": null,
       "identityScope": "registrant-only"

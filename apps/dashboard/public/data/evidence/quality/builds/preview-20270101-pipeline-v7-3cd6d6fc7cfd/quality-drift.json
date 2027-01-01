@@ -1,0 +1,80 @@
+{
+  "reportSchemaVersion": "1.0.0",
+  "buildId": "preview-20270101-pipeline-v7-3cd6d6fc7cfd",
+  "modelVersion": "3.2.0",
+  "recordedAt": "2027-01-01T07:16:56Z",
+  "quality": {
+    "status": "pass",
+    "rowCount": 623,
+    "uniqueTickerCount": 623,
+    "duplicateTickers": [],
+    "invalidPriceCount": 0,
+    "invalidMarketCapCount": 0,
+    "eligibleSecurities": 565,
+    "excludedSecurities": 58,
+    "factorCoverage": [
+      {
+        "pillar": "valuation",
+        "sourceField": "pillars.Valuation",
+        "weight": 0.2,
+        "availableSecurities": 565,
+        "missingSecurities": 1,
+        "coverage": 0.9982332155477032
+      },
+      {
+        "pillar": "growth",
+        "sourceField": "pillars.Growth",
+        "weight": 0.2,
+        "availableSecurities": 564,
+        "missingSecurities": 2,
+        "coverage": 0.9964664310954063
+      },
+      {
+        "pillar": "profitability",
+        "sourceField": "pillars.Profitability",
+        "weight": 0.2,
+        "availableSecurities": 565,
+        "missingSecurities": 1,
+        "coverage": 0.9982332155477032
+      },
+      {
+        "pillar": "momentum",
+        "sourceField": "pillars.Momentum",
+        "weight": 0.2,
+        "availableSecurities": 565,
+        "missingSecurities": 1,
+        "coverage": 0.9982332155477032
+      },
+      {
+        "pillar": "revisions",
+        "sourceField": "pillars.EPS Revisions",
+        "weight": 0.2,
+        "availableSecurities": 566,
+        "missingSecurities": 0,
+        "coverage": 1
+      }
+    ],
+    "scoreDistribution": {
+      "count": 565,
+      "minimum": 3.225714285714286,
+      "maximum": 9.705714285714286,
+      "mean": 6.952376457367609,
+      "median": 6.973809523809524
+    },
+    "portfolio": {
+      "positionCount": 9,
+      "totalWeightUnits": 1000000000,
+      "weightScale": 1000000000,
+      "reconciled": true
+    }
+  },
+  "drift": {
+    "status": "insufficient-history",
+    "availableBuilds": 1,
+    "requiredBuilds": 2,
+    "baselineBuildId": null,
+    "comparisons": [],
+    "reason": "Only one immutable model observation exists; temporal drift requires at least two comparable builds."
+  },
+  "notice": "Research preview only. Scores and model weights are evidence artifacts, not investment advice or a promise of future performance."
+}

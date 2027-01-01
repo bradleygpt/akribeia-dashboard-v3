@@ -1,12 +1,12 @@
 {
   "maturitySchemaVersion": "1.0.0",
-  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "buildId": "preview-20270101-pipeline-v7-3cd6d6fc7cfd",
   "modelVersion": "3.2.0",
-  "assessedAt": "2026-12-31T06:58:11Z",
+  "assessedAt": "2027-01-01T07:16:56Z",
   "currentLevel": "research-preview",
   "releaseEligible": false,
   "observations": {
-    "immutableDailyBuilds": 6,
+    "immutableDailyBuilds": 7,
     "requiredDailyBuilds": 30,
     "qualityStatus": "pass",
     "driftStatus": "insufficient-history",
@@ -77,7 +77,7 @@
           "status": "blocked",
           "detail": "No point-in-time benchmark observation or validated comparison is available.",
           "evidence": [
-            "daily/2026-12-31/preview-20261231-pipeline-v7-4c1f792b2eb9/evidence.json"
+            "daily/2027-01-01/preview-20270101-pipeline-v7-3cd6d6fc7cfd/evidence.json"
           ]
         },
         {
@@ -121,7 +121,7 @@
         {
           "key": "prospective-history",
           "status": "blocked",
-          "detail": "6 of 30 required immutable daily builds are available.",
+          "detail": "7 of 30 required immutable daily builds are available.",
           "evidence": [
             "data/evidence/daily",
             "MIGRATION.md"
@@ -176,7 +176,7 @@
     "The security master has no permanent identifiers or ticker-reuse protection.",
     "Only one comparable model observation exists, so temporal drift is not evaluated.",
     "4 of 8 model validation gates pass.",
-    "6 of 30 required immutable daily builds are available.",
+    "7 of 30 required immutable daily builds are available.",
     "The versioned model card explicitly records releaseEligible: false.",
     "A final security certification has not been recorded.",
     "Final recovery, accessibility, and clean-environment certification is incomplete.",
