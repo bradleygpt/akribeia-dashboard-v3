@@ -1,16 +1,16 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "buildId": "preview-20270101-pipeline-v7-3cd6d6fc7cfd",
   "modelVersion": "3.2.0",
-  "generatedAt": "2026-12-31T06:59:03.950Z",
-  "decisionCutoffAt": "2026-12-31T06:52:22Z",
+  "generatedAt": "2027-01-01T07:17:45.658Z",
+  "decisionCutoffAt": "2027-01-01T07:11:13Z",
   "status": "partial-retrospective-metadata",
   "historicalValidationEligible": false,
   "sourceReceipt": {
-    "path": "data/reference/sec/filing-submissions/2026-12-31/receipt.json",
-    "sha256": "db6f556a3b6ac9962694c14f537b5325b05e53afa233e9285896e0d34493207e",
-    "snapshotId": "2026-12-31",
-    "retrievedAt": "2026-12-31T06:59:03.950Z"
+    "path": "data/reference/sec/filing-submissions/2027-01-01/receipt.json",
+    "sha256": "43d9c2822f3550c6edf3bcebabd30572761903d4cf69d7d0924d5c0327ae3871",
+    "snapshotId": "2027-01-01",
+    "retrievedAt": "2027-01-01T07:17:45.658Z"
   },
   "selection": {
     "policy": "dashboard-top-scores-and-active-portfolio",
@@ -44,34 +44,6 @@
         "reportDate": "2026-11-04",
         "acceptedAt": "2026-11-04T21:34:43.000Z",
         "primaryDocument": "apa8k-20261104.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
-    {
-      "ticker": "APP",
-      "provisionalSecurityId": "AKR-TICKER:APP",
-      "cik": "0001751008",
-      "secName": "AppLovin Corp",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001751008-26-000069",
-        "form": "10-Q",
-        "filingDate": "2026-11-04",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-11-04T22:05:43.000Z",
-        "primaryDocument": "app-20260930.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001751008-26-000082",
-        "form": "8-K",
-        "filingDate": "2026-12-18",
-        "reportDate": "2026-12-18",
-        "acceptedAt": "2026-12-18T21:06:37.000Z",
-        "primaryDocument": "app-20261218.htm",
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
@@ -134,6 +106,34 @@
       "filingsAfterCutoffExcluded": 0
     },
     {
+      "ticker": "MA",
+      "provisionalSecurityId": "AKR-TICKER:MA",
+      "cik": "0001141391",
+      "secName": "Mastercard Inc",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": {
+        "accessionNumber": "0001141391-26-000124",
+        "form": "10-Q",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-09-30",
+        "acceptedAt": "2026-10-29T14:19:30.000Z",
+        "primaryDocument": "ma-20260930.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "latestCurrent": {
+        "accessionNumber": "0001141391-26-000122",
+        "form": "8-K",
+        "filingDate": "2026-10-29",
+        "reportDate": "2026-10-29",
+        "acceptedAt": "2026-10-29T12:04:22.000Z",
+        "primaryDocument": "ma-20261029.htm",
+        "availabilityBasis": "edgar-acceptance-time",
+        "eligibleAtCutoff": true
+      },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
       "ticker": "MU",
       "provisionalSecurityId": "AKR-TICKER:MU",
       "cik": "0000723125",
@@ -187,6 +187,16 @@
         "availabilityBasis": "edgar-acceptance-time",
         "eligibleAtCutoff": true
       },
+      "filingsAfterCutoffExcluded": 0
+    },
+    {
+      "ticker": "PDD",
+      "provisionalSecurityId": "AKR-TICKER:PDD",
+      "cik": "0001737806",
+      "secName": "PDD Holdings Inc.",
+      "tickerPresentInSubmission": true,
+      "latestPeriodic": null,
+      "latestCurrent": null,
       "filingsAfterCutoffExcluded": 0
     },
     {
@@ -274,34 +284,6 @@
       "filingsAfterCutoffExcluded": 0
     },
     {
-      "ticker": "URI",
-      "provisionalSecurityId": "AKR-TICKER:URI",
-      "cik": "0001067701",
-      "secName": "UNITED RENTALS, INC.",
-      "tickerPresentInSubmission": true,
-      "latestPeriodic": {
-        "accessionNumber": "0001067701-26-000034",
-        "form": "10-Q",
-        "filingDate": "2026-10-21",
-        "reportDate": "2026-09-30",
-        "acceptedAt": "2026-10-21T20:21:14.000Z",
-        "primaryDocument": "uri-20260930.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "latestCurrent": {
-        "accessionNumber": "0001104659-26-120211",
-        "form": "8-K",
-        "filingDate": "2026-10-29",
-        "reportDate": "2026-10-23",
-        "acceptedAt": "2026-10-29T20:15:43.000Z",
-        "primaryDocument": "tm2628016d6_8k.htm",
-        "availabilityBasis": "edgar-acceptance-time",
-        "eligibleAtCutoff": true
-      },
-      "filingsAfterCutoffExcluded": 0
-    },
-    {
       "ticker": "VST",
       "provisionalSecurityId": "AKR-TICKER:VST",
       "cik": "0001692819",
@@ -363,8 +345,8 @@
     "selectedTickerCount": 12,
     "submissionHistoryCount": 12,
     "tickerVerifiedCount": 12,
-    "periodicFilingAvailableCount": 12,
-    "currentFilingAvailableCount": 12,
+    "periodicFilingAvailableCount": 11,
+    "currentFilingAvailableCount": 11,
     "excludedPostCutoffFilingCount": 0,
     "submissionCoverage": 1
   },

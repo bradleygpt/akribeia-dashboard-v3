@@ -1,8 +1,8 @@
 {
   "reportSchemaVersion": "1.0.0",
-  "buildId": "preview-20261231-pipeline-v7-4c1f792b2eb9",
+  "buildId": "preview-20270101-pipeline-v7-3cd6d6fc7cfd",
   "modelVersion": "3.2.0",
-  "assessedAt": "2026-12-31T06:58:11Z",
+  "assessedAt": "2027-01-01T07:16:56Z",
   "status": "observed-change-not-survivorship-controlled",
   "survivorshipBiasControlled": false,
   "historicalValidationEligible": false,
